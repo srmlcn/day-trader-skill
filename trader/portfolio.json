@@ -1,18 +1,6 @@
 {
-  "cash": 746.13,
+  "cash": 4341.33,
   "positions": [
-    {
-      "ticker": "TGT",
-      "shares": 21.0,
-      "lots": [
-        {
-          "id": "TGT-1",
-          "date": "2026-11-30",
-          "shares": 21.0,
-          "cost": 3632.79
-        }
-      ]
-    },
     {
       "ticker": "ULTA",
       "shares": 1.0,

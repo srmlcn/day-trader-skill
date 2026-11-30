@@ -1311,6 +1311,16 @@
       "qty": "6",
       "price": 35.95,
       "plain": "SELL 6 B at 35.95"
+    },
+    {
+      "at": "2026-11-30T11:50:00-05:00",
+      "date": "2026-11-30",
+      "status": "filled",
+      "symbol": "TGT",
+      "side": "sell",
+      "qty": "21",
+      "price": 171.2,
+      "plain": "SELL 21 TGT at 171.20"
     }
   ]
 }

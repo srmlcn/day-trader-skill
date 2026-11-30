@@ -72,3 +72,4 @@
 - 2026-11-30 10:20 AM  BUY 1 ULTA @ 652.55  stop 647.85  target 656.59  max loss $4.37  (time machine avg R 0.077)
 - 2026-11-30 10:20 AM  BUY 6 B @ 36.20  stop 35.95  target 36.41  max loss $1.38  (time machine avg R 0.017)
 - 2026-11-30 10:30 AM  SELL 6 B @ 35.95  stop  P&L $-1.50  -1.09R
+- 2026-11-30 11:50 AM  SELL 21 TGT @ 171.20  stop  P&L $-37.59  -1.05R
