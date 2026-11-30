@@ -1,33 +1,5 @@
 {
-  "positions": [
-    {
-      "id": "2026-11-30-ULTA",
-      "symbol": "ULTA",
-      "date": "2026-11-30",
-      "qty": 1,
-      "fill": 652.55,
-      "ref": 652.22,
-      "fill_ts": 1796052000,
-      "fill_time": "10:20 AM",
-      "stop": 647.85,
-      "target": 656.59,
-      "risk_per_share": 4.37,
-      "max_loss": 4.37,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 651.82,
-        "low": 643.89,
-        "minutes": 15
-      },
-      "chase_pct": 0.061,
-      "timemachine": {
-        "avg_R": 0.077,
-        "p_target": 0.5313,
-        "p_stop": 0.4539,
-        "verdict": "Close to a coin flip: target first 53.1 % vs stop first 45.4 %."
-      }
-    }
-  ],
+  "positions": [],
   "closed": [
     {
       "id": "2026-11-11-TLN",
@@ -1180,6 +1152,38 @@
       "exit_time": "11:50 AM",
       "pnl": -37.59,
       "R": -1.053
+    },
+    {
+      "id": "2026-11-30-ULTA",
+      "symbol": "ULTA",
+      "date": "2026-11-30",
+      "qty": 1,
+      "fill": 652.55,
+      "ref": 652.22,
+      "fill_ts": 1796052000,
+      "fill_time": "10:20 AM",
+      "stop": 647.85,
+      "target": 656.59,
+      "risk_per_share": 4.37,
+      "max_loss": 4.37,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 651.82,
+        "low": 643.89,
+        "minutes": 15
+      },
+      "chase_pct": 0.061,
+      "timemachine": {
+        "avg_R": 0.077,
+        "p_target": 0.5313,
+        "p_stop": 0.4539,
+        "verdict": "Close to a coin flip: target first 53.1 % vs stop first 45.4 %."
+      },
+      "exit": 651.64,
+      "exit_reason": "flat",
+      "exit_time": "3:55 PM",
+      "pnl": -0.91,
+      "R": -0.208
     }
   ],
   "skipped": [

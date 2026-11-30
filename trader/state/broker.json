@@ -1321,6 +1321,16 @@
       "qty": "21",
       "price": 171.2,
       "plain": "SELL 21 TGT at 171.20"
+    },
+    {
+      "at": "2026-11-30T15:55:00-05:00",
+      "date": "2026-11-30",
+      "status": "filled",
+      "symbol": "ULTA",
+      "side": "sell",
+      "qty": "1",
+      "price": 651.64,
+      "plain": "SELL 1 ULTA at 651.64"
     }
   ]
 }
