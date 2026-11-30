@@ -1,5 +1,5 @@
 {
-  "cash": 530.43,
+  "cash": 746.13,
   "positions": [
     {
       "ticker": "TGT",
@@ -22,18 +22,6 @@
           "date": "2026-11-30",
           "shares": 1.0,
           "cost": 652.55
-        }
-      ]
-    },
-    {
-      "ticker": "B",
-      "shares": 6.0,
-      "lots": [
-        {
-          "id": "B-1",
-          "date": "2026-11-30",
-          "shares": 6.0,
-          "cost": 217.2
         }
       ]
     }

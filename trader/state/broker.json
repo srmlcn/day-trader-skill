@@ -1301,6 +1301,16 @@
       "qty": "6",
       "price": 36.2,
       "plain": "BUY 6 B at 36.20"
+    },
+    {
+      "at": "2026-11-30T10:30:00-05:00",
+      "date": "2026-11-30",
+      "status": "filled",
+      "symbol": "B",
+      "side": "sell",
+      "qty": "6",
+      "price": 35.95,
+      "plain": "SELL 6 B at 35.95"
     }
   ]
 }

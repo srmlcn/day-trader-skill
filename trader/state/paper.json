@@ -53,33 +53,6 @@
         "p_stop": 0.4539,
         "verdict": "Close to a coin flip: target first 53.1 % vs stop first 45.4 %."
       }
-    },
-    {
-      "id": "2026-11-30-B",
-      "symbol": "B",
-      "date": "2026-11-30",
-      "qty": 6,
-      "fill": 36.2,
-      "ref": 36.18,
-      "fill_ts": 1796052000,
-      "fill_time": "10:20 AM",
-      "stop": 35.95,
-      "target": 36.41,
-      "risk_per_share": 0.23,
-      "max_loss": 1.38,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 36.13,
-        "low": 35.77,
-        "minutes": 15
-      },
-      "chase_pct": 0.138,
-      "timemachine": {
-        "avg_R": 0.017,
-        "p_target": 0.5062,
-        "p_stop": 0.4894,
-        "verdict": "Close to a coin flip: target first 50.6 % vs stop first 48.9 %."
-      }
     }
   ],
   "closed": [
@@ -1170,6 +1143,38 @@
       "exit_time": "12:55 PM",
       "pnl": 4.35,
       "R": 0.261
+    },
+    {
+      "id": "2026-11-30-B",
+      "symbol": "B",
+      "date": "2026-11-30",
+      "qty": 6,
+      "fill": 36.2,
+      "ref": 36.18,
+      "fill_ts": 1796052000,
+      "fill_time": "10:20 AM",
+      "stop": 35.95,
+      "target": 36.41,
+      "risk_per_share": 0.23,
+      "max_loss": 1.38,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 36.13,
+        "low": 35.77,
+        "minutes": 15
+      },
+      "chase_pct": 0.138,
+      "timemachine": {
+        "avg_R": 0.017,
+        "p_target": 0.5062,
+        "p_stop": 0.4894,
+        "verdict": "Close to a coin flip: target first 50.6 % vs stop first 48.9 %."
+      },
+      "exit": 35.95,
+      "exit_reason": "stop",
+      "exit_time": "10:30 AM",
+      "pnl": -1.5,
+      "R": -1.087
     }
   ],
   "skipped": [
