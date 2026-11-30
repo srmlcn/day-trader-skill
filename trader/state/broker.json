@@ -1223,6 +1223,84 @@
       "qty": "5",
       "price": 667.42,
       "plain": "SELL 5 MA at 667.42"
+    },
+    {
+      "at": "2026-11-30T10:22:43-05:00",
+      "date": "2026-11-30",
+      "index": 1,
+      "fingerprint": "d428648d91412422",
+      "symbol": "TGT",
+      "side": "buy",
+      "plain": "BUY 21 TGT, market, good for today / stop-loss 171.20 / take-profit 174.60 / max loss about $35.70 if the stop fills at 171.20 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "21",
+      "kind": "entry",
+      "max_loss": 35.7,
+      "stop": 171.2,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-11-30T10:22:43-05:00",
+      "date": "2026-11-30",
+      "status": "filled",
+      "symbol": "TGT",
+      "side": "buy",
+      "qty": "21",
+      "price": 172.99,
+      "plain": "BUY 21 TGT at 172.99"
+    },
+    {
+      "at": "2026-11-30T10:22:43-05:00",
+      "date": "2026-11-30",
+      "index": 1,
+      "fingerprint": "1b05ed7bac574e6f",
+      "symbol": "ULTA",
+      "side": "buy",
+      "plain": "BUY 1 ULTA, market, good for today / stop-loss 647.85 / take-profit 656.59 / max loss about $4.37 if the stop fills at 647.85 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "1",
+      "kind": "entry",
+      "max_loss": 4.37,
+      "stop": 647.85,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-11-30T10:22:43-05:00",
+      "date": "2026-11-30",
+      "status": "filled",
+      "symbol": "ULTA",
+      "side": "buy",
+      "qty": "1",
+      "price": 652.55,
+      "plain": "BUY 1 ULTA at 652.55"
+    },
+    {
+      "at": "2026-11-30T10:22:43-05:00",
+      "date": "2026-11-30",
+      "index": 1,
+      "fingerprint": "ee80148b765c622e",
+      "symbol": "B",
+      "side": "buy",
+      "plain": "BUY 6 B, market, good for today / stop-loss 35.95 / take-profit 36.41 / max loss about $1.38 if the stop fills at 35.95 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "6",
+      "kind": "entry",
+      "max_loss": 1.38,
+      "stop": 35.95,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-11-30T10:22:43-05:00",
+      "date": "2026-11-30",
+      "status": "filled",
+      "symbol": "B",
+      "side": "buy",
+      "qty": "6",
+      "price": 36.2,
+      "plain": "BUY 6 B at 36.20"
     }
   ]
 }

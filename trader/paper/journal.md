@@ -68,3 +68,6 @@
 - 2026-11-27 10:45 AM  SELL 1 META @ 635.44  target  P&L $+4.68  +0.94R
 - 2026-11-27 10:35 AM  SELL 3 EMR @ 162.07  target  P&L $+2.25  +0.90R
 - 2026-11-27 12:55 PM  SELL 5 MA @ 667.42  flat  P&L $+4.35  +0.26R
+- 2026-11-30 10:20 AM  BUY 21 TGT @ 172.99  stop 171.20  target 174.60  max loss $35.70  (time machine avg R 0.007)
+- 2026-11-30 10:20 AM  BUY 1 ULTA @ 652.55  stop 647.85  target 656.59  max loss $4.37  (time machine avg R 0.077)
+- 2026-11-30 10:20 AM  BUY 6 B @ 36.20  stop 35.95  target 36.41  max loss $1.38  (time machine avg R 0.017)

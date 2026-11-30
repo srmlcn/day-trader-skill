@@ -1,5 +1,87 @@
 {
-  "positions": [],
+  "positions": [
+    {
+      "id": "2026-11-30-TGT",
+      "symbol": "TGT",
+      "date": "2026-11-30",
+      "qty": 21,
+      "fill": 172.99,
+      "ref": 172.9,
+      "fill_ts": 1796052000,
+      "fill_time": "10:20 AM",
+      "stop": 171.2,
+      "target": 174.6,
+      "risk_per_share": 1.7,
+      "max_loss": 35.7,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 172.8,
+        "low": 169.61,
+        "minutes": 15
+      },
+      "chase_pct": 0.058,
+      "timemachine": {
+        "avg_R": 0.007,
+        "p_target": 0.391,
+        "p_stop": 0.3821,
+        "verdict": "Close to a coin flip: target first 39.1 % vs stop first 38.2 %."
+      }
+    },
+    {
+      "id": "2026-11-30-ULTA",
+      "symbol": "ULTA",
+      "date": "2026-11-30",
+      "qty": 1,
+      "fill": 652.55,
+      "ref": 652.22,
+      "fill_ts": 1796052000,
+      "fill_time": "10:20 AM",
+      "stop": 647.85,
+      "target": 656.59,
+      "risk_per_share": 4.37,
+      "max_loss": 4.37,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 651.82,
+        "low": 643.89,
+        "minutes": 15
+      },
+      "chase_pct": 0.061,
+      "timemachine": {
+        "avg_R": 0.077,
+        "p_target": 0.5313,
+        "p_stop": 0.4539,
+        "verdict": "Close to a coin flip: target first 53.1 % vs stop first 45.4 %."
+      }
+    },
+    {
+      "id": "2026-11-30-B",
+      "symbol": "B",
+      "date": "2026-11-30",
+      "qty": 6,
+      "fill": 36.2,
+      "ref": 36.18,
+      "fill_ts": 1796052000,
+      "fill_time": "10:20 AM",
+      "stop": 35.95,
+      "target": 36.41,
+      "risk_per_share": 0.23,
+      "max_loss": 1.38,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 36.13,
+        "low": 35.77,
+        "minutes": 15
+      },
+      "chase_pct": 0.138,
+      "timemachine": {
+        "avg_R": 0.017,
+        "p_target": 0.5062,
+        "p_stop": 0.4894,
+        "verdict": "Close to a coin flip: target first 50.6 % vs stop first 48.9 %."
+      }
+    }
+  ],
   "closed": [
     {
       "id": "2026-11-11-TLN",
@@ -1092,9 +1174,9 @@
   ],
   "skipped": [
     {
-      "symbol": "RIVN",
-      "why": "time machine avg R -0.029 <= 0.000",
-      "date": "2026-11-27"
+      "symbol": "CTSH",
+      "why": "time machine avg R -0.115 <= 0.000",
+      "date": "2026-11-30"
     }
   ]
 }
