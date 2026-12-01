@@ -1,60 +1,5 @@
 {
-  "positions": [
-    {
-      "id": "2026-12-01-TTWO",
-      "symbol": "TTWO",
-      "date": "2026-12-01",
-      "qty": 6,
-      "fill": 240.97,
-      "ref": 240.85,
-      "fill_ts": 1796138400,
-      "fill_time": "10:20 AM",
-      "stop": 237.01,
-      "target": 244.69,
-      "risk_per_share": 3.84,
-      "max_loss": 23.04,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 238.5,
-        "low": 235.52,
-        "minutes": 15
-      },
-      "chase_pct": 0.985,
-      "timemachine": {
-        "avg_R": 0.009,
-        "p_target": 0.3786,
-        "p_stop": 0.3403,
-        "verdict": "Close to a coin flip: target first 37.9 % vs stop first 34.0 %."
-      }
-    },
-    {
-      "id": "2026-12-01-STX",
-      "symbol": "STX",
-      "date": "2026-12-01",
-      "qty": 2,
-      "fill": 587.42,
-      "ref": 587.13,
-      "fill_ts": 1796149200,
-      "fill_time": "1:20 PM",
-      "stop": 569.66,
-      "target": 604.6,
-      "risk_per_share": 17.47,
-      "max_loss": 34.94,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 582.0,
-        "low": 557.32,
-        "minutes": 15
-      },
-      "chase_pct": 0.881,
-      "timemachine": {
-        "avg_R": 0.062,
-        "p_target": 0.06,
-        "p_stop": 0.0322,
-        "verdict": "Strongly toward the target: target first 6.0 % vs stop first 3.2 %."
-      }
-    }
-  ],
+  "positions": [],
   "closed": [
     {
       "id": "2026-11-11-TLN",
@@ -1271,6 +1216,70 @@
       "exit_time": "11:25 AM",
       "pnl": 45.27,
       "R": 0.969
+    },
+    {
+      "id": "2026-12-01-TTWO",
+      "symbol": "TTWO",
+      "date": "2026-12-01",
+      "qty": 6,
+      "fill": 240.97,
+      "ref": 240.85,
+      "fill_ts": 1796138400,
+      "fill_time": "10:20 AM",
+      "stop": 237.01,
+      "target": 244.69,
+      "risk_per_share": 3.84,
+      "max_loss": 23.04,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 238.5,
+        "low": 235.52,
+        "minutes": 15
+      },
+      "chase_pct": 0.985,
+      "timemachine": {
+        "avg_R": 0.009,
+        "p_target": 0.3786,
+        "p_stop": 0.3403,
+        "verdict": "Close to a coin flip: target first 37.9 % vs stop first 34.0 %."
+      },
+      "exit": 240.92,
+      "exit_reason": "flat",
+      "exit_time": "3:55 PM",
+      "pnl": -0.3,
+      "R": -0.013
+    },
+    {
+      "id": "2026-12-01-STX",
+      "symbol": "STX",
+      "date": "2026-12-01",
+      "qty": 2,
+      "fill": 587.42,
+      "ref": 587.13,
+      "fill_ts": 1796149200,
+      "fill_time": "1:20 PM",
+      "stop": 569.66,
+      "target": 604.6,
+      "risk_per_share": 17.47,
+      "max_loss": 34.94,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 582.0,
+        "low": 557.32,
+        "minutes": 15
+      },
+      "chase_pct": 0.881,
+      "timemachine": {
+        "avg_R": 0.062,
+        "p_target": 0.06,
+        "p_stop": 0.0322,
+        "verdict": "Strongly toward the target: target first 6.0 % vs stop first 3.2 %."
+      },
+      "exit": 591.62,
+      "exit_reason": "flat",
+      "exit_time": "3:55 PM",
+      "pnl": 8.4,
+      "R": 0.24
     }
   ],
   "skipped": [

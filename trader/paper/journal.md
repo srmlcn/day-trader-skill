@@ -78,3 +78,5 @@
 - 2026-12-01 10:20 AM  BUY 6 TTWO @ 240.97  stop 237.01  target 244.69  max loss $23.04  (time machine avg R 0.009)
 - 2026-12-01 11:25 AM  SELL 9 RCL @ 330.91  target  P&L $+45.27  +0.97R
 - 2026-12-01 1:20 PM  BUY 2 STX @ 587.42  stop 569.66  target 604.60  max loss $34.94  (time machine avg R 0.062)
+- 2026-12-01 3:55 PM  SELL 6 TTWO @ 240.92  flat  P&L $-0.30  -0.01R
+- 2026-12-01 3:55 PM  SELL 2 STX @ 591.62  flat  P&L $+8.40  +0.24R

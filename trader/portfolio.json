@@ -1,29 +1,4 @@
 {
-  "cash": 2417.58,
-  "positions": [
-    {
-      "ticker": "TTWO",
-      "shares": 6.0,
-      "lots": [
-        {
-          "id": "TTWO-1",
-          "date": "2026-12-01",
-          "shares": 6.0,
-          "cost": 1445.82
-        }
-      ]
-    },
-    {
-      "ticker": "STX",
-      "shares": 2.0,
-      "lots": [
-        {
-          "id": "STX-1",
-          "date": "2026-12-01",
-          "shares": 2.0,
-          "cost": 1174.84
-        }
-      ]
-    }
-  ]
+  "cash": 5046.34,
+  "positions": []
 }

@@ -1419,6 +1419,26 @@
       "qty": "2",
       "price": 587.42,
       "plain": "BUY 2 STX at 587.42"
+    },
+    {
+      "at": "2026-12-01T15:55:00-05:00",
+      "date": "2026-12-01",
+      "status": "filled",
+      "symbol": "TTWO",
+      "side": "sell",
+      "qty": "6",
+      "price": 240.92,
+      "plain": "SELL 6 TTWO at 240.92"
+    },
+    {
+      "at": "2026-12-01T15:55:00-05:00",
+      "date": "2026-12-01",
+      "status": "filled",
+      "symbol": "STX",
+      "side": "sell",
+      "qty": "2",
+      "price": 591.62,
+      "plain": "SELL 2 STX at 591.62"
     }
   ]
 }
