@@ -1,5 +1,60 @@
 {
-  "positions": [],
+  "positions": [
+    {
+      "id": "2026-12-01-RCL",
+      "symbol": "RCL",
+      "date": "2026-12-01",
+      "qty": 9,
+      "fill": 325.88,
+      "ref": 325.72,
+      "fill_ts": 1796138400,
+      "fill_time": "10:20 AM",
+      "stop": 320.53,
+      "target": 330.91,
+      "risk_per_share": 5.19,
+      "max_loss": 46.71,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 324.0,
+        "low": 317.06,
+        "minutes": 15
+      },
+      "chase_pct": 0.531,
+      "timemachine": {
+        "avg_R": 0.06,
+        "p_target": 0.3777,
+        "p_stop": 0.2954,
+        "verdict": "Leans toward the target: target first 37.8 % vs stop first 29.5 %."
+      }
+    },
+    {
+      "id": "2026-12-01-TTWO",
+      "symbol": "TTWO",
+      "date": "2026-12-01",
+      "qty": 6,
+      "fill": 240.97,
+      "ref": 240.85,
+      "fill_ts": 1796138400,
+      "fill_time": "10:20 AM",
+      "stop": 237.01,
+      "target": 244.69,
+      "risk_per_share": 3.84,
+      "max_loss": 23.04,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 238.5,
+        "low": 235.52,
+        "minutes": 15
+      },
+      "chase_pct": 0.985,
+      "timemachine": {
+        "avg_R": 0.009,
+        "p_target": 0.3786,
+        "p_stop": 0.3403,
+        "verdict": "Close to a coin flip: target first 37.9 % vs stop first 34.0 %."
+      }
+    }
+  ],
   "closed": [
     {
       "id": "2026-11-11-TLN",
@@ -1188,9 +1243,54 @@
   ],
   "skipped": [
     {
-      "symbol": "CTSH",
-      "why": "time machine avg R -0.115 <= 0.000",
-      "date": "2026-11-30"
+      "symbol": "DELL",
+      "why": "time machine avg R -0.153 <= 0.000",
+      "date": "2026-12-01"
+    },
+    {
+      "symbol": "DIS",
+      "why": "back under the range high",
+      "date": "2026-12-01"
+    },
+    {
+      "symbol": "EL",
+      "why": "back under the range high",
+      "date": "2026-12-01"
+    },
+    {
+      "symbol": "BA",
+      "why": "time machine avg R -0.101 <= 0.000",
+      "date": "2026-12-01"
+    },
+    {
+      "symbol": "U",
+      "why": "back under the range high",
+      "date": "2026-12-01"
+    },
+    {
+      "symbol": "KDP",
+      "why": "back under the range high",
+      "date": "2026-12-01"
+    },
+    {
+      "symbol": "MAR",
+      "why": "back under the range high",
+      "date": "2026-12-01"
+    },
+    {
+      "symbol": "CDNS",
+      "why": "back under the range high",
+      "date": "2026-12-01"
+    },
+    {
+      "symbol": "RVMD",
+      "why": "back under the range midpoint",
+      "date": "2026-12-01"
+    },
+    {
+      "symbol": "SPOT",
+      "why": "budget: one share of SPOT costs $628.50, more than your cash limit (cash $614.23 in trader/portfolio.json minus the $500 buffer = $114.23 / 628.50). No order.",
+      "date": "2026-12-01"
     }
   ]
 }

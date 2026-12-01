@@ -74,3 +74,5 @@
 - 2026-11-30 10:30 AM  SELL 6 B @ 35.95  stop  P&L $-1.50  -1.09R
 - 2026-11-30 11:50 AM  SELL 21 TGT @ 171.20  stop  P&L $-37.59  -1.05R
 - 2026-11-30 3:55 PM  SELL 1 ULTA @ 651.64  flat  P&L $-0.91  -0.21R
+- 2026-12-01 10:20 AM  BUY 9 RCL @ 325.88  stop 320.53  target 330.91  max loss $46.71  (time machine avg R 0.060)
+- 2026-12-01 10:20 AM  BUY 6 TTWO @ 240.97  stop 237.01  target 244.69  max loss $23.04  (time machine avg R 0.009)

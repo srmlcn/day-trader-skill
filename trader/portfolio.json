@@ -1,4 +1,29 @@
 {
-  "cash": 4992.97,
-  "positions": []
+  "cash": 614.23,
+  "positions": [
+    {
+      "ticker": "RCL",
+      "shares": 9.0,
+      "lots": [
+        {
+          "id": "RCL-1",
+          "date": "2026-12-01",
+          "shares": 9.0,
+          "cost": 2932.92
+        }
+      ]
+    },
+    {
+      "ticker": "TTWO",
+      "shares": 6.0,
+      "lots": [
+        {
+          "id": "TTWO-1",
+          "date": "2026-12-01",
+          "shares": 6.0,
+          "cost": 1445.82
+        }
+      ]
+    }
+  ]
 }

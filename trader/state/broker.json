@@ -1331,6 +1331,58 @@
       "qty": "1",
       "price": 651.64,
       "plain": "SELL 1 ULTA at 651.64"
+    },
+    {
+      "at": "2026-12-01T10:22:34-05:00",
+      "date": "2026-12-01",
+      "index": 1,
+      "fingerprint": "3f5e5cbbc26e6e20",
+      "symbol": "RCL",
+      "side": "buy",
+      "plain": "BUY 9 RCL, market, good for today / stop-loss 320.53 / take-profit 330.91 / max loss about $46.71 if the stop fills at 320.53 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "9",
+      "kind": "entry",
+      "max_loss": 46.71,
+      "stop": 320.53,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-01T10:22:34-05:00",
+      "date": "2026-12-01",
+      "status": "filled",
+      "symbol": "RCL",
+      "side": "buy",
+      "qty": "9",
+      "price": 325.88,
+      "plain": "BUY 9 RCL at 325.88"
+    },
+    {
+      "at": "2026-12-01T10:22:34-05:00",
+      "date": "2026-12-01",
+      "index": 1,
+      "fingerprint": "986ccd3349a885c3",
+      "symbol": "TTWO",
+      "side": "buy",
+      "plain": "BUY 6 TTWO, market, good for today / stop-loss 237.01 / take-profit 244.69 / max loss about $23.04 if the stop fills at 237.01 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "6",
+      "kind": "entry",
+      "max_loss": 23.04,
+      "stop": 237.01,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-01T10:22:34-05:00",
+      "date": "2026-12-01",
+      "status": "filled",
+      "symbol": "TTWO",
+      "side": "buy",
+      "qty": "6",
+      "price": 240.97,
+      "plain": "BUY 6 TTWO at 240.97"
     }
   ]
 }
