@@ -1,33 +1,6 @@
 {
   "positions": [
     {
-      "id": "2026-12-01-RCL",
-      "symbol": "RCL",
-      "date": "2026-12-01",
-      "qty": 9,
-      "fill": 325.88,
-      "ref": 325.72,
-      "fill_ts": 1796138400,
-      "fill_time": "10:20 AM",
-      "stop": 320.53,
-      "target": 330.91,
-      "risk_per_share": 5.19,
-      "max_loss": 46.71,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 324.0,
-        "low": 317.06,
-        "minutes": 15
-      },
-      "chase_pct": 0.531,
-      "timemachine": {
-        "avg_R": 0.06,
-        "p_target": 0.3777,
-        "p_stop": 0.2954,
-        "verdict": "Leans toward the target: target first 37.8 % vs stop first 29.5 %."
-      }
-    },
-    {
       "id": "2026-12-01-TTWO",
       "symbol": "TTWO",
       "date": "2026-12-01",
@@ -1239,67 +1212,99 @@
       "exit_time": "3:55 PM",
       "pnl": -0.91,
       "R": -0.208
+    },
+    {
+      "id": "2026-12-01-RCL",
+      "symbol": "RCL",
+      "date": "2026-12-01",
+      "qty": 9,
+      "fill": 325.88,
+      "ref": 325.72,
+      "fill_ts": 1796138400,
+      "fill_time": "10:20 AM",
+      "stop": 320.53,
+      "target": 330.91,
+      "risk_per_share": 5.19,
+      "max_loss": 46.71,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 324.0,
+        "low": 317.06,
+        "minutes": 15
+      },
+      "chase_pct": 0.531,
+      "timemachine": {
+        "avg_R": 0.06,
+        "p_target": 0.3777,
+        "p_stop": 0.2954,
+        "verdict": "Leans toward the target: target first 37.8 % vs stop first 29.5 %."
+      },
+      "exit": 330.91,
+      "exit_reason": "target",
+      "exit_time": "11:25 AM",
+      "pnl": 45.27,
+      "R": 0.969
     }
   ],
   "skipped": [
     {
-      "symbol": "ZS",
+      "symbol": "ASH",
+      "why": "time machine avg R -0.034 <= 0.000",
+      "date": "2026-12-01"
+    },
+    {
+      "symbol": "NEM",
       "why": "back under the range high",
       "date": "2026-12-01"
     },
     {
-      "symbol": "CRWD",
+      "symbol": "IQV",
       "why": "back under the range high",
       "date": "2026-12-01"
     },
     {
-      "symbol": "TXN",
+      "symbol": "BHP",
       "why": "back under the range high",
       "date": "2026-12-01"
     },
     {
-      "symbol": "TGT",
-      "why": "budget: one share of TGT costs $171.28, more than your cash limit (cash $614.23 in trader/portfolio.json minus the $500 buffer = $114.23 / 171.28). No order.",
-      "date": "2026-12-01"
-    },
-    {
-      "symbol": "TER",
+      "symbol": "KLAC",
       "why": "back under the range high",
       "date": "2026-12-01"
     },
     {
-      "symbol": "UPS",
-      "why": "budget: one share of UPS costs $114.53, more than your cash limit (cash $614.23 in trader/portfolio.json minus the $500 buffer = $114.23 / 114.53). No order.",
+      "symbol": "PBR",
+      "why": "time machine avg R -0.087 <= 0.000",
       "date": "2026-12-01"
     },
     {
-      "symbol": "GM",
-      "why": "time machine avg R -0.040 <= 0.000",
-      "date": "2026-12-01"
-    },
-    {
-      "symbol": "BKNG",
+      "symbol": "CRH",
       "why": "back under the range high",
       "date": "2026-12-01"
     },
     {
-      "symbol": "MMM",
-      "why": "budget: one share of MMM costs $189.75, more than your cash limit (cash $614.23 in trader/portfolio.json minus the $500 buffer = $114.23 / 189.75). No order.",
+      "symbol": "ARM",
+      "why": "back under the range high",
       "date": "2026-12-01"
     },
     {
-      "symbol": "GE",
-      "why": "budget: one share of GE costs $333.19, more than your cash limit (cash $614.23 in trader/portfolio.json minus the $500 buffer = $114.23 / 333.19). No order.",
+      "symbol": "DVN",
+      "why": "back under the range high",
       "date": "2026-12-01"
     },
     {
-      "symbol": "DASH",
-      "why": "budget: one share of DASH costs $167.98, more than your cash limit (cash $614.23 in trader/portfolio.json minus the $500 buffer = $114.23 / 167.98). No order.",
+      "symbol": "TLN",
+      "why": "time machine avg R -0.054 <= 0.000",
       "date": "2026-12-01"
     },
     {
-      "symbol": "TRGP",
-      "why": "time machine avg R -0.128 <= 0.000",
+      "symbol": "REGN",
+      "why": "back under the range high",
+      "date": "2026-12-01"
+    },
+    {
+      "symbol": "SHW",
+      "why": "back under the range high",
       "date": "2026-12-01"
     }
   ]

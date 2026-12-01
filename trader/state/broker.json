@@ -1383,6 +1383,16 @@
       "qty": "6",
       "price": 240.97,
       "plain": "BUY 6 TTWO at 240.97"
+    },
+    {
+      "at": "2026-12-01T11:25:00-05:00",
+      "date": "2026-12-01",
+      "status": "filled",
+      "symbol": "RCL",
+      "side": "sell",
+      "qty": "9",
+      "price": 330.91,
+      "plain": "SELL 9 RCL at 330.91"
     }
   ]
 }

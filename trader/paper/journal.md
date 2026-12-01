@@ -76,3 +76,4 @@
 - 2026-11-30 3:55 PM  SELL 1 ULTA @ 651.64  flat  P&L $-0.91  -0.21R
 - 2026-12-01 10:20 AM  BUY 9 RCL @ 325.88  stop 320.53  target 330.91  max loss $46.71  (time machine avg R 0.060)
 - 2026-12-01 10:20 AM  BUY 6 TTWO @ 240.97  stop 237.01  target 244.69  max loss $23.04  (time machine avg R 0.009)
+- 2026-12-01 11:25 AM  SELL 9 RCL @ 330.91  target  P&L $+45.27  +0.97R
