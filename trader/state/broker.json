@@ -1393,6 +1393,32 @@
       "qty": "9",
       "price": 330.91,
       "plain": "SELL 9 RCL at 330.91"
+    },
+    {
+      "at": "2026-12-01T13:23:16-05:00",
+      "date": "2026-12-01",
+      "index": 1,
+      "fingerprint": "ad9abe52fe6ecade",
+      "symbol": "STX",
+      "side": "buy",
+      "plain": "BUY 2 STX, market, good for today / stop-loss 569.66 / take-profit 604.60 / max loss about $34.94 if the stop fills at 569.66 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "2",
+      "kind": "entry",
+      "max_loss": 34.94,
+      "stop": 569.66,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-01T13:23:16-05:00",
+      "date": "2026-12-01",
+      "status": "filled",
+      "symbol": "STX",
+      "side": "buy",
+      "qty": "2",
+      "price": 587.42,
+      "plain": "BUY 2 STX at 587.42"
     }
   ]
 }

@@ -26,6 +26,33 @@
         "p_stop": 0.3403,
         "verdict": "Close to a coin flip: target first 37.9 % vs stop first 34.0 %."
       }
+    },
+    {
+      "id": "2026-12-01-STX",
+      "symbol": "STX",
+      "date": "2026-12-01",
+      "qty": 2,
+      "fill": 587.42,
+      "ref": 587.13,
+      "fill_ts": 1796149200,
+      "fill_time": "1:20 PM",
+      "stop": 569.66,
+      "target": 604.6,
+      "risk_per_share": 17.47,
+      "max_loss": 34.94,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 582.0,
+        "low": 557.32,
+        "minutes": 15
+      },
+      "chase_pct": 0.881,
+      "timemachine": {
+        "avg_R": 0.062,
+        "p_target": 0.06,
+        "p_stop": 0.0322,
+        "verdict": "Strongly toward the target: target first 6.0 % vs stop first 3.2 %."
+      }
     }
   ],
   "closed": [
@@ -1248,63 +1275,13 @@
   ],
   "skipped": [
     {
-      "symbol": "ASH",
-      "why": "time machine avg R -0.034 <= 0.000",
+      "symbol": "DE",
+      "why": "time machine avg R -0.058 <= 0.000",
       "date": "2026-12-01"
     },
     {
-      "symbol": "NEM",
-      "why": "back under the range high",
-      "date": "2026-12-01"
-    },
-    {
-      "symbol": "IQV",
-      "why": "back under the range high",
-      "date": "2026-12-01"
-    },
-    {
-      "symbol": "BHP",
-      "why": "back under the range high",
-      "date": "2026-12-01"
-    },
-    {
-      "symbol": "KLAC",
-      "why": "back under the range high",
-      "date": "2026-12-01"
-    },
-    {
-      "symbol": "PBR",
-      "why": "time machine avg R -0.087 <= 0.000",
-      "date": "2026-12-01"
-    },
-    {
-      "symbol": "CRH",
-      "why": "back under the range high",
-      "date": "2026-12-01"
-    },
-    {
-      "symbol": "ARM",
-      "why": "back under the range high",
-      "date": "2026-12-01"
-    },
-    {
-      "symbol": "DVN",
-      "why": "back under the range high",
-      "date": "2026-12-01"
-    },
-    {
-      "symbol": "TLN",
-      "why": "time machine avg R -0.054 <= 0.000",
-      "date": "2026-12-01"
-    },
-    {
-      "symbol": "REGN",
-      "why": "back under the range high",
-      "date": "2026-12-01"
-    },
-    {
-      "symbol": "SHW",
-      "why": "back under the range high",
+      "symbol": "SN",
+      "why": "time machine avg R -0.094 <= 0.000",
       "date": "2026-12-01"
     }
   ]
