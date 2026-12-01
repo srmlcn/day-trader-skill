@@ -1243,53 +1243,63 @@
   ],
   "skipped": [
     {
-      "symbol": "DELL",
-      "why": "time machine avg R -0.153 <= 0.000",
-      "date": "2026-12-01"
-    },
-    {
-      "symbol": "DIS",
+      "symbol": "ZS",
       "why": "back under the range high",
       "date": "2026-12-01"
     },
     {
-      "symbol": "EL",
+      "symbol": "CRWD",
       "why": "back under the range high",
       "date": "2026-12-01"
     },
     {
-      "symbol": "BA",
-      "why": "time machine avg R -0.101 <= 0.000",
-      "date": "2026-12-01"
-    },
-    {
-      "symbol": "U",
+      "symbol": "TXN",
       "why": "back under the range high",
       "date": "2026-12-01"
     },
     {
-      "symbol": "KDP",
+      "symbol": "TGT",
+      "why": "budget: one share of TGT costs $171.28, more than your cash limit (cash $614.23 in trader/portfolio.json minus the $500 buffer = $114.23 / 171.28). No order.",
+      "date": "2026-12-01"
+    },
+    {
+      "symbol": "TER",
       "why": "back under the range high",
       "date": "2026-12-01"
     },
     {
-      "symbol": "MAR",
+      "symbol": "UPS",
+      "why": "budget: one share of UPS costs $114.53, more than your cash limit (cash $614.23 in trader/portfolio.json minus the $500 buffer = $114.23 / 114.53). No order.",
+      "date": "2026-12-01"
+    },
+    {
+      "symbol": "GM",
+      "why": "time machine avg R -0.040 <= 0.000",
+      "date": "2026-12-01"
+    },
+    {
+      "symbol": "BKNG",
       "why": "back under the range high",
       "date": "2026-12-01"
     },
     {
-      "symbol": "CDNS",
-      "why": "back under the range high",
+      "symbol": "MMM",
+      "why": "budget: one share of MMM costs $189.75, more than your cash limit (cash $614.23 in trader/portfolio.json minus the $500 buffer = $114.23 / 189.75). No order.",
       "date": "2026-12-01"
     },
     {
-      "symbol": "RVMD",
-      "why": "back under the range midpoint",
+      "symbol": "GE",
+      "why": "budget: one share of GE costs $333.19, more than your cash limit (cash $614.23 in trader/portfolio.json minus the $500 buffer = $114.23 / 333.19). No order.",
       "date": "2026-12-01"
     },
     {
-      "symbol": "SPOT",
-      "why": "budget: one share of SPOT costs $628.50, more than your cash limit (cash $614.23 in trader/portfolio.json minus the $500 buffer = $114.23 / 628.50). No order.",
+      "symbol": "DASH",
+      "why": "budget: one share of DASH costs $167.98, more than your cash limit (cash $614.23 in trader/portfolio.json minus the $500 buffer = $114.23 / 167.98). No order.",
+      "date": "2026-12-01"
+    },
+    {
+      "symbol": "TRGP",
+      "why": "time machine avg R -0.128 <= 0.000",
       "date": "2026-12-01"
     }
   ]
