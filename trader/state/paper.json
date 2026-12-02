@@ -1339,7 +1339,52 @@
   ],
   "skipped": [
     {
+      "symbol": "GILD",
+      "why": "budget: one share of GILD costs $176.04, more than your cash limit (cash $530.59 in trader/portfolio.json minus the $500 buffer = $30.59 / 176.04). No order.",
+      "date": "2026-12-02"
+    },
+    {
+      "symbol": "PGR",
+      "why": "budget: one share of PGR costs $230.28, more than your cash limit (cash $530.59 in trader/portfolio.json minus the $500 buffer = $30.59 / 230.28). No order.",
+      "date": "2026-12-02"
+    },
+    {
+      "symbol": "UNH",
+      "why": "budget: one share of UNH costs $357.63, more than your cash limit (cash $530.59 in trader/portfolio.json minus the $500 buffer = $30.59 / 357.63). No order.",
+      "date": "2026-12-02"
+    },
+    {
+      "symbol": "KO",
+      "why": "back under the range high",
+      "date": "2026-12-02"
+    },
+    {
+      "symbol": "ICE",
+      "why": "back under the range high",
+      "date": "2026-12-02"
+    },
+    {
+      "symbol": "VZ",
+      "why": "time machine avg R -0.070 <= 0.000",
+      "date": "2026-12-02"
+    },
+    {
+      "symbol": "AZN",
+      "why": "time machine avg R -0.070 <= 0.000",
+      "date": "2026-12-02"
+    },
+    {
+      "symbol": "PDD",
+      "why": "back under the range high",
+      "date": "2026-12-02"
+    },
+    {
       "symbol": "INSM",
+      "why": "time machine avg R -0.039 <= 0.000",
+      "date": "2026-12-02"
+    },
+    {
+      "symbol": "ORLY",
       "why": "back under the range high",
       "date": "2026-12-02"
     },
@@ -1350,42 +1395,7 @@
     },
     {
       "symbol": "NVS",
-      "why": "time machine avg R -0.046 <= 0.000",
-      "date": "2026-12-02"
-    },
-    {
-      "symbol": "TSLA",
-      "why": "time machine avg R -0.041 <= 0.000",
-      "date": "2026-12-02"
-    },
-    {
-      "symbol": "PINS",
-      "why": "back under the range high",
-      "date": "2026-12-02"
-    },
-    {
-      "symbol": "ARGX",
-      "why": "back under the range high",
-      "date": "2026-12-02"
-    },
-    {
-      "symbol": "PM",
-      "why": "time machine avg R -0.065 <= 0.000",
-      "date": "2026-12-02"
-    },
-    {
-      "symbol": "PG",
-      "why": "budget: one share of PG costs $172.86, more than your cash limit (cash $530.59 in trader/portfolio.json minus the $500 buffer = $30.59 / 172.86). No order.",
-      "date": "2026-12-02"
-    },
-    {
-      "symbol": "NVO",
-      "why": "back under the range high",
-      "date": "2026-12-02"
-    },
-    {
-      "symbol": "BMY",
-      "why": "time machine avg R -0.022 <= 0.000",
+      "why": "time machine avg R -0.057 <= 0.000",
       "date": "2026-12-02"
     }
   ]
