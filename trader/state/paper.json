@@ -1339,63 +1339,63 @@
   ],
   "skipped": [
     {
-      "symbol": "GILD",
-      "why": "budget: one share of GILD costs $176.04, more than your cash limit (cash $530.59 in trader/portfolio.json minus the $500 buffer = $30.59 / 176.04). No order.",
+      "symbol": "DDOG",
+      "why": "time machine avg R -0.022 <= 0.000",
+      "date": "2026-12-02"
+    },
+    {
+      "symbol": "SMMT",
+      "why": "chase 1.05% over the range high (max 1.00%)",
+      "date": "2026-12-02"
+    },
+    {
+      "symbol": "PEP",
+      "why": "budget: one share of PEP costs $143.14, more than your cash limit (cash $530.59 in trader/portfolio.json minus the $500 buffer = $30.59 / 143.14). No order.",
+      "date": "2026-12-02"
+    },
+    {
+      "symbol": "SPOT",
+      "why": "time machine avg R -0.041 <= 0.000",
+      "date": "2026-12-02"
+    },
+    {
+      "symbol": "V",
+      "why": "back under the range high",
+      "date": "2026-12-02"
+    },
+    {
+      "symbol": "TMUS",
+      "why": "back under the range high",
       "date": "2026-12-02"
     },
     {
       "symbol": "PGR",
-      "why": "budget: one share of PGR costs $230.28, more than your cash limit (cash $530.59 in trader/portfolio.json minus the $500 buffer = $30.59 / 230.28). No order.",
+      "why": "back under the range high",
       "date": "2026-12-02"
     },
     {
       "symbol": "UNH",
-      "why": "budget: one share of UNH costs $357.63, more than your cash limit (cash $530.59 in trader/portfolio.json minus the $500 buffer = $30.59 / 357.63). No order.",
+      "why": "back under the range high",
       "date": "2026-12-02"
     },
     {
       "symbol": "KO",
-      "why": "back under the range high",
-      "date": "2026-12-02"
-    },
-    {
-      "symbol": "ICE",
-      "why": "back under the range high",
+      "why": "time machine avg R -0.051 <= 0.000",
       "date": "2026-12-02"
     },
     {
       "symbol": "VZ",
-      "why": "time machine avg R -0.070 <= 0.000",
+      "why": "time machine avg R -0.062 <= 0.000",
       "date": "2026-12-02"
     },
     {
       "symbol": "AZN",
-      "why": "time machine avg R -0.070 <= 0.000",
+      "why": "time machine avg R -0.116 <= 0.000",
       "date": "2026-12-02"
     },
     {
       "symbol": "PDD",
       "why": "back under the range high",
-      "date": "2026-12-02"
-    },
-    {
-      "symbol": "INSM",
-      "why": "time machine avg R -0.039 <= 0.000",
-      "date": "2026-12-02"
-    },
-    {
-      "symbol": "ORLY",
-      "why": "back under the range high",
-      "date": "2026-12-02"
-    },
-    {
-      "symbol": "ABNB",
-      "why": "back under the range high",
-      "date": "2026-12-02"
-    },
-    {
-      "symbol": "NVS",
-      "why": "time machine avg R -0.057 <= 0.000",
       "date": "2026-12-02"
     }
   ]
