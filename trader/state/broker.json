@@ -1439,6 +1439,58 @@
       "qty": "2",
       "price": 591.62,
       "plain": "SELL 2 STX at 591.62"
+    },
+    {
+      "at": "2026-12-02T10:22:59-05:00",
+      "date": "2026-12-02",
+      "index": 1,
+      "fingerprint": "72cd29e5f38962be",
+      "symbol": "MRSH",
+      "side": "buy",
+      "plain": "BUY 17 MRSH, market, good for today / stop-loss 213.20 / take-profit 214.88 / max loss about $14.28 if the stop fills at 213.20 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "17",
+      "kind": "entry",
+      "max_loss": 14.28,
+      "stop": 213.2,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-02T10:22:59-05:00",
+      "date": "2026-12-02",
+      "status": "filled",
+      "symbol": "MRSH",
+      "side": "buy",
+      "qty": "17",
+      "price": 214.15,
+      "plain": "BUY 17 MRSH at 214.15"
+    },
+    {
+      "at": "2026-12-02T10:22:59-05:00",
+      "date": "2026-12-02",
+      "index": 1,
+      "fingerprint": "37948df591eaa64c",
+      "symbol": "NEE",
+      "side": "buy",
+      "plain": "BUY 10 NEE, market, good for today / stop-loss 86.54 / take-profit 88.42 / max loss about $9.40 if the stop fills at 86.54 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "10",
+      "kind": "entry",
+      "max_loss": 9.4,
+      "stop": 86.54,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-02T10:22:59-05:00",
+      "date": "2026-12-02",
+      "status": "filled",
+      "symbol": "NEE",
+      "side": "buy",
+      "qty": "10",
+      "price": 87.52,
+      "plain": "BUY 10 NEE at 87.52"
     }
   ]
 }

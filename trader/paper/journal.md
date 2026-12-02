@@ -80,3 +80,5 @@
 - 2026-12-01 1:20 PM  BUY 2 STX @ 587.42  stop 569.66  target 604.60  max loss $34.94  (time machine avg R 0.062)
 - 2026-12-01 3:55 PM  SELL 6 TTWO @ 240.92  flat  P&L $-0.30  -0.01R
 - 2026-12-01 3:55 PM  SELL 2 STX @ 591.62  flat  P&L $+8.40  +0.24R
+- 2026-12-02 10:20 AM  BUY 17 MRSH @ 214.15  stop 213.20  target 214.88  max loss $14.28  (time machine avg R 0.006)
+- 2026-12-02 10:20 AM  BUY 10 NEE @ 87.52  stop 86.54  target 88.42  max loss $9.40  (time machine avg R 0.032)
