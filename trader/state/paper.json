@@ -1339,63 +1339,63 @@
   ],
   "skipped": [
     {
+      "symbol": "BKNG",
+      "why": "time machine avg R -0.096 <= 0.000",
+      "date": "2026-12-02"
+    },
+    {
+      "symbol": "DIS",
+      "why": "time machine avg R -0.045 <= 0.000",
+      "date": "2026-12-02"
+    },
+    {
+      "symbol": "PLTR",
+      "why": "back under the range high",
+      "date": "2026-12-02"
+    },
+    {
+      "symbol": "CSCO",
+      "why": "budget: one share of CSCO costs $101.89, more than your cash limit (cash $530.59 in trader/portfolio.json minus the $500 buffer = $30.59 / 101.89). No order.",
+      "date": "2026-12-02"
+    },
+    {
+      "symbol": "NXPI",
+      "why": "budget: one share of NXPI costs $268.52, more than your cash limit (cash $530.59 in trader/portfolio.json minus the $500 buffer = $30.59 / 268.52). No order.",
+      "date": "2026-12-02"
+    },
+    {
+      "symbol": "ASML",
+      "why": "time machine avg R -0.132 <= 0.000",
+      "date": "2026-12-02"
+    },
+    {
+      "symbol": "AVGO",
+      "why": "time machine avg R -0.077 <= 0.000",
+      "date": "2026-12-02"
+    },
+    {
+      "symbol": "SAP",
+      "why": "back under the range high",
+      "date": "2026-12-02"
+    },
+    {
+      "symbol": "ZS",
+      "why": "chase 1.51% over the range high (max 1.00%)",
+      "date": "2026-12-02"
+    },
+    {
+      "symbol": "CRWD",
+      "why": "chase 1.48% over the range high (max 1.00%)",
+      "date": "2026-12-02"
+    },
+    {
       "symbol": "DDOG",
-      "why": "time machine avg R -0.022 <= 0.000",
+      "why": "time machine avg R -0.094 <= 0.000",
       "date": "2026-12-02"
     },
     {
       "symbol": "SMMT",
-      "why": "chase 1.05% over the range high (max 1.00%)",
-      "date": "2026-12-02"
-    },
-    {
-      "symbol": "PEP",
-      "why": "budget: one share of PEP costs $143.14, more than your cash limit (cash $530.59 in trader/portfolio.json minus the $500 buffer = $30.59 / 143.14). No order.",
-      "date": "2026-12-02"
-    },
-    {
-      "symbol": "SPOT",
-      "why": "time machine avg R -0.041 <= 0.000",
-      "date": "2026-12-02"
-    },
-    {
-      "symbol": "V",
-      "why": "back under the range high",
-      "date": "2026-12-02"
-    },
-    {
-      "symbol": "TMUS",
-      "why": "back under the range high",
-      "date": "2026-12-02"
-    },
-    {
-      "symbol": "PGR",
-      "why": "back under the range high",
-      "date": "2026-12-02"
-    },
-    {
-      "symbol": "UNH",
-      "why": "back under the range high",
-      "date": "2026-12-02"
-    },
-    {
-      "symbol": "KO",
-      "why": "time machine avg R -0.051 <= 0.000",
-      "date": "2026-12-02"
-    },
-    {
-      "symbol": "VZ",
-      "why": "time machine avg R -0.062 <= 0.000",
-      "date": "2026-12-02"
-    },
-    {
-      "symbol": "AZN",
-      "why": "time machine avg R -0.116 <= 0.000",
-      "date": "2026-12-02"
-    },
-    {
-      "symbol": "PDD",
-      "why": "back under the range high",
+      "why": "chase 2.02% over the range high (max 1.00%)",
       "date": "2026-12-02"
     }
   ]
