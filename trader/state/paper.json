@@ -1,60 +1,5 @@
 {
-  "positions": [
-    {
-      "id": "2026-12-02-MRSH",
-      "symbol": "MRSH",
-      "date": "2026-12-02",
-      "qty": 17,
-      "fill": 214.15,
-      "ref": 214.04,
-      "fill_ts": 1796224800,
-      "fill_time": "10:20 AM",
-      "stop": 213.2,
-      "target": 214.88,
-      "risk_per_share": 0.84,
-      "max_loss": 14.28,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 214.0,
-        "low": 212.4,
-        "minutes": 15
-      },
-      "chase_pct": 0.019,
-      "timemachine": {
-        "avg_R": 0.006,
-        "p_target": 0.5026,
-        "p_stop": 0.4963,
-        "verdict": "Close to a coin flip: target first 50.3 % vs stop first 49.6 %."
-      }
-    },
-    {
-      "id": "2026-12-02-NEE",
-      "symbol": "NEE",
-      "date": "2026-12-02",
-      "qty": 10,
-      "fill": 87.52,
-      "ref": 87.48,
-      "fill_ts": 1796224800,
-      "fill_time": "10:20 AM",
-      "stop": 86.54,
-      "target": 88.42,
-      "risk_per_share": 0.94,
-      "max_loss": 9.4,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 86.91,
-        "low": 86.18,
-        "minutes": 15
-      },
-      "chase_pct": 0.656,
-      "timemachine": {
-        "avg_R": 0.032,
-        "p_target": 0.194,
-        "p_stop": 0.1469,
-        "verdict": "Leans toward the target: target first 19.4 % vs stop first 14.7 %."
-      }
-    }
-  ],
+  "positions": [],
   "closed": [
     {
       "id": "2026-11-11-TLN",
@@ -1335,6 +1280,70 @@
       "exit_time": "3:55 PM",
       "pnl": 8.4,
       "R": 0.24
+    },
+    {
+      "id": "2026-12-02-MRSH",
+      "symbol": "MRSH",
+      "date": "2026-12-02",
+      "qty": 17,
+      "fill": 214.15,
+      "ref": 214.04,
+      "fill_ts": 1796224800,
+      "fill_time": "10:20 AM",
+      "stop": 213.2,
+      "target": 214.88,
+      "risk_per_share": 0.84,
+      "max_loss": 14.28,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 214.0,
+        "low": 212.4,
+        "minutes": 15
+      },
+      "chase_pct": 0.019,
+      "timemachine": {
+        "avg_R": 0.006,
+        "p_target": 0.5026,
+        "p_stop": 0.4963,
+        "verdict": "Close to a coin flip: target first 50.3 % vs stop first 49.6 %."
+      },
+      "exit": 214.6,
+      "exit_reason": "flat",
+      "exit_time": "3:55 PM",
+      "pnl": 7.65,
+      "R": 0.536
+    },
+    {
+      "id": "2026-12-02-NEE",
+      "symbol": "NEE",
+      "date": "2026-12-02",
+      "qty": 10,
+      "fill": 87.52,
+      "ref": 87.48,
+      "fill_ts": 1796224800,
+      "fill_time": "10:20 AM",
+      "stop": 86.54,
+      "target": 88.42,
+      "risk_per_share": 0.94,
+      "max_loss": 9.4,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 86.91,
+        "low": 86.18,
+        "minutes": 15
+      },
+      "chase_pct": 0.656,
+      "timemachine": {
+        "avg_R": 0.032,
+        "p_target": 0.194,
+        "p_stop": 0.1469,
+        "verdict": "Leans toward the target: target first 19.4 % vs stop first 14.7 %."
+      },
+      "exit": 87.48,
+      "exit_reason": "flat",
+      "exit_time": "3:55 PM",
+      "pnl": -0.4,
+      "R": -0.043
     }
   ],
   "skipped": [

@@ -1,29 +1,4 @@
 {
-  "cash": 530.59,
-  "positions": [
-    {
-      "ticker": "MRSH",
-      "shares": 17.0,
-      "lots": [
-        {
-          "id": "MRSH-1",
-          "date": "2026-12-02",
-          "shares": 17.0,
-          "cost": 3640.55
-        }
-      ]
-    },
-    {
-      "ticker": "NEE",
-      "shares": 10.0,
-      "lots": [
-        {
-          "id": "NEE-1",
-          "date": "2026-12-02",
-          "shares": 10.0,
-          "cost": 875.2
-        }
-      ]
-    }
-  ]
+  "cash": 5053.59,
+  "positions": []
 }

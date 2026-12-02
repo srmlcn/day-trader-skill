@@ -1491,6 +1491,26 @@
       "qty": "10",
       "price": 87.52,
       "plain": "BUY 10 NEE at 87.52"
+    },
+    {
+      "at": "2026-12-02T15:55:00-05:00",
+      "date": "2026-12-02",
+      "status": "filled",
+      "symbol": "MRSH",
+      "side": "sell",
+      "qty": "17",
+      "price": 214.6,
+      "plain": "SELL 17 MRSH at 214.60"
+    },
+    {
+      "at": "2026-12-02T15:55:00-05:00",
+      "date": "2026-12-02",
+      "status": "filled",
+      "symbol": "NEE",
+      "side": "sell",
+      "qty": "10",
+      "price": 87.48,
+      "plain": "SELL 10 NEE at 87.48"
     }
   ]
 }

@@ -82,3 +82,5 @@
 - 2026-12-01 3:55 PM  SELL 2 STX @ 591.62  flat  P&L $+8.40  +0.24R
 - 2026-12-02 10:20 AM  BUY 17 MRSH @ 214.15  stop 213.20  target 214.88  max loss $14.28  (time machine avg R 0.006)
 - 2026-12-02 10:20 AM  BUY 10 NEE @ 87.52  stop 86.54  target 88.42  max loss $9.40  (time machine avg R 0.032)
+- 2026-12-02 3:55 PM  SELL 17 MRSH @ 214.60  flat  P&L $+7.65  +0.54R
+- 2026-12-02 3:55 PM  SELL 10 NEE @ 87.48  flat  P&L $-0.40  -0.04R
