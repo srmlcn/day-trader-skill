@@ -1339,13 +1339,23 @@
   ],
   "skipped": [
     {
+      "symbol": "ELV",
+      "why": "time machine avg R -0.080 <= 0.000",
+      "date": "2026-12-02"
+    },
+    {
+      "symbol": "HUM",
+      "why": "chase 1.16% over the range high (max 1.00%)",
+      "date": "2026-12-02"
+    },
+    {
       "symbol": "BKNG",
-      "why": "time machine avg R -0.096 <= 0.000",
+      "why": "time machine avg R -0.072 <= 0.000",
       "date": "2026-12-02"
     },
     {
       "symbol": "DIS",
-      "why": "time machine avg R -0.045 <= 0.000",
+      "why": "budget: one share of DIS costs $131.10, more than your cash limit (cash $530.59 in trader/portfolio.json minus the $500 buffer = $30.59 / 131.10). No order.",
       "date": "2026-12-02"
     },
     {
@@ -1355,22 +1365,22 @@
     },
     {
       "symbol": "CSCO",
-      "why": "budget: one share of CSCO costs $101.89, more than your cash limit (cash $530.59 in trader/portfolio.json minus the $500 buffer = $30.59 / 101.89). No order.",
+      "why": "time machine avg R -0.184 <= 0.000",
       "date": "2026-12-02"
     },
     {
       "symbol": "NXPI",
-      "why": "budget: one share of NXPI costs $268.52, more than your cash limit (cash $530.59 in trader/portfolio.json minus the $500 buffer = $30.59 / 268.52). No order.",
+      "why": "back under the range high",
       "date": "2026-12-02"
     },
     {
       "symbol": "ASML",
-      "why": "time machine avg R -0.132 <= 0.000",
+      "why": "time machine avg R -0.185 <= 0.000",
       "date": "2026-12-02"
     },
     {
       "symbol": "AVGO",
-      "why": "time machine avg R -0.077 <= 0.000",
+      "why": "time machine avg R -0.089 <= 0.000",
       "date": "2026-12-02"
     },
     {
@@ -1380,22 +1390,12 @@
     },
     {
       "symbol": "ZS",
-      "why": "chase 1.51% over the range high (max 1.00%)",
-      "date": "2026-12-02"
-    },
-    {
-      "symbol": "CRWD",
-      "why": "chase 1.48% over the range high (max 1.00%)",
+      "why": "chase 2.45% over the range high (max 1.00%)",
       "date": "2026-12-02"
     },
     {
       "symbol": "DDOG",
-      "why": "time machine avg R -0.094 <= 0.000",
-      "date": "2026-12-02"
-    },
-    {
-      "symbol": "SMMT",
-      "why": "chase 2.02% over the range high (max 1.00%)",
+      "why": "chase 1.45% over the range high (max 1.00%)",
       "date": "2026-12-02"
     }
   ]
