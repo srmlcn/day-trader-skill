@@ -1,5 +1,33 @@
 {
-  "positions": [],
+  "positions": [
+    {
+      "id": "2026-12-03-CBRS",
+      "symbol": "CBRS",
+      "date": "2026-12-03",
+      "qty": 24,
+      "fill": 124.56,
+      "ref": 124.5,
+      "fill_ts": 1796311200,
+      "fill_time": "10:20 AM",
+      "stop": 122.43,
+      "target": 126.57,
+      "risk_per_share": 2.07,
+      "max_loss": 49.68,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 124.32,
+        "low": 120.55,
+        "minutes": 15
+      },
+      "chase_pct": 0.145,
+      "timemachine": {
+        "avg_R": 0.016,
+        "p_target": 0.5068,
+        "p_stop": 0.4904,
+        "verdict": "Close to a coin flip: target first 50.7 % vs stop first 49.0 %."
+      }
+    }
+  ],
   "closed": [
     {
       "id": "2026-11-11-TLN",
@@ -1348,64 +1376,59 @@
   ],
   "skipped": [
     {
-      "symbol": "ELV",
+      "symbol": "MCHP",
+      "why": "time machine avg R -0.077 <= 0.000",
+      "date": "2026-12-03"
+    },
+    {
+      "symbol": "AMD",
+      "why": "time machine avg R -0.098 <= 0.000",
+      "date": "2026-12-03"
+    },
+    {
+      "symbol": "INFQ",
+      "why": "time machine avg R -0.058 <= 0.000",
+      "date": "2026-12-03"
+    },
+    {
+      "symbol": "INTC",
+      "why": "time machine avg R -0.063 <= 0.000",
+      "date": "2026-12-03"
+    },
+    {
+      "symbol": "LITE",
       "why": "time machine avg R -0.080 <= 0.000",
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
-      "symbol": "HUM",
-      "why": "chase 1.16% over the range high (max 1.00%)",
-      "date": "2026-12-02"
+      "symbol": "SKHY",
+      "why": "time machine avg R -0.148 <= 0.000",
+      "date": "2026-12-03"
     },
     {
-      "symbol": "BKNG",
-      "why": "time machine avg R -0.072 <= 0.000",
-      "date": "2026-12-02"
+      "symbol": "GLXY",
+      "why": "time machine avg R -0.077 <= 0.000",
+      "date": "2026-12-03"
     },
     {
-      "symbol": "DIS",
-      "why": "budget: one share of DIS costs $131.10, more than your cash limit (cash $530.59 in trader/portfolio.json minus the $500 buffer = $30.59 / 131.10). No order.",
-      "date": "2026-12-02"
+      "symbol": "MRVL",
+      "why": "time machine avg R -0.016 <= 0.000",
+      "date": "2026-12-03"
     },
     {
-      "symbol": "PLTR",
-      "why": "back under the range high",
-      "date": "2026-12-02"
+      "symbol": "ASX",
+      "why": "time machine avg R -0.028 <= 0.000",
+      "date": "2026-12-03"
     },
     {
-      "symbol": "CSCO",
-      "why": "time machine avg R -0.184 <= 0.000",
-      "date": "2026-12-02"
+      "symbol": "WULF",
+      "why": "time machine avg R -0.015 <= 0.000",
+      "date": "2026-12-03"
     },
     {
-      "symbol": "NXPI",
-      "why": "back under the range high",
-      "date": "2026-12-02"
-    },
-    {
-      "symbol": "ASML",
-      "why": "time machine avg R -0.185 <= 0.000",
-      "date": "2026-12-02"
-    },
-    {
-      "symbol": "AVGO",
-      "why": "time machine avg R -0.089 <= 0.000",
-      "date": "2026-12-02"
-    },
-    {
-      "symbol": "SAP",
-      "why": "back under the range high",
-      "date": "2026-12-02"
-    },
-    {
-      "symbol": "ZS",
-      "why": "chase 2.45% over the range high (max 1.00%)",
-      "date": "2026-12-02"
-    },
-    {
-      "symbol": "DDOG",
-      "why": "chase 1.45% over the range high (max 1.00%)",
-      "date": "2026-12-02"
+      "symbol": "IREN",
+      "why": "time machine avg R -0.084 <= 0.000",
+      "date": "2026-12-03"
     }
   ]
 }

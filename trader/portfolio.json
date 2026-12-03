@@ -1,4 +1,17 @@
 {
-  "cash": 5053.59,
-  "positions": []
+  "cash": 2064.15,
+  "positions": [
+    {
+      "ticker": "CBRS",
+      "shares": 24.0,
+      "lots": [
+        {
+          "id": "CBRS-1",
+          "date": "2026-12-03",
+          "shares": 24.0,
+          "cost": 2989.44
+        }
+      ]
+    }
+  ]
 }

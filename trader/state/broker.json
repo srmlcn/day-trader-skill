@@ -1511,6 +1511,32 @@
       "qty": "10",
       "price": 87.48,
       "plain": "SELL 10 NEE at 87.48"
+    },
+    {
+      "at": "2026-12-03T10:23:14-05:00",
+      "date": "2026-12-03",
+      "index": 1,
+      "fingerprint": "d3866c163ec34889",
+      "symbol": "CBRS",
+      "side": "buy",
+      "plain": "BUY 24 CBRS, market, good for today / stop-loss 122.43 / take-profit 126.57 / max loss about $49.68 if the stop fills at 122.43 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "24",
+      "kind": "entry",
+      "max_loss": 49.68,
+      "stop": 122.43,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-03T10:23:14-05:00",
+      "date": "2026-12-03",
+      "status": "filled",
+      "symbol": "CBRS",
+      "side": "buy",
+      "qty": "24",
+      "price": 124.56,
+      "plain": "BUY 24 CBRS at 124.56"
     }
   ]
 }
