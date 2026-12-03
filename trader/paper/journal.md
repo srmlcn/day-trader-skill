@@ -85,3 +85,6 @@
 - 2026-12-02 3:55 PM  SELL 17 MRSH @ 214.60  flat  P&L $+7.65  +0.54R
 - 2026-12-02 3:55 PM  SELL 10 NEE @ 87.48  flat  P&L $-0.40  -0.04R
 - 2026-12-03 10:20 AM  BUY 24 CBRS @ 124.56  stop 122.43  target 126.57  max loss $49.68  (time machine avg R 0.016)
+- 2026-12-03 10:35 AM  SELL 24 CBRS @ 122.43  stop  P&L $-51.12  -1.03R
+- 2026-12-03 11:20 AM  BUY 11 LNG @ 326.10  stop 324.02  target 327.86  max loss $21.12  (time machine avg R 0.018)
+- 2026-12-03 11:20 AM  BUY 3 SN @ 256.62  stop 253.13  target 259.85  max loss $10.08  (time machine avg R 0.097)

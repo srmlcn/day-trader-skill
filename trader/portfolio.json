@@ -1,15 +1,27 @@
 {
-  "cash": 2064.15,
+  "cash": 645.51,
   "positions": [
     {
-      "ticker": "CBRS",
-      "shares": 24.0,
+      "ticker": "LNG",
+      "shares": 11.0,
       "lots": [
         {
-          "id": "CBRS-1",
+          "id": "LNG-1",
           "date": "2026-12-03",
-          "shares": 24.0,
-          "cost": 2989.44
+          "shares": 11.0,
+          "cost": 3587.1
+        }
+      ]
+    },
+    {
+      "ticker": "SN",
+      "shares": 3.0,
+      "lots": [
+        {
+          "id": "SN-1",
+          "date": "2026-12-03",
+          "shares": 3.0,
+          "cost": 769.86
         }
       ]
     }

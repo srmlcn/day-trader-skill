@@ -1537,6 +1537,68 @@
       "qty": "24",
       "price": 124.56,
       "plain": "BUY 24 CBRS at 124.56"
+    },
+    {
+      "at": "2026-12-03T10:35:00-05:00",
+      "date": "2026-12-03",
+      "status": "filled",
+      "symbol": "CBRS",
+      "side": "sell",
+      "qty": "24",
+      "price": 122.43,
+      "plain": "SELL 24 CBRS at 122.43"
+    },
+    {
+      "at": "2026-12-03T11:23:24-05:00",
+      "date": "2026-12-03",
+      "index": 1,
+      "fingerprint": "a42622c381ef30c2",
+      "symbol": "LNG",
+      "side": "buy",
+      "plain": "BUY 11 LNG, market, good for today / stop-loss 324.02 / take-profit 327.86 / max loss about $21.12 if the stop fills at 324.02 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "11",
+      "kind": "entry",
+      "max_loss": 21.12,
+      "stop": 324.02,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-03T11:23:24-05:00",
+      "date": "2026-12-03",
+      "status": "filled",
+      "symbol": "LNG",
+      "side": "buy",
+      "qty": "11",
+      "price": 326.1,
+      "plain": "BUY 11 LNG at 326.10"
+    },
+    {
+      "at": "2026-12-03T11:23:24-05:00",
+      "date": "2026-12-03",
+      "index": 1,
+      "fingerprint": "385b9cc383d05c13",
+      "symbol": "SN",
+      "side": "buy",
+      "plain": "BUY 3 SN, market, good for today / stop-loss 253.13 / take-profit 259.85 / max loss about $10.08 if the stop fills at 253.13 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "3",
+      "kind": "entry",
+      "max_loss": 10.08,
+      "stop": 253.13,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-03T11:23:24-05:00",
+      "date": "2026-12-03",
+      "status": "filled",
+      "symbol": "SN",
+      "side": "buy",
+      "qty": "3",
+      "price": 256.62,
+      "plain": "BUY 3 SN at 256.62"
     }
   ]
 }

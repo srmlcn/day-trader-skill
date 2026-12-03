@@ -1,30 +1,57 @@
 {
   "positions": [
     {
-      "id": "2026-12-03-CBRS",
-      "symbol": "CBRS",
+      "id": "2026-12-03-LNG",
+      "symbol": "LNG",
       "date": "2026-12-03",
-      "qty": 24,
-      "fill": 124.56,
-      "ref": 124.5,
-      "fill_ts": 1796311200,
-      "fill_time": "10:20 AM",
-      "stop": 122.43,
-      "target": 126.57,
-      "risk_per_share": 2.07,
-      "max_loss": 49.68,
+      "qty": 11,
+      "fill": 326.1,
+      "ref": 325.94,
+      "fill_ts": 1796314800,
+      "fill_time": "11:20 AM",
+      "stop": 324.02,
+      "target": 327.86,
+      "risk_per_share": 1.92,
+      "max_loss": 21.12,
       "flat_by": "15:55",
       "opening_range": {
-        "high": 124.32,
-        "low": 120.55,
+        "high": 325.89,
+        "low": 322.16,
         "minutes": 15
       },
-      "chase_pct": 0.145,
+      "chase_pct": 0.015,
       "timemachine": {
-        "avg_R": 0.016,
-        "p_target": 0.5068,
-        "p_stop": 0.4904,
-        "verdict": "Close to a coin flip: target first 50.7 % vs stop first 49.0 %."
+        "avg_R": 0.018,
+        "p_target": 0.4893,
+        "p_stop": 0.4698,
+        "verdict": "Close to a coin flip: target first 48.9 % vs stop first 47.0 %."
+      }
+    },
+    {
+      "id": "2026-12-03-SN",
+      "symbol": "SN",
+      "date": "2026-12-03",
+      "qty": 3,
+      "fill": 256.62,
+      "ref": 256.49,
+      "fill_ts": 1796314800,
+      "fill_time": "11:20 AM",
+      "stop": 253.13,
+      "target": 259.85,
+      "risk_per_share": 3.36,
+      "max_loss": 10.08,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 255.0,
+        "low": 251.27,
+        "minutes": 15
+      },
+      "chase_pct": 0.584,
+      "timemachine": {
+        "avg_R": 0.097,
+        "p_target": 0.4426,
+        "p_stop": 0.3453,
+        "verdict": "Leans toward the target: target first 44.3 % vs stop first 34.5 %."
       }
     }
   ],
@@ -1372,62 +1399,89 @@
       "exit_time": "3:55 PM",
       "pnl": -0.4,
       "R": -0.043
+    },
+    {
+      "id": "2026-12-03-CBRS",
+      "symbol": "CBRS",
+      "date": "2026-12-03",
+      "qty": 24,
+      "fill": 124.56,
+      "ref": 124.5,
+      "fill_ts": 1796311200,
+      "fill_time": "10:20 AM",
+      "stop": 122.43,
+      "target": 126.57,
+      "risk_per_share": 2.07,
+      "max_loss": 49.68,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 124.32,
+        "low": 120.55,
+        "minutes": 15
+      },
+      "chase_pct": 0.145,
+      "timemachine": {
+        "avg_R": 0.016,
+        "p_target": 0.5068,
+        "p_stop": 0.4904,
+        "verdict": "Close to a coin flip: target first 50.7 % vs stop first 49.0 %."
+      },
+      "exit": 122.43,
+      "exit_reason": "stop",
+      "exit_time": "10:35 AM",
+      "pnl": -51.12,
+      "R": -1.029
     }
   ],
   "skipped": [
     {
-      "symbol": "MCHP",
-      "why": "time machine avg R -0.077 <= 0.000",
+      "symbol": "DELL",
+      "why": "back under the range high",
       "date": "2026-12-03"
     },
     {
-      "symbol": "AMD",
-      "why": "time machine avg R -0.098 <= 0.000",
+      "symbol": "JPM",
+      "why": "time machine avg R -0.019 <= 0.000",
       "date": "2026-12-03"
     },
     {
-      "symbol": "INFQ",
-      "why": "time machine avg R -0.058 <= 0.000",
+      "symbol": "AMZN",
+      "why": "back under the range high",
       "date": "2026-12-03"
     },
     {
-      "symbol": "INTC",
-      "why": "time machine avg R -0.063 <= 0.000",
+      "symbol": "FFIV",
+      "why": "time machine avg R -0.033 <= 0.000",
       "date": "2026-12-03"
     },
     {
-      "symbol": "LITE",
-      "why": "time machine avg R -0.080 <= 0.000",
+      "symbol": "HPE",
+      "why": "time machine avg R -0.050 <= 0.000",
       "date": "2026-12-03"
     },
     {
-      "symbol": "SKHY",
-      "why": "time machine avg R -0.148 <= 0.000",
+      "symbol": "GOOGL",
+      "why": "back under the range high",
       "date": "2026-12-03"
     },
     {
-      "symbol": "GLXY",
-      "why": "time machine avg R -0.077 <= 0.000",
+      "symbol": "GOOG",
+      "why": "back under the range high",
       "date": "2026-12-03"
     },
     {
-      "symbol": "MRVL",
-      "why": "time machine avg R -0.016 <= 0.000",
+      "symbol": "ASTS",
+      "why": "back under the range midpoint",
       "date": "2026-12-03"
     },
     {
-      "symbol": "ASX",
-      "why": "time machine avg R -0.028 <= 0.000",
+      "symbol": "CRCL",
+      "why": "back under the range high",
       "date": "2026-12-03"
     },
     {
-      "symbol": "WULF",
-      "why": "time machine avg R -0.015 <= 0.000",
-      "date": "2026-12-03"
-    },
-    {
-      "symbol": "IREN",
-      "why": "time machine avg R -0.084 <= 0.000",
+      "symbol": "SPCX",
+      "why": "back under the range high",
       "date": "2026-12-03"
     }
   ]
