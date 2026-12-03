@@ -1,17 +1,4 @@
 {
-  "cash": 4209.73,
-  "positions": [
-    {
-      "ticker": "SN",
-      "shares": 3.0,
-      "lots": [
-        {
-          "id": "SN-1",
-          "date": "2026-12-03",
-          "shares": 3.0,
-          "cost": 769.86
-        }
-      ]
-    }
-  ]
+  "cash": 4981.69,
+  "positions": []
 }

@@ -1609,6 +1609,16 @@
       "qty": "11",
       "price": 324.02,
       "plain": "SELL 11 LNG at 324.02"
+    },
+    {
+      "at": "2026-12-03T15:55:00-05:00",
+      "date": "2026-12-03",
+      "status": "filled",
+      "symbol": "SN",
+      "side": "sell",
+      "qty": "3",
+      "price": 257.32,
+      "plain": "SELL 3 SN at 257.32"
     }
   ]
 }

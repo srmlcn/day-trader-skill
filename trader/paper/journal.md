@@ -89,3 +89,4 @@
 - 2026-12-03 11:20 AM  BUY 11 LNG @ 326.10  stop 324.02  target 327.86  max loss $21.12  (time machine avg R 0.018)
 - 2026-12-03 11:20 AM  BUY 3 SN @ 256.62  stop 253.13  target 259.85  max loss $10.08  (time machine avg R 0.097)
 - 2026-12-03 1:10 PM  SELL 11 LNG @ 324.02  stop  P&L $-22.88  -1.08R
+- 2026-12-03 3:55 PM  SELL 3 SN @ 257.32  flat  P&L $+2.10  +0.21R
