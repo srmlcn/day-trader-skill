@@ -1,33 +1,6 @@
 {
   "positions": [
     {
-      "id": "2026-12-03-LNG",
-      "symbol": "LNG",
-      "date": "2026-12-03",
-      "qty": 11,
-      "fill": 326.1,
-      "ref": 325.94,
-      "fill_ts": 1796314800,
-      "fill_time": "11:20 AM",
-      "stop": 324.02,
-      "target": 327.86,
-      "risk_per_share": 1.92,
-      "max_loss": 21.12,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 325.89,
-        "low": 322.16,
-        "minutes": 15
-      },
-      "chase_pct": 0.015,
-      "timemachine": {
-        "avg_R": 0.018,
-        "p_target": 0.4893,
-        "p_stop": 0.4698,
-        "verdict": "Close to a coin flip: target first 48.9 % vs stop first 47.0 %."
-      }
-    },
-    {
       "id": "2026-12-03-SN",
       "symbol": "SN",
       "date": "2026-12-03",
@@ -1431,6 +1404,38 @@
       "exit_time": "10:35 AM",
       "pnl": -51.12,
       "R": -1.029
+    },
+    {
+      "id": "2026-12-03-LNG",
+      "symbol": "LNG",
+      "date": "2026-12-03",
+      "qty": 11,
+      "fill": 326.1,
+      "ref": 325.94,
+      "fill_ts": 1796314800,
+      "fill_time": "11:20 AM",
+      "stop": 324.02,
+      "target": 327.86,
+      "risk_per_share": 1.92,
+      "max_loss": 21.12,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 325.89,
+        "low": 322.16,
+        "minutes": 15
+      },
+      "chase_pct": 0.015,
+      "timemachine": {
+        "avg_R": 0.018,
+        "p_target": 0.4893,
+        "p_stop": 0.4698,
+        "verdict": "Close to a coin flip: target first 48.9 % vs stop first 47.0 %."
+      },
+      "exit": 324.02,
+      "exit_reason": "stop",
+      "exit_time": "1:10 PM",
+      "pnl": -22.88,
+      "R": -1.083
     }
   ],
   "skipped": [

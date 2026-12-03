@@ -1,18 +1,6 @@
 {
-  "cash": 645.51,
+  "cash": 4209.73,
   "positions": [
-    {
-      "ticker": "LNG",
-      "shares": 11.0,
-      "lots": [
-        {
-          "id": "LNG-1",
-          "date": "2026-12-03",
-          "shares": 11.0,
-          "cost": 3587.1
-        }
-      ]
-    },
     {
       "ticker": "SN",
       "shares": 3.0,
