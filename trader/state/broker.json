@@ -1717,6 +1717,16 @@
       "qty": "2",
       "price": 153.78,
       "plain": "SELL 2 CHTR at 153.78"
+    },
+    {
+      "at": "2026-12-04T13:05:00-05:00",
+      "date": "2026-12-04",
+      "status": "filled",
+      "symbol": "ISRG",
+      "side": "sell",
+      "qty": "1",
+      "price": 423.33,
+      "plain": "SELL 1 ISRG at 423.33"
     }
   ]
 }

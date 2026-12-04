@@ -1,33 +1,5 @@
 {
-  "positions": [
-    {
-      "id": "2026-12-04-ISRG",
-      "symbol": "ISRG",
-      "date": "2026-12-04",
-      "qty": 1,
-      "fill": 429.16,
-      "ref": 428.95,
-      "fill_ts": 1796397600,
-      "fill_time": "10:20 AM",
-      "stop": 423.33,
-      "target": 434.57,
-      "risk_per_share": 5.62,
-      "max_loss": 5.62,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 428.67,
-        "low": 418.0,
-        "minutes": 15
-      },
-      "chase_pct": 0.065,
-      "timemachine": {
-        "avg_R": 0.103,
-        "p_target": 0.3591,
-        "p_stop": 0.2402,
-        "verdict": "Leans toward the target: target first 35.9 % vs stop first 24.0 %."
-      }
-    }
-  ],
+  "positions": [],
   "closed": [
     {
       "id": "2026-11-11-TLN",
@@ -1532,6 +1504,38 @@
       "exit_time": "11:00 AM",
       "pnl": -3.26,
       "R": -1.052
+    },
+    {
+      "id": "2026-12-04-ISRG",
+      "symbol": "ISRG",
+      "date": "2026-12-04",
+      "qty": 1,
+      "fill": 429.16,
+      "ref": 428.95,
+      "fill_ts": 1796397600,
+      "fill_time": "10:20 AM",
+      "stop": 423.33,
+      "target": 434.57,
+      "risk_per_share": 5.62,
+      "max_loss": 5.62,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 428.67,
+        "low": 418.0,
+        "minutes": 15
+      },
+      "chase_pct": 0.065,
+      "timemachine": {
+        "avg_R": 0.103,
+        "p_target": 0.3591,
+        "p_stop": 0.2402,
+        "verdict": "Leans toward the target: target first 35.9 % vs stop first 24.0 %."
+      },
+      "exit": 423.33,
+      "exit_reason": "stop",
+      "exit_time": "1:05 PM",
+      "pnl": -5.83,
+      "R": -1.037
     }
   ],
   "skipped": [

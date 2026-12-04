@@ -95,3 +95,4 @@
 - 2026-12-04 10:20 AM  BUY 2 CHTR @ 155.41  stop 153.78  target 156.88  max loss $3.10  (time machine avg R 0.091)
 - 2026-12-04 10:45 AM  SELL 53 D @ 69.81  stop  P&L $-12.72  -1.20R
 - 2026-12-04 11:00 AM  SELL 2 CHTR @ 153.78  stop  P&L $-3.26  -1.05R
+- 2026-12-04 1:05 PM  SELL 1 ISRG @ 423.33  stop  P&L $-5.83  -1.04R

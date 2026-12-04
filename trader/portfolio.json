@@ -1,17 +1,4 @@
 {
-  "cash": 4536.55,
-  "positions": [
-    {
-      "ticker": "ISRG",
-      "shares": 1.0,
-      "lots": [
-        {
-          "id": "ISRG-1",
-          "date": "2026-12-04",
-          "shares": 1.0,
-          "cost": 429.16
-        }
-      ]
-    }
-  ]
+  "cash": 4959.88,
+  "positions": []
 }
