@@ -90,3 +90,6 @@
 - 2026-12-03 11:20 AM  BUY 3 SN @ 256.62  stop 253.13  target 259.85  max loss $10.08  (time machine avg R 0.097)
 - 2026-12-03 1:10 PM  SELL 11 LNG @ 324.02  stop  P&L $-22.88  -1.08R
 - 2026-12-03 3:55 PM  SELL 3 SN @ 257.32  flat  P&L $+2.10  +0.21R
+- 2026-12-04 10:20 AM  BUY 53 D @ 70.05  stop 69.81  target 70.21  max loss $10.60  (time machine avg R 0.158)
+- 2026-12-04 10:20 AM  BUY 1 ISRG @ 429.16  stop 423.33  target 434.57  max loss $5.62  (time machine avg R 0.103)
+- 2026-12-04 10:20 AM  BUY 2 CHTR @ 155.41  stop 153.78  target 156.88  max loss $3.10  (time machine avg R 0.091)

@@ -1,5 +1,87 @@
 {
-  "positions": [],
+  "positions": [
+    {
+      "id": "2026-12-04-D",
+      "symbol": "D",
+      "date": "2026-12-04",
+      "qty": 53,
+      "fill": 70.05,
+      "ref": 70.01,
+      "fill_ts": 1796397600,
+      "fill_time": "10:20 AM",
+      "stop": 69.81,
+      "target": 70.21,
+      "risk_per_share": 0.2,
+      "max_loss": 10.6,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 70.01,
+        "low": 69.61,
+        "minutes": 15
+      },
+      "chase_pct": 0.0,
+      "timemachine": {
+        "avg_R": 0.158,
+        "p_target": 0.5787,
+        "p_stop": 0.4211,
+        "verdict": "Leans toward the target: target first 57.9 % vs stop first 42.1 %."
+      }
+    },
+    {
+      "id": "2026-12-04-ISRG",
+      "symbol": "ISRG",
+      "date": "2026-12-04",
+      "qty": 1,
+      "fill": 429.16,
+      "ref": 428.95,
+      "fill_ts": 1796397600,
+      "fill_time": "10:20 AM",
+      "stop": 423.33,
+      "target": 434.57,
+      "risk_per_share": 5.62,
+      "max_loss": 5.62,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 428.67,
+        "low": 418.0,
+        "minutes": 15
+      },
+      "chase_pct": 0.065,
+      "timemachine": {
+        "avg_R": 0.103,
+        "p_target": 0.3591,
+        "p_stop": 0.2402,
+        "verdict": "Leans toward the target: target first 35.9 % vs stop first 24.0 %."
+      }
+    },
+    {
+      "id": "2026-12-04-CHTR",
+      "symbol": "CHTR",
+      "date": "2026-12-04",
+      "qty": 2,
+      "fill": 155.41,
+      "ref": 155.33,
+      "fill_ts": 1796397600,
+      "fill_time": "10:20 AM",
+      "stop": 153.78,
+      "target": 156.88,
+      "risk_per_share": 1.55,
+      "max_loss": 3.1,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 155.2,
+        "low": 152.36,
+        "minutes": 15
+      },
+      "chase_pct": 0.084,
+      "timemachine": {
+        "avg_R": 0.091,
+        "p_target": 0.5435,
+        "p_stop": 0.4522,
+        "verdict": "Close to a coin flip: target first 54.4 % vs stop first 45.2 %."
+      }
+    }
+  ],
   "closed": [
     {
       "id": "2026-11-11-TLN",
@@ -1444,54 +1526,24 @@
   ],
   "skipped": [
     {
-      "symbol": "DELL",
-      "why": "back under the range high",
-      "date": "2026-12-03"
+      "symbol": "REGN",
+      "why": "time machine avg R -0.026 <= 0.000",
+      "date": "2026-12-04"
     },
     {
-      "symbol": "JPM",
-      "why": "time machine avg R -0.019 <= 0.000",
-      "date": "2026-12-03"
+      "symbol": "AZN",
+      "why": "time machine avg R -0.016 <= 0.000",
+      "date": "2026-12-04"
     },
     {
-      "symbol": "AMZN",
-      "why": "back under the range high",
-      "date": "2026-12-03"
+      "symbol": "LMT",
+      "why": "time machine avg R -0.048 <= 0.000",
+      "date": "2026-12-04"
     },
     {
-      "symbol": "FFIV",
-      "why": "time machine avg R -0.033 <= 0.000",
-      "date": "2026-12-03"
-    },
-    {
-      "symbol": "HPE",
-      "why": "time machine avg R -0.050 <= 0.000",
-      "date": "2026-12-03"
-    },
-    {
-      "symbol": "GOOGL",
-      "why": "back under the range high",
-      "date": "2026-12-03"
-    },
-    {
-      "symbol": "GOOG",
-      "why": "back under the range high",
-      "date": "2026-12-03"
-    },
-    {
-      "symbol": "ASTS",
-      "why": "back under the range midpoint",
-      "date": "2026-12-03"
-    },
-    {
-      "symbol": "CRCL",
-      "why": "back under the range high",
-      "date": "2026-12-03"
-    },
-    {
-      "symbol": "SPCX",
-      "why": "back under the range high",
-      "date": "2026-12-03"
+      "symbol": "SHW",
+      "why": "budget: one share of SHW costs $367.26, more than your cash limit (cash $839.88 in trader/portfolio.json minus the $500 buffer = $339.88 / 367.26). No order.",
+      "date": "2026-12-04"
     }
   ]
 }

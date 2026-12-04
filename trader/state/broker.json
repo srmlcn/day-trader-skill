@@ -1619,6 +1619,84 @@
       "qty": "3",
       "price": 257.32,
       "plain": "SELL 3 SN at 257.32"
+    },
+    {
+      "at": "2026-12-04T10:22:41-05:00",
+      "date": "2026-12-04",
+      "index": 1,
+      "fingerprint": "9d2f2edc2bca9367",
+      "symbol": "D",
+      "side": "buy",
+      "plain": "BUY 53 D, market, good for today / stop-loss 69.81 / take-profit 70.21 / max loss about $10.60 if the stop fills at 69.81 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "53",
+      "kind": "entry",
+      "max_loss": 10.6,
+      "stop": 69.81,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-04T10:22:41-05:00",
+      "date": "2026-12-04",
+      "status": "filled",
+      "symbol": "D",
+      "side": "buy",
+      "qty": "53",
+      "price": 70.05,
+      "plain": "BUY 53 D at 70.05"
+    },
+    {
+      "at": "2026-12-04T10:22:41-05:00",
+      "date": "2026-12-04",
+      "index": 1,
+      "fingerprint": "571ecdf865a4547c",
+      "symbol": "ISRG",
+      "side": "buy",
+      "plain": "BUY 1 ISRG, market, good for today / stop-loss 423.33 / take-profit 434.57 / max loss about $5.62 if the stop fills at 423.33 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "1",
+      "kind": "entry",
+      "max_loss": 5.62,
+      "stop": 423.33,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-04T10:22:41-05:00",
+      "date": "2026-12-04",
+      "status": "filled",
+      "symbol": "ISRG",
+      "side": "buy",
+      "qty": "1",
+      "price": 429.16,
+      "plain": "BUY 1 ISRG at 429.16"
+    },
+    {
+      "at": "2026-12-04T10:22:41-05:00",
+      "date": "2026-12-04",
+      "index": 1,
+      "fingerprint": "0fefd59d7bf5dc42",
+      "symbol": "CHTR",
+      "side": "buy",
+      "plain": "BUY 2 CHTR, market, good for today / stop-loss 153.78 / take-profit 156.88 / max loss about $3.10 if the stop fills at 153.78 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "2",
+      "kind": "entry",
+      "max_loss": 3.1,
+      "stop": 153.78,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-04T10:22:41-05:00",
+      "date": "2026-12-04",
+      "status": "filled",
+      "symbol": "CHTR",
+      "side": "buy",
+      "qty": "2",
+      "price": 155.41,
+      "plain": "BUY 2 CHTR at 155.41"
     }
   ]
 }
