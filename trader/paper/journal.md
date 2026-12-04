@@ -93,3 +93,5 @@
 - 2026-12-04 10:20 AM  BUY 53 D @ 70.05  stop 69.81  target 70.21  max loss $10.60  (time machine avg R 0.158)
 - 2026-12-04 10:20 AM  BUY 1 ISRG @ 429.16  stop 423.33  target 434.57  max loss $5.62  (time machine avg R 0.103)
 - 2026-12-04 10:20 AM  BUY 2 CHTR @ 155.41  stop 153.78  target 156.88  max loss $3.10  (time machine avg R 0.091)
+- 2026-12-04 10:45 AM  SELL 53 D @ 69.81  stop  P&L $-12.72  -1.20R
+- 2026-12-04 11:00 AM  SELL 2 CHTR @ 153.78  stop  P&L $-3.26  -1.05R

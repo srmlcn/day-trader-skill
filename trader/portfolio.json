@@ -1,18 +1,6 @@
 {
-  "cash": 529.06,
+  "cash": 4536.55,
   "positions": [
-    {
-      "ticker": "D",
-      "shares": 53.0,
-      "lots": [
-        {
-          "id": "D-1",
-          "date": "2026-12-04",
-          "shares": 53.0,
-          "cost": 3712.65
-        }
-      ]
-    },
     {
       "ticker": "ISRG",
       "shares": 1.0,
@@ -22,18 +10,6 @@
           "date": "2026-12-04",
           "shares": 1.0,
           "cost": 429.16
-        }
-      ]
-    },
-    {
-      "ticker": "CHTR",
-      "shares": 2.0,
-      "lots": [
-        {
-          "id": "CHTR-1",
-          "date": "2026-12-04",
-          "shares": 2.0,
-          "cost": 310.82
         }
       ]
     }

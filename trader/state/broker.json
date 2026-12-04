@@ -1697,6 +1697,26 @@
       "qty": "2",
       "price": 155.41,
       "plain": "BUY 2 CHTR at 155.41"
+    },
+    {
+      "at": "2026-12-04T10:45:00-05:00",
+      "date": "2026-12-04",
+      "status": "filled",
+      "symbol": "D",
+      "side": "sell",
+      "qty": "53",
+      "price": 69.81,
+      "plain": "SELL 53 D at 69.81"
+    },
+    {
+      "at": "2026-12-04T11:00:00-05:00",
+      "date": "2026-12-04",
+      "status": "filled",
+      "symbol": "CHTR",
+      "side": "sell",
+      "qty": "2",
+      "price": 153.78,
+      "plain": "SELL 2 CHTR at 153.78"
     }
   ]
 }

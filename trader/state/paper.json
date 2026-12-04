@@ -1,33 +1,6 @@
 {
   "positions": [
     {
-      "id": "2026-12-04-D",
-      "symbol": "D",
-      "date": "2026-12-04",
-      "qty": 53,
-      "fill": 70.05,
-      "ref": 70.01,
-      "fill_ts": 1796397600,
-      "fill_time": "10:20 AM",
-      "stop": 69.81,
-      "target": 70.21,
-      "risk_per_share": 0.2,
-      "max_loss": 10.6,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 70.01,
-        "low": 69.61,
-        "minutes": 15
-      },
-      "chase_pct": 0.0,
-      "timemachine": {
-        "avg_R": 0.158,
-        "p_target": 0.5787,
-        "p_stop": 0.4211,
-        "verdict": "Leans toward the target: target first 57.9 % vs stop first 42.1 %."
-      }
-    },
-    {
       "id": "2026-12-04-ISRG",
       "symbol": "ISRG",
       "date": "2026-12-04",
@@ -52,33 +25,6 @@
         "p_target": 0.3591,
         "p_stop": 0.2402,
         "verdict": "Leans toward the target: target first 35.9 % vs stop first 24.0 %."
-      }
-    },
-    {
-      "id": "2026-12-04-CHTR",
-      "symbol": "CHTR",
-      "date": "2026-12-04",
-      "qty": 2,
-      "fill": 155.41,
-      "ref": 155.33,
-      "fill_ts": 1796397600,
-      "fill_time": "10:20 AM",
-      "stop": 153.78,
-      "target": 156.88,
-      "risk_per_share": 1.55,
-      "max_loss": 3.1,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 155.2,
-        "low": 152.36,
-        "minutes": 15
-      },
-      "chase_pct": 0.084,
-      "timemachine": {
-        "avg_R": 0.091,
-        "p_target": 0.5435,
-        "p_stop": 0.4522,
-        "verdict": "Close to a coin flip: target first 54.4 % vs stop first 45.2 %."
       }
     }
   ],
@@ -1522,6 +1468,70 @@
       "exit_time": "3:55 PM",
       "pnl": 2.1,
       "R": 0.208
+    },
+    {
+      "id": "2026-12-04-D",
+      "symbol": "D",
+      "date": "2026-12-04",
+      "qty": 53,
+      "fill": 70.05,
+      "ref": 70.01,
+      "fill_ts": 1796397600,
+      "fill_time": "10:20 AM",
+      "stop": 69.81,
+      "target": 70.21,
+      "risk_per_share": 0.2,
+      "max_loss": 10.6,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 70.01,
+        "low": 69.61,
+        "minutes": 15
+      },
+      "chase_pct": 0.0,
+      "timemachine": {
+        "avg_R": 0.158,
+        "p_target": 0.5787,
+        "p_stop": 0.4211,
+        "verdict": "Leans toward the target: target first 57.9 % vs stop first 42.1 %."
+      },
+      "exit": 69.81,
+      "exit_reason": "stop",
+      "exit_time": "10:45 AM",
+      "pnl": -12.72,
+      "R": -1.2
+    },
+    {
+      "id": "2026-12-04-CHTR",
+      "symbol": "CHTR",
+      "date": "2026-12-04",
+      "qty": 2,
+      "fill": 155.41,
+      "ref": 155.33,
+      "fill_ts": 1796397600,
+      "fill_time": "10:20 AM",
+      "stop": 153.78,
+      "target": 156.88,
+      "risk_per_share": 1.55,
+      "max_loss": 3.1,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 155.2,
+        "low": 152.36,
+        "minutes": 15
+      },
+      "chase_pct": 0.084,
+      "timemachine": {
+        "avg_R": 0.091,
+        "p_target": 0.5435,
+        "p_stop": 0.4522,
+        "verdict": "Close to a coin flip: target first 54.4 % vs stop first 45.2 %."
+      },
+      "exit": 153.78,
+      "exit_reason": "stop",
+      "exit_time": "11:00 AM",
+      "pnl": -3.26,
+      "R": -1.052
     }
   ],
   "skipped": [
