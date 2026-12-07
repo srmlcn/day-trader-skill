@@ -1,33 +1,5 @@
 {
-  "positions": [
-    {
-      "id": "2026-12-07-RIOT",
-      "symbol": "RIOT",
-      "date": "2026-12-07",
-      "qty": 142,
-      "fill": 18.06,
-      "ref": 18.05,
-      "fill_ts": 1796660400,
-      "fill_time": "11:20 AM",
-      "stop": 17.7,
-      "target": 18.4,
-      "risk_per_share": 0.35,
-      "max_loss": 49.7,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 18.02,
-        "low": 17.38,
-        "minutes": 15
-      },
-      "chase_pct": 0.166,
-      "timemachine": {
-        "avg_R": 0.033,
-        "p_target": 0.4815,
-        "p_stop": 0.4479,
-        "verdict": "Close to a coin flip: target first 48.1 % vs stop first 44.8 %."
-      }
-    }
-  ],
+  "positions": [],
   "closed": [
     {
       "id": "2026-11-11-TLN",
@@ -1628,6 +1600,38 @@
       "exit_time": "10:35 AM",
       "pnl": -4.0,
       "R": -1.124
+    },
+    {
+      "id": "2026-12-07-RIOT",
+      "symbol": "RIOT",
+      "date": "2026-12-07",
+      "qty": 142,
+      "fill": 18.06,
+      "ref": 18.05,
+      "fill_ts": 1796660400,
+      "fill_time": "11:20 AM",
+      "stop": 17.7,
+      "target": 18.4,
+      "risk_per_share": 0.35,
+      "max_loss": 49.7,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 18.02,
+        "low": 17.38,
+        "minutes": 15
+      },
+      "chase_pct": 0.166,
+      "timemachine": {
+        "avg_R": 0.033,
+        "p_target": 0.4815,
+        "p_stop": 0.4479,
+        "verdict": "Close to a coin flip: target first 48.1 % vs stop first 44.8 %."
+      },
+      "exit": 17.7,
+      "exit_reason": "stop",
+      "exit_time": "12:25 PM",
+      "pnl": -51.12,
+      "R": -1.029
     }
   ],
   "skipped": [

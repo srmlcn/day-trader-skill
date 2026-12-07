@@ -1,17 +1,4 @@
 {
-  "cash": 2347.56,
-  "positions": [
-    {
-      "ticker": "RIOT",
-      "shares": 142.0,
-      "lots": [
-        {
-          "id": "RIOT-1",
-          "date": "2026-12-07",
-          "shares": 142.0,
-          "cost": 2564.52
-        }
-      ]
-    }
-  ]
+  "cash": 4860.96,
+  "positions": []
 }

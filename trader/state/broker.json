@@ -1825,6 +1825,16 @@
       "qty": "142",
       "price": 18.06,
       "plain": "BUY 142 RIOT at 18.06"
+    },
+    {
+      "at": "2026-12-07T12:25:00-05:00",
+      "date": "2026-12-07",
+      "status": "filled",
+      "symbol": "RIOT",
+      "side": "sell",
+      "qty": "142",
+      "price": 17.7,
+      "plain": "SELL 142 RIOT at 17.70"
     }
   ]
 }

@@ -101,3 +101,4 @@
 - 2026-12-07 11:05 AM  SELL 5 PWR @ 630.72  stop  P&L $-43.80  -1.04R
 - 2026-12-07 10:35 AM  SELL 2 V @ 435.88  stop  P&L $-4.00  -1.12R
 - 2026-12-07 11:20 AM  BUY 142 RIOT @ 18.06  stop 17.70  target 18.40  max loss $49.70  (time machine avg R 0.033)
+- 2026-12-07 12:25 PM  SELL 142 RIOT @ 17.70  stop  P&L $-51.12  -1.03R
