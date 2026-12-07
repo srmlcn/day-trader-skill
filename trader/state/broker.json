@@ -1779,6 +1779,52 @@
       "qty": "2",
       "price": 437.88,
       "plain": "BUY 2 V at 437.88"
+    },
+    {
+      "at": "2026-12-07T11:05:00-05:00",
+      "date": "2026-12-07",
+      "status": "filled",
+      "symbol": "PWR",
+      "side": "sell",
+      "qty": "5",
+      "price": 630.72,
+      "plain": "SELL 5 PWR at 630.72"
+    },
+    {
+      "at": "2026-12-07T10:35:00-05:00",
+      "date": "2026-12-07",
+      "status": "filled",
+      "symbol": "V",
+      "side": "sell",
+      "qty": "2",
+      "price": 435.88,
+      "plain": "SELL 2 V at 435.88"
+    },
+    {
+      "at": "2026-12-07T11:22:44-05:00",
+      "date": "2026-12-07",
+      "index": 1,
+      "fingerprint": "b69611b019228630",
+      "symbol": "RIOT",
+      "side": "buy",
+      "plain": "BUY 142 RIOT, market, good for today / stop-loss 17.70 / take-profit 18.40 / max loss about $49.70 if the stop fills at 17.70 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "142",
+      "kind": "entry",
+      "max_loss": 49.7,
+      "stop": 17.7,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-07T11:22:44-05:00",
+      "date": "2026-12-07",
+      "status": "filled",
+      "symbol": "RIOT",
+      "side": "buy",
+      "qty": "142",
+      "price": 18.06,
+      "plain": "BUY 142 RIOT at 18.06"
     }
   ]
 }

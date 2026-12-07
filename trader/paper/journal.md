@@ -98,3 +98,6 @@
 - 2026-12-04 1:05 PM  SELL 1 ISRG @ 423.33  stop  P&L $-5.83  -1.04R
 - 2026-12-07 10:20 AM  BUY 5 PWR @ 639.48  stop 630.72  target 647.60  max loss $42.20  (time machine avg R 0.059)
 - 2026-12-07 10:20 AM  BUY 2 V @ 437.88  stop 435.88  target 439.44  max loss $3.56  (time machine avg R 0.103)
+- 2026-12-07 11:05 AM  SELL 5 PWR @ 630.72  stop  P&L $-43.80  -1.04R
+- 2026-12-07 10:35 AM  SELL 2 V @ 435.88  stop  P&L $-4.00  -1.12R
+- 2026-12-07 11:20 AM  BUY 142 RIOT @ 18.06  stop 17.70  target 18.40  max loss $49.70  (time machine avg R 0.033)

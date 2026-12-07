@@ -1,57 +1,30 @@
 {
   "positions": [
     {
-      "id": "2026-12-07-PWR",
-      "symbol": "PWR",
+      "id": "2026-12-07-RIOT",
+      "symbol": "RIOT",
       "date": "2026-12-07",
-      "qty": 5,
-      "fill": 639.48,
-      "ref": 639.16,
-      "fill_ts": 1796656800,
-      "fill_time": "10:20 AM",
-      "stop": 630.72,
-      "target": 647.6,
-      "risk_per_share": 8.44,
-      "max_loss": 42.2,
+      "qty": 142,
+      "fill": 18.06,
+      "ref": 18.05,
+      "fill_ts": 1796660400,
+      "fill_time": "11:20 AM",
+      "stop": 17.7,
+      "target": 18.4,
+      "risk_per_share": 0.35,
+      "max_loss": 49.7,
       "flat_by": "15:55",
       "opening_range": {
-        "high": 636.79,
-        "low": 624.65,
+        "high": 18.02,
+        "low": 17.38,
         "minutes": 15
       },
-      "chase_pct": 0.372,
+      "chase_pct": 0.166,
       "timemachine": {
-        "avg_R": 0.059,
-        "p_target": 0.4866,
-        "p_stop": 0.4293,
-        "verdict": "Close to a coin flip: target first 48.7 % vs stop first 42.9 %."
-      }
-    },
-    {
-      "id": "2026-12-07-V",
-      "symbol": "V",
-      "date": "2026-12-07",
-      "qty": 2,
-      "fill": 437.88,
-      "ref": 437.66,
-      "fill_ts": 1796656800,
-      "fill_time": "10:20 AM",
-      "stop": 435.88,
-      "target": 439.44,
-      "risk_per_share": 1.78,
-      "max_loss": 3.56,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 437.25,
-        "low": 434.52,
-        "minutes": 15
-      },
-      "chase_pct": 0.094,
-      "timemachine": {
-        "avg_R": 0.103,
-        "p_target": 0.5434,
-        "p_stop": 0.4401,
-        "verdict": "Leans toward the target: target first 54.3 % vs stop first 44.0 %."
+        "avg_R": 0.033,
+        "p_target": 0.4815,
+        "p_stop": 0.4479,
+        "verdict": "Close to a coin flip: target first 48.1 % vs stop first 44.8 %."
       }
     }
   ],
@@ -1591,57 +1564,101 @@
       "exit_time": "1:05 PM",
       "pnl": -5.83,
       "R": -1.037
+    },
+    {
+      "id": "2026-12-07-PWR",
+      "symbol": "PWR",
+      "date": "2026-12-07",
+      "qty": 5,
+      "fill": 639.48,
+      "ref": 639.16,
+      "fill_ts": 1796656800,
+      "fill_time": "10:20 AM",
+      "stop": 630.72,
+      "target": 647.6,
+      "risk_per_share": 8.44,
+      "max_loss": 42.2,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 636.79,
+        "low": 624.65,
+        "minutes": 15
+      },
+      "chase_pct": 0.372,
+      "timemachine": {
+        "avg_R": 0.059,
+        "p_target": 0.4866,
+        "p_stop": 0.4293,
+        "verdict": "Close to a coin flip: target first 48.7 % vs stop first 42.9 %."
+      },
+      "exit": 630.72,
+      "exit_reason": "stop",
+      "exit_time": "11:05 AM",
+      "pnl": -43.8,
+      "R": -1.038
+    },
+    {
+      "id": "2026-12-07-V",
+      "symbol": "V",
+      "date": "2026-12-07",
+      "qty": 2,
+      "fill": 437.88,
+      "ref": 437.66,
+      "fill_ts": 1796656800,
+      "fill_time": "10:20 AM",
+      "stop": 435.88,
+      "target": 439.44,
+      "risk_per_share": 1.78,
+      "max_loss": 3.56,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 437.25,
+        "low": 434.52,
+        "minutes": 15
+      },
+      "chase_pct": 0.094,
+      "timemachine": {
+        "avg_R": 0.103,
+        "p_target": 0.5434,
+        "p_stop": 0.4401,
+        "verdict": "Leans toward the target: target first 54.3 % vs stop first 44.0 %."
+      },
+      "exit": 435.88,
+      "exit_reason": "stop",
+      "exit_time": "10:35 AM",
+      "pnl": -4.0,
+      "R": -1.124
     }
   ],
   "skipped": [
     {
-      "symbol": "NVDA",
-      "why": "time machine avg R -0.168 <= 0.000",
-      "date": "2026-12-07"
-    },
-    {
-      "symbol": "CEG",
-      "why": "time machine avg R -0.001 <= 0.000",
-      "date": "2026-12-07"
-    },
-    {
-      "symbol": "MU",
-      "why": "time machine avg R -0.085 <= 0.000",
-      "date": "2026-12-07"
-    },
-    {
-      "symbol": "ARM",
-      "why": "time machine avg R -0.035 <= 0.000",
-      "date": "2026-12-07"
-    },
-    {
-      "symbol": "AMD",
-      "why": "time machine avg R -0.095 <= 0.000",
-      "date": "2026-12-07"
-    },
-    {
-      "symbol": "MRVL",
-      "why": "chase 1.24% over the range high (max 1.00%)",
-      "date": "2026-12-07"
-    },
-    {
-      "symbol": "MRNA",
+      "symbol": "MDB",
       "why": "back under the range high",
       "date": "2026-12-07"
     },
     {
-      "symbol": "NFLX",
-      "why": "time machine avg R -0.150 <= 0.000",
+      "symbol": "F",
+      "why": "time machine avg R -0.030 <= 0.000",
       "date": "2026-12-07"
     },
     {
-      "symbol": "HUT",
-      "why": "chase 2.12% over the range high (max 1.00%)",
-      "date": "2026-12-07"
-    },
-    {
-      "symbol": "WMB",
+      "symbol": "DELL",
       "why": "back under the range high",
+      "date": "2026-12-07"
+    },
+    {
+      "symbol": "APLD",
+      "why": "back under the range high",
+      "date": "2026-12-07"
+    },
+    {
+      "symbol": "RDDT",
+      "why": "back under the range high",
+      "date": "2026-12-07"
+    },
+    {
+      "symbol": "HOOD",
+      "why": "time machine avg R -0.165 <= 0.000",
       "date": "2026-12-07"
     }
   ]
