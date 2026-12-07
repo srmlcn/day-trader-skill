@@ -1727,6 +1727,58 @@
       "qty": "1",
       "price": 423.33,
       "plain": "SELL 1 ISRG at 423.33"
+    },
+    {
+      "at": "2026-12-07T10:22:48-05:00",
+      "date": "2026-12-07",
+      "index": 1,
+      "fingerprint": "cd23c86c61dd62ed",
+      "symbol": "PWR",
+      "side": "buy",
+      "plain": "BUY 5 PWR, market, good for today / stop-loss 630.72 / take-profit 647.60 / max loss about $42.20 if the stop fills at 630.72 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "5",
+      "kind": "entry",
+      "max_loss": 42.2,
+      "stop": 630.72,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-07T10:22:48-05:00",
+      "date": "2026-12-07",
+      "status": "filled",
+      "symbol": "PWR",
+      "side": "buy",
+      "qty": "5",
+      "price": 639.48,
+      "plain": "BUY 5 PWR at 639.48"
+    },
+    {
+      "at": "2026-12-07T10:22:48-05:00",
+      "date": "2026-12-07",
+      "index": 1,
+      "fingerprint": "2bf482fd15757e44",
+      "symbol": "V",
+      "side": "buy",
+      "plain": "BUY 2 V, market, good for today / stop-loss 435.88 / take-profit 439.44 / max loss about $3.56 if the stop fills at 435.88 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "2",
+      "kind": "entry",
+      "max_loss": 3.56,
+      "stop": 435.88,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-07T10:22:48-05:00",
+      "date": "2026-12-07",
+      "status": "filled",
+      "symbol": "V",
+      "side": "buy",
+      "qty": "2",
+      "price": 437.88,
+      "plain": "BUY 2 V at 437.88"
     }
   ]
 }

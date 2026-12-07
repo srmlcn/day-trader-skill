@@ -96,3 +96,5 @@
 - 2026-12-04 10:45 AM  SELL 53 D @ 69.81  stop  P&L $-12.72  -1.20R
 - 2026-12-04 11:00 AM  SELL 2 CHTR @ 153.78  stop  P&L $-3.26  -1.05R
 - 2026-12-04 1:05 PM  SELL 1 ISRG @ 423.33  stop  P&L $-5.83  -1.04R
+- 2026-12-07 10:20 AM  BUY 5 PWR @ 639.48  stop 630.72  target 647.60  max loss $42.20  (time machine avg R 0.059)
+- 2026-12-07 10:20 AM  BUY 2 V @ 437.88  stop 435.88  target 439.44  max loss $3.56  (time machine avg R 0.103)
