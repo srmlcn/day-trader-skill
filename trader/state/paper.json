@@ -1,33 +1,5 @@
 {
-  "positions": [
-    {
-      "id": "2026-12-08-OPCH",
-      "symbol": "OPCH",
-      "date": "2026-12-08",
-      "qty": 3,
-      "fill": 31.51,
-      "ref": 31.49,
-      "fill_ts": 1796743200,
-      "fill_time": "10:20 AM",
-      "stop": 31.41,
-      "target": 31.57,
-      "risk_per_share": 0.08,
-      "max_loss": 0.24,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 31.45,
-        "low": 31.37,
-        "minutes": 15
-      },
-      "chase_pct": 0.127,
-      "timemachine": {
-        "avg_R": 0.11,
-        "p_target": 0.5549,
-        "p_stop": 0.4447,
-        "verdict": "Leans toward the target: target first 55.5 % vs stop first 44.5 %."
-      }
-    }
-  ],
+  "positions": [],
   "closed": [
     {
       "id": "2026-11-11-TLN",
@@ -1724,6 +1696,38 @@
       "exit_time": "10:50 AM",
       "pnl": -4.14,
       "R": -1.078
+    },
+    {
+      "id": "2026-12-08-OPCH",
+      "symbol": "OPCH",
+      "date": "2026-12-08",
+      "qty": 3,
+      "fill": 31.51,
+      "ref": 31.49,
+      "fill_ts": 1796743200,
+      "fill_time": "10:20 AM",
+      "stop": 31.41,
+      "target": 31.57,
+      "risk_per_share": 0.08,
+      "max_loss": 0.24,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 31.45,
+        "low": 31.37,
+        "minutes": 15
+      },
+      "chase_pct": 0.127,
+      "timemachine": {
+        "avg_R": 0.11,
+        "p_target": 0.5549,
+        "p_stop": 0.4447,
+        "verdict": "Leans toward the target: target first 55.5 % vs stop first 44.5 %."
+      },
+      "exit": 31.55,
+      "exit_reason": "flat",
+      "exit_time": "3:55 PM",
+      "pnl": 0.12,
+      "R": 0.5
     }
   ],
   "skipped": [

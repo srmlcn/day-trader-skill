@@ -1,17 +1,4 @@
 {
-  "cash": 4775.6,
-  "positions": [
-    {
-      "ticker": "OPCH",
-      "shares": 3.0,
-      "lots": [
-        {
-          "id": "OPCH-1",
-          "date": "2026-12-08",
-          "shares": 3.0,
-          "cost": 94.53
-        }
-      ]
-    }
-  ]
+  "cash": 4870.25,
+  "positions": []
 }

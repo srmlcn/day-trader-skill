@@ -1933,6 +1933,16 @@
       "qty": "6",
       "price": 108.36,
       "plain": "SELL 6 SBUX at 108.36"
+    },
+    {
+      "at": "2026-12-08T15:55:00-05:00",
+      "date": "2026-12-08",
+      "status": "filled",
+      "symbol": "OPCH",
+      "side": "sell",
+      "qty": "3",
+      "price": 31.55,
+      "plain": "SELL 3 OPCH at 31.55"
     }
   ]
 }

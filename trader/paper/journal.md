@@ -107,3 +107,4 @@
 - 2026-12-08 10:20 AM  BUY 3 OPCH @ 31.51  stop 31.41  target 31.57  max loss $0.24  (time machine avg R 0.110)
 - 2026-12-08 10:35 AM  SELL 11 RCL @ 329.49  target  P&L $+13.31  +0.88R
 - 2026-12-08 10:50 AM  SELL 6 SBUX @ 108.36  stop  P&L $-4.14  -1.08R
+- 2026-12-08 3:55 PM  SELL 3 OPCH @ 31.55  flat  P&L $+0.12  +0.50R
