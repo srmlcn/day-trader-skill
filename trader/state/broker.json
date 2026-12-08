@@ -1835,6 +1835,84 @@
       "qty": "142",
       "price": 17.7,
       "plain": "SELL 142 RIOT at 17.70"
+    },
+    {
+      "at": "2026-12-08T10:22:33-05:00",
+      "date": "2026-12-08",
+      "index": 1,
+      "fingerprint": "be21d1fe93b8aed1",
+      "symbol": "RCL",
+      "side": "buy",
+      "plain": "BUY 11 RCL, market, good for today / stop-loss 326.75 / take-profit 329.49 / max loss about $15.07 if the stop fills at 326.75 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "11",
+      "kind": "entry",
+      "max_loss": 15.07,
+      "stop": 326.75,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-08T10:22:33-05:00",
+      "date": "2026-12-08",
+      "status": "filled",
+      "symbol": "RCL",
+      "side": "buy",
+      "qty": "11",
+      "price": 328.28,
+      "plain": "BUY 11 RCL at 328.28"
+    },
+    {
+      "at": "2026-12-08T10:22:33-05:00",
+      "date": "2026-12-08",
+      "index": 1,
+      "fingerprint": "b3d0f630f7b906f5",
+      "symbol": "SBUX",
+      "side": "buy",
+      "plain": "BUY 6 SBUX, market, good for today / stop-loss 108.36 / take-profit 109.64 / max loss about $3.84 if the stop fills at 108.36 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "6",
+      "kind": "entry",
+      "max_loss": 3.84,
+      "stop": 108.36,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-08T10:22:33-05:00",
+      "date": "2026-12-08",
+      "status": "filled",
+      "symbol": "SBUX",
+      "side": "buy",
+      "qty": "6",
+      "price": 109.05,
+      "plain": "BUY 6 SBUX at 109.05"
+    },
+    {
+      "at": "2026-12-08T10:22:33-05:00",
+      "date": "2026-12-08",
+      "index": 1,
+      "fingerprint": "35a3c1698b2ab9f9",
+      "symbol": "OPCH",
+      "side": "buy",
+      "plain": "BUY 3 OPCH, market, good for today / stop-loss 31.41 / take-profit 31.57 / max loss about $0.24 if the stop fills at 31.41 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "3",
+      "kind": "entry",
+      "max_loss": 0.24,
+      "stop": 31.41,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-08T10:22:33-05:00",
+      "date": "2026-12-08",
+      "status": "filled",
+      "symbol": "OPCH",
+      "side": "buy",
+      "qty": "3",
+      "price": 31.51,
+      "plain": "BUY 3 OPCH at 31.51"
     }
   ]
 }

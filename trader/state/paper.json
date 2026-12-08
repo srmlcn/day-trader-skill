@@ -1,5 +1,87 @@
 {
-  "positions": [],
+  "positions": [
+    {
+      "id": "2026-12-08-RCL",
+      "symbol": "RCL",
+      "date": "2026-12-08",
+      "qty": 11,
+      "fill": 328.28,
+      "ref": 328.12,
+      "fill_ts": 1796743200,
+      "fill_time": "10:20 AM",
+      "stop": 326.75,
+      "target": 329.49,
+      "risk_per_share": 1.37,
+      "max_loss": 15.07,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 327.81,
+        "low": 325.7,
+        "minutes": 15
+      },
+      "chase_pct": 0.095,
+      "timemachine": {
+        "avg_R": 0.062,
+        "p_target": 0.5309,
+        "p_stop": 0.4691,
+        "verdict": "Close to a coin flip: target first 53.1 % vs stop first 46.9 %."
+      }
+    },
+    {
+      "id": "2026-12-08-SBUX",
+      "symbol": "SBUX",
+      "date": "2026-12-08",
+      "qty": 6,
+      "fill": 109.05,
+      "ref": 109.0,
+      "fill_ts": 1796743200,
+      "fill_time": "10:20 AM",
+      "stop": 108.36,
+      "target": 109.64,
+      "risk_per_share": 0.64,
+      "max_loss": 3.84,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 108.91,
+        "low": 107.81,
+        "minutes": 15
+      },
+      "chase_pct": 0.083,
+      "timemachine": {
+        "avg_R": 0.024,
+        "p_target": 0.5063,
+        "p_stop": 0.4825,
+        "verdict": "Close to a coin flip: target first 50.6 % vs stop first 48.2 %."
+      }
+    },
+    {
+      "id": "2026-12-08-OPCH",
+      "symbol": "OPCH",
+      "date": "2026-12-08",
+      "qty": 3,
+      "fill": 31.51,
+      "ref": 31.49,
+      "fill_ts": 1796743200,
+      "fill_time": "10:20 AM",
+      "stop": 31.41,
+      "target": 31.57,
+      "risk_per_share": 0.08,
+      "max_loss": 0.24,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 31.45,
+        "low": 31.37,
+        "minutes": 15
+      },
+      "chase_pct": 0.127,
+      "timemachine": {
+        "avg_R": 0.11,
+        "p_target": 0.5549,
+        "p_stop": 0.4447,
+        "verdict": "Leans toward the target: target first 55.5 % vs stop first 44.5 %."
+      }
+    }
+  ],
   "closed": [
     {
       "id": "2026-11-11-TLN",
@@ -1636,34 +1718,24 @@
   ],
   "skipped": [
     {
-      "symbol": "MDB",
-      "why": "back under the range high",
-      "date": "2026-12-07"
+      "symbol": "ROST",
+      "why": "time machine avg R -0.110 <= 0.000",
+      "date": "2026-12-08"
     },
     {
-      "symbol": "F",
-      "why": "time machine avg R -0.030 <= 0.000",
-      "date": "2026-12-07"
+      "symbol": "DHR",
+      "why": "time machine avg R -0.034 <= 0.000",
+      "date": "2026-12-08"
     },
     {
-      "symbol": "DELL",
-      "why": "back under the range high",
-      "date": "2026-12-07"
+      "symbol": "CHTR",
+      "why": "budget: one share of CHTR costs $177, more than your cash limit (cash $595.58 in trader/portfolio.json minus the $500 buffer = $95.58 / 177.00). No order.",
+      "date": "2026-12-08"
     },
     {
-      "symbol": "APLD",
-      "why": "back under the range high",
-      "date": "2026-12-07"
-    },
-    {
-      "symbol": "RDDT",
-      "why": "back under the range high",
-      "date": "2026-12-07"
-    },
-    {
-      "symbol": "HOOD",
-      "why": "time machine avg R -0.165 <= 0.000",
-      "date": "2026-12-07"
+      "symbol": "CRL",
+      "why": "budget: one share of CRL costs $341.39, more than your cash limit (cash $595.58 in trader/portfolio.json minus the $500 buffer = $95.58 / 341.39). No order.",
+      "date": "2026-12-08"
     }
   ]
 }

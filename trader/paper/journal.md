@@ -102,3 +102,6 @@
 - 2026-12-07 10:35 AM  SELL 2 V @ 435.88  stop  P&L $-4.00  -1.12R
 - 2026-12-07 11:20 AM  BUY 142 RIOT @ 18.06  stop 17.70  target 18.40  max loss $49.70  (time machine avg R 0.033)
 - 2026-12-07 12:25 PM  SELL 142 RIOT @ 17.70  stop  P&L $-51.12  -1.03R
+- 2026-12-08 10:20 AM  BUY 11 RCL @ 328.28  stop 326.75  target 329.49  max loss $15.07  (time machine avg R 0.062)
+- 2026-12-08 10:20 AM  BUY 6 SBUX @ 109.05  stop 108.36  target 109.64  max loss $3.84  (time machine avg R 0.024)
+- 2026-12-08 10:20 AM  BUY 3 OPCH @ 31.51  stop 31.41  target 31.57  max loss $0.24  (time machine avg R 0.110)

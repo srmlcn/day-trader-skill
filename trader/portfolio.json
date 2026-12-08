@@ -1,4 +1,41 @@
 {
-  "cash": 4860.96,
-  "positions": []
+  "cash": 501.05,
+  "positions": [
+    {
+      "ticker": "RCL",
+      "shares": 11.0,
+      "lots": [
+        {
+          "id": "RCL-1",
+          "date": "2026-12-08",
+          "shares": 11.0,
+          "cost": 3611.08
+        }
+      ]
+    },
+    {
+      "ticker": "SBUX",
+      "shares": 6.0,
+      "lots": [
+        {
+          "id": "SBUX-1",
+          "date": "2026-12-08",
+          "shares": 6.0,
+          "cost": 654.3
+        }
+      ]
+    },
+    {
+      "ticker": "OPCH",
+      "shares": 3.0,
+      "lots": [
+        {
+          "id": "OPCH-1",
+          "date": "2026-12-08",
+          "shares": 3.0,
+          "cost": 94.53
+        }
+      ]
+    }
+  ]
 }
