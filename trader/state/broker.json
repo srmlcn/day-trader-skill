@@ -1913,6 +1913,26 @@
       "qty": "3",
       "price": 31.51,
       "plain": "BUY 3 OPCH at 31.51"
+    },
+    {
+      "at": "2026-12-08T10:35:00-05:00",
+      "date": "2026-12-08",
+      "status": "filled",
+      "symbol": "RCL",
+      "side": "sell",
+      "qty": "11",
+      "price": 329.49,
+      "plain": "SELL 11 RCL at 329.49"
+    },
+    {
+      "at": "2026-12-08T10:50:00-05:00",
+      "date": "2026-12-08",
+      "status": "filled",
+      "symbol": "SBUX",
+      "side": "sell",
+      "qty": "6",
+      "price": 108.36,
+      "plain": "SELL 6 SBUX at 108.36"
     }
   ]
 }
