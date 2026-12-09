@@ -1,4 +1,17 @@
 {
-  "cash": 4870.25,
-  "positions": []
+  "cash": 3197.46,
+  "positions": [
+    {
+      "ticker": "COHR",
+      "shares": 7.0,
+      "lots": [
+        {
+          "id": "COHR-1",
+          "date": "2026-12-09",
+          "shares": 7.0,
+          "cost": 1672.79
+        }
+      ]
+    }
+  ]
 }

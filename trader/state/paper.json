@@ -1,5 +1,33 @@
 {
-  "positions": [],
+  "positions": [
+    {
+      "id": "2026-12-09-COHR",
+      "symbol": "COHR",
+      "date": "2026-12-09",
+      "qty": 7,
+      "fill": 238.97,
+      "ref": 238.85,
+      "fill_ts": 1796829600,
+      "fill_time": "10:20 AM",
+      "stop": 232.0,
+      "target": 245.7,
+      "risk_per_share": 6.85,
+      "max_loss": 47.95,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 238.68,
+        "low": 225.32,
+        "minutes": 15
+      },
+      "chase_pct": 0.071,
+      "timemachine": {
+        "avg_R": 0.045,
+        "p_target": 0.3967,
+        "p_stop": 0.3523,
+        "verdict": "Close to a coin flip: target first 39.7 % vs stop first 35.2 %."
+      }
+    }
+  ],
   "closed": [
     {
       "id": "2026-11-11-TLN",
@@ -1732,24 +1760,59 @@
   ],
   "skipped": [
     {
-      "symbol": "ROST",
-      "why": "time machine avg R -0.110 <= 0.000",
-      "date": "2026-12-08"
+      "symbol": "NEM",
+      "why": "back under the range high",
+      "date": "2026-12-09"
     },
     {
-      "symbol": "DHR",
-      "why": "time machine avg R -0.034 <= 0.000",
-      "date": "2026-12-08"
+      "symbol": "CAT",
+      "why": "back under the range high",
+      "date": "2026-12-09"
     },
     {
-      "symbol": "CHTR",
-      "why": "budget: one share of CHTR costs $177, more than your cash limit (cash $595.58 in trader/portfolio.json minus the $500 buffer = $95.58 / 177.00). No order.",
-      "date": "2026-12-08"
+      "symbol": "WDC",
+      "why": "back under the range high",
+      "date": "2026-12-09"
     },
     {
-      "symbol": "CRL",
-      "why": "budget: one share of CRL costs $341.39, more than your cash limit (cash $595.58 in trader/portfolio.json minus the $500 buffer = $95.58 / 341.39). No order.",
-      "date": "2026-12-08"
+      "symbol": "APH",
+      "why": "back under the range high",
+      "date": "2026-12-09"
+    },
+    {
+      "symbol": "SNOW",
+      "why": "back under the range high",
+      "date": "2026-12-09"
+    },
+    {
+      "symbol": "RGTI",
+      "why": "time machine avg R -0.001 <= 0.000",
+      "date": "2026-12-09"
+    },
+    {
+      "symbol": "ANET",
+      "why": "time machine avg R -0.049 <= 0.000",
+      "date": "2026-12-09"
+    },
+    {
+      "symbol": "LITE",
+      "why": "back under the range high",
+      "date": "2026-12-09"
+    },
+    {
+      "symbol": "VLO",
+      "why": "back under the range midpoint",
+      "date": "2026-12-09"
+    },
+    {
+      "symbol": "MRVL",
+      "why": "back under the range high",
+      "date": "2026-12-09"
+    },
+    {
+      "symbol": "LRCX",
+      "why": "back under the range high",
+      "date": "2026-12-09"
     }
   ]
 }

@@ -1943,6 +1943,32 @@
       "qty": "3",
       "price": 31.55,
       "plain": "SELL 3 OPCH at 31.55"
+    },
+    {
+      "at": "2026-12-09T10:22:35-05:00",
+      "date": "2026-12-09",
+      "index": 1,
+      "fingerprint": "dade3e74036c01ba",
+      "symbol": "COHR",
+      "side": "buy",
+      "plain": "BUY 7 COHR, market, good for today / stop-loss 232.00 / take-profit 245.70 / max loss about $47.95 if the stop fills at 232.00 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "7",
+      "kind": "entry",
+      "max_loss": 47.95,
+      "stop": 232.0,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-09T10:22:35-05:00",
+      "date": "2026-12-09",
+      "status": "filled",
+      "symbol": "COHR",
+      "side": "buy",
+      "qty": "7",
+      "price": 238.97,
+      "plain": "BUY 7 COHR at 238.97"
     }
   ]
 }
