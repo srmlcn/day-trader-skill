@@ -1792,8 +1792,13 @@
   ],
   "skipped": [
     {
+      "symbol": "ROST",
+      "why": "back under the range high",
+      "date": "2026-12-09"
+    },
+    {
       "symbol": "LULU",
-      "why": "time machine avg R -0.041 <= 0.000",
+      "why": "back under the range high",
       "date": "2026-12-09"
     },
     {
@@ -1808,17 +1813,17 @@
     },
     {
       "symbol": "HD",
-      "why": "back under the range high",
+      "why": "back under the range midpoint",
       "date": "2026-12-09"
     },
     {
       "symbol": "CASY",
-      "why": "back under the range high",
+      "why": "chase 1.16% over the range high (max 1.00%)",
       "date": "2026-12-09"
     },
     {
       "symbol": "CRDO",
-      "why": "back under the range high",
+      "why": "back under the range midpoint",
       "date": "2026-12-09"
     },
     {
@@ -1832,23 +1837,18 @@
       "date": "2026-12-09"
     },
     {
-      "symbol": "GEV",
+      "symbol": "HONA",
       "why": "back under the range high",
+      "date": "2026-12-09"
+    },
+    {
+      "symbol": "GEV",
+      "why": "back under the range midpoint",
       "date": "2026-12-09"
     },
     {
       "symbol": "CIEN",
-      "why": "back under the range high",
-      "date": "2026-12-09"
-    },
-    {
-      "symbol": "VST",
-      "why": "back under the range high",
-      "date": "2026-12-09"
-    },
-    {
-      "symbol": "DELL",
-      "why": "back under the range high",
+      "why": "back under the range midpoint",
       "date": "2026-12-09"
     }
   ]
