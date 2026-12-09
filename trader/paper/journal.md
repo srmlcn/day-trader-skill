@@ -109,3 +109,4 @@
 - 2026-12-08 10:50 AM  SELL 6 SBUX @ 108.36  stop  P&L $-4.14  -1.08R
 - 2026-12-08 3:55 PM  SELL 3 OPCH @ 31.55  flat  P&L $+0.12  +0.50R
 - 2026-12-09 10:20 AM  BUY 7 COHR @ 238.97  stop 232.00  target 245.70  max loss $47.95  (time machine avg R 0.045)
+- 2026-12-09 11:20 AM  BUY 22 CSCO @ 118.94  stop 117.58  target 120.18  max loss $28.60  (time machine avg R 0.006)

@@ -1,5 +1,5 @@
 {
-  "cash": 3197.46,
+  "cash": 580.78,
   "positions": [
     {
       "ticker": "COHR",
@@ -10,6 +10,18 @@
           "date": "2026-12-09",
           "shares": 7.0,
           "cost": 1672.79
+        }
+      ]
+    },
+    {
+      "ticker": "CSCO",
+      "shares": 22.0,
+      "lots": [
+        {
+          "id": "CSCO-1",
+          "date": "2026-12-09",
+          "shares": 22.0,
+          "cost": 2616.68
         }
       ]
     }

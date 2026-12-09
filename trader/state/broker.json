@@ -1969,6 +1969,32 @@
       "qty": "7",
       "price": 238.97,
       "plain": "BUY 7 COHR at 238.97"
+    },
+    {
+      "at": "2026-12-09T11:22:37-05:00",
+      "date": "2026-12-09",
+      "index": 1,
+      "fingerprint": "083e150a5ffbc561",
+      "symbol": "CSCO",
+      "side": "buy",
+      "plain": "BUY 22 CSCO, market, good for today / stop-loss 117.58 / take-profit 120.18 / max loss about $28.60 if the stop fills at 117.58 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "22",
+      "kind": "entry",
+      "max_loss": 28.6,
+      "stop": 117.58,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-09T11:22:37-05:00",
+      "date": "2026-12-09",
+      "status": "filled",
+      "symbol": "CSCO",
+      "side": "buy",
+      "qty": "22",
+      "price": 118.94,
+      "plain": "BUY 22 CSCO at 118.94"
     }
   ]
 }
