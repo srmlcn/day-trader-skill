@@ -26,33 +26,6 @@
         "p_stop": 0.3523,
         "verdict": "Close to a coin flip: target first 39.7 % vs stop first 35.2 %."
       }
-    },
-    {
-      "id": "2026-12-09-CSCO",
-      "symbol": "CSCO",
-      "date": "2026-12-09",
-      "qty": 22,
-      "fill": 118.94,
-      "ref": 118.88,
-      "fill_ts": 1796833200,
-      "fill_time": "11:20 AM",
-      "stop": 117.58,
-      "target": 120.18,
-      "risk_per_share": 1.3,
-      "max_loss": 28.6,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 118.49,
-        "low": 116.68,
-        "minutes": 15
-      },
-      "chase_pct": 0.329,
-      "timemachine": {
-        "avg_R": 0.006,
-        "p_target": 0.3233,
-        "p_stop": 0.3131,
-        "verdict": "Close to a coin flip: target first 32.3 % vs stop first 31.3 %."
-      }
     }
   ],
   "closed": [
@@ -1783,12 +1756,64 @@
       "exit_time": "3:55 PM",
       "pnl": 0.12,
       "R": 0.5
+    },
+    {
+      "id": "2026-12-09-CSCO",
+      "symbol": "CSCO",
+      "date": "2026-12-09",
+      "qty": 22,
+      "fill": 118.94,
+      "ref": 118.88,
+      "fill_ts": 1796833200,
+      "fill_time": "11:20 AM",
+      "stop": 117.58,
+      "target": 120.18,
+      "risk_per_share": 1.3,
+      "max_loss": 28.6,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 118.49,
+        "low": 116.68,
+        "minutes": 15
+      },
+      "chase_pct": 0.329,
+      "timemachine": {
+        "avg_R": 0.006,
+        "p_target": 0.3233,
+        "p_stop": 0.3131,
+        "verdict": "Close to a coin flip: target first 32.3 % vs stop first 31.3 %."
+      },
+      "exit": 120.18,
+      "exit_reason": "target",
+      "exit_time": "12:50 PM",
+      "pnl": 27.28,
+      "R": 0.954
     }
   ],
   "skipped": [
     {
-      "symbol": "EMR",
-      "why": "time machine avg R -0.069 <= 0.000",
+      "symbol": "LULU",
+      "why": "time machine avg R -0.041 <= 0.000",
+      "date": "2026-12-09"
+    },
+    {
+      "symbol": "URI",
+      "why": "back under the range high",
+      "date": "2026-12-09"
+    },
+    {
+      "symbol": "NKE",
+      "why": "back under the range high",
+      "date": "2026-12-09"
+    },
+    {
+      "symbol": "HD",
+      "why": "back under the range high",
+      "date": "2026-12-09"
+    },
+    {
+      "symbol": "CASY",
+      "why": "back under the range high",
       "date": "2026-12-09"
     },
     {
@@ -1798,17 +1823,12 @@
     },
     {
       "symbol": "XOM",
-      "why": "back under the range high",
+      "why": "back under the range midpoint",
       "date": "2026-12-09"
     },
     {
       "symbol": "INTU",
       "why": "back under the range high",
-      "date": "2026-12-09"
-    },
-    {
-      "symbol": "BP",
-      "why": "time machine avg R -0.157 <= 0.000",
       "date": "2026-12-09"
     },
     {
@@ -1818,7 +1838,7 @@
     },
     {
       "symbol": "CIEN",
-      "why": "back under the range midpoint",
+      "why": "back under the range high",
       "date": "2026-12-09"
     },
     {
@@ -1829,21 +1849,6 @@
     {
       "symbol": "DELL",
       "why": "back under the range high",
-      "date": "2026-12-09"
-    },
-    {
-      "symbol": "ARM",
-      "why": "back under the range high",
-      "date": "2026-12-09"
-    },
-    {
-      "symbol": "STX",
-      "why": "budget: one share of STX costs $527.05, more than your cash limit (cash $580.78 in trader/portfolio.json minus the $500 buffer = $80.78 / 527.05). No order.",
-      "date": "2026-12-09"
-    },
-    {
-      "symbol": "ETN",
-      "why": "time machine avg R -0.101 <= 0.000",
       "date": "2026-12-09"
     }
   ]

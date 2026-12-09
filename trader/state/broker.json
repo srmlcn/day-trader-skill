@@ -1995,6 +1995,16 @@
       "qty": "22",
       "price": 118.94,
       "plain": "BUY 22 CSCO at 118.94"
+    },
+    {
+      "at": "2026-12-09T12:50:00-05:00",
+      "date": "2026-12-09",
+      "status": "filled",
+      "symbol": "CSCO",
+      "side": "sell",
+      "qty": "22",
+      "price": 120.18,
+      "plain": "SELL 22 CSCO at 120.18"
     }
   ]
 }
