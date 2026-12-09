@@ -2005,6 +2005,16 @@
       "qty": "22",
       "price": 120.18,
       "plain": "SELL 22 CSCO at 120.18"
+    },
+    {
+      "at": "2026-12-09T15:55:00-05:00",
+      "date": "2026-12-09",
+      "status": "filled",
+      "symbol": "COHR",
+      "side": "sell",
+      "qty": "7",
+      "price": 238.56,
+      "plain": "SELL 7 COHR at 238.56"
     }
   ]
 }
