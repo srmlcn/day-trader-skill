@@ -1787,13 +1787,28 @@
   ],
   "skipped": [
     {
+      "symbol": "EMR",
+      "why": "time machine avg R -0.069 <= 0.000",
+      "date": "2026-12-09"
+    },
+    {
+      "symbol": "CRDO",
+      "why": "back under the range high",
+      "date": "2026-12-09"
+    },
+    {
+      "symbol": "XOM",
+      "why": "back under the range high",
+      "date": "2026-12-09"
+    },
+    {
       "symbol": "INTU",
       "why": "back under the range high",
       "date": "2026-12-09"
     },
     {
-      "symbol": "NU",
-      "why": "back under the range high",
+      "symbol": "BP",
+      "why": "time machine avg R -0.157 <= 0.000",
       "date": "2026-12-09"
     },
     {
@@ -1803,7 +1818,7 @@
     },
     {
       "symbol": "CIEN",
-      "why": "back under the range high",
+      "why": "back under the range midpoint",
       "date": "2026-12-09"
     },
     {
@@ -1818,27 +1833,17 @@
     },
     {
       "symbol": "ARM",
-      "why": "time machine avg R -0.022 <= 0.000",
+      "why": "back under the range high",
       "date": "2026-12-09"
     },
     {
       "symbol": "STX",
-      "why": "budget: one share of STX costs $530.05, more than your cash limit (cash $580.78 in trader/portfolio.json minus the $500 buffer = $80.78 / 530.05). No order.",
+      "why": "budget: one share of STX costs $527.05, more than your cash limit (cash $580.78 in trader/portfolio.json minus the $500 buffer = $80.78 / 527.05). No order.",
       "date": "2026-12-09"
     },
     {
       "symbol": "ETN",
-      "why": "budget: one share of ETN costs $331.92, more than your cash limit (cash $580.78 in trader/portfolio.json minus the $500 buffer = $80.78 / 331.92). No order.",
-      "date": "2026-12-09"
-    },
-    {
-      "symbol": "LPLA",
-      "why": "budget: one share of LPLA costs $270.10, more than your cash limit (cash $580.78 in trader/portfolio.json minus the $500 buffer = $80.78 / 270.10). No order.",
-      "date": "2026-12-09"
-    },
-    {
-      "symbol": "TJX",
-      "why": "back under the range high",
+      "why": "time machine avg R -0.101 <= 0.000",
       "date": "2026-12-09"
     }
   ]
