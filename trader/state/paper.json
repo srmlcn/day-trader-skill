@@ -1851,58 +1851,63 @@
   ],
   "skipped": [
     {
-      "symbol": "INSM",
-      "why": "time machine avg R -0.365 <= 0.000",
+      "symbol": "ATO",
+      "why": "back under the range midpoint",
       "date": "2026-12-10"
     },
     {
-      "symbol": "VSXY",
-      "why": "budget: one share of VSXY costs $79.73, more than your cash limit (cash $509.26 in trader/portfolio.json minus the $500 buffer = $9.26 / 79.73). No order.",
-      "date": "2026-12-10"
-    },
-    {
-      "symbol": "LNT",
-      "why": "budget: one share of LNT costs $72.52, more than your cash limit (cash $509.26 in trader/portfolio.json minus the $500 buffer = $9.26 / 72.52). No order.",
-      "date": "2026-12-10"
-    },
-    {
-      "symbol": "T",
+      "symbol": "ORLY",
       "why": "back under the range high",
       "date": "2026-12-10"
     },
     {
+      "symbol": "GM",
+      "why": "back under the range high",
+      "date": "2026-12-10"
+    },
+    {
+      "symbol": "NTSK",
+      "why": "back under the range high",
+      "date": "2026-12-10"
+    },
+    {
+      "symbol": "VKTX",
+      "why": "chase 3.20% over the range high (max 1.00%)",
+      "date": "2026-12-10"
+    },
+    {
+      "symbol": "INSM",
+      "why": "time machine avg R -0.182 <= 0.000",
+      "date": "2026-12-10"
+    },
+    {
+      "symbol": "VSXY",
+      "why": "back under the range high",
+      "date": "2026-12-10"
+    },
+    {
+      "symbol": "LNT",
+      "why": "budget: one share of LNT costs $72.35, more than your cash limit (cash $509.26 in trader/portfolio.json minus the $500 buffer = $9.26 / 72.35). No order.",
+      "date": "2026-12-10"
+    },
+    {
+      "symbol": "T",
+      "why": "back under the range midpoint",
+      "date": "2026-12-10"
+    },
+    {
       "symbol": "CMS",
-      "why": "budget: one share of CMS costs $70.45, more than your cash limit (cash $509.26 in trader/portfolio.json minus the $500 buffer = $9.26 / 70.45). No order.",
+      "why": "time machine avg R -0.048 <= 0.000",
+      "date": "2026-12-10"
+    },
+    {
+      "symbol": "CW",
+      "why": "back under the range high",
       "date": "2026-12-10"
     },
     {
       "symbol": "NOC",
       "why": "back under the range high",
-      "date": "2026-12-10"
-    },
-    {
-      "symbol": "BAH",
-      "why": "back under the range high",
-      "date": "2026-12-10"
-    },
-    {
-      "symbol": "TMUS",
-      "why": "back under the range high",
-      "date": "2026-12-10"
-    },
-    {
-      "symbol": "NLY",
-      "why": "time machine avg R -0.018 <= 0.000",
-      "date": "2026-12-10"
-    },
-    {
-      "symbol": "TDG",
-      "why": "back under the range high",
-      "date": "2026-12-10"
-    },
-    {
-      "symbol": "LION",
-      "why": "time machine avg R -0.004 <= 0.000",
       "date": "2026-12-10"
     }
   ]
