@@ -2103,6 +2103,16 @@
       "qty": "11",
       "price": 113.88,
       "plain": "BUY 11 FWONK at 113.88"
+    },
+    {
+      "at": "2026-12-10T13:20:00-05:00",
+      "date": "2026-12-10",
+      "status": "filled",
+      "symbol": "FWONK",
+      "side": "sell",
+      "qty": "11",
+      "price": 112.49,
+      "plain": "SELL 11 FWONK at 112.49"
     }
   ]
 }

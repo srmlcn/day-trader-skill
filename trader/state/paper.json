@@ -26,33 +26,6 @@
         "p_stop": 0.3268,
         "verdict": "Close to a coin flip: target first 33.9 % vs stop first 32.7 %."
       }
-    },
-    {
-      "id": "2026-12-10-FWONK",
-      "symbol": "FWONK",
-      "date": "2026-12-10",
-      "qty": 11,
-      "fill": 113.88,
-      "ref": 113.82,
-      "fill_ts": 1796926800,
-      "fill_time": "1:20 PM",
-      "stop": 112.49,
-      "target": 115.15,
-      "risk_per_share": 1.33,
-      "max_loss": 14.63,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 112.72,
-        "low": 112.26,
-        "minutes": 15
-      },
-      "chase_pct": 0.976,
-      "timemachine": {
-        "avg_R": 0.038,
-        "p_target": 0.1667,
-        "p_stop": 0.1599,
-        "verdict": "Close to a coin flip: target first 16.7 % vs stop first 16.0 %."
-      }
     }
   ],
   "closed": [
@@ -1879,6 +1852,38 @@
       "exit_time": "12:55 PM",
       "pnl": -15.84,
       "R": -1.048
+    },
+    {
+      "id": "2026-12-10-FWONK",
+      "symbol": "FWONK",
+      "date": "2026-12-10",
+      "qty": 11,
+      "fill": 113.88,
+      "ref": 113.82,
+      "fill_ts": 1796926800,
+      "fill_time": "1:20 PM",
+      "stop": 112.49,
+      "target": 115.15,
+      "risk_per_share": 1.33,
+      "max_loss": 14.63,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 112.72,
+        "low": 112.26,
+        "minutes": 15
+      },
+      "chase_pct": 0.976,
+      "timemachine": {
+        "avg_R": 0.038,
+        "p_target": 0.1667,
+        "p_stop": 0.1599,
+        "verdict": "Close to a coin flip: target first 16.7 % vs stop first 16.0 %."
+      },
+      "exit": 112.49,
+      "exit_reason": "stop",
+      "exit_time": "1:20 PM",
+      "pnl": -15.29,
+      "R": -1.045
     }
   ],
   "skipped": [

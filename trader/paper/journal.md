@@ -116,3 +116,4 @@
 - 2026-12-10 11:20 AM  BUY 72 NCLH @ 19.06  stop 18.84  target 19.26  max loss $15.12  (time machine avg R 0.114)
 - 2026-12-10 12:55 PM  SELL 72 NCLH @ 18.84  stop  P&L $-15.84  -1.05R
 - 2026-12-10 1:20 PM  BUY 11 FWONK @ 113.88  stop 112.49  target 115.15  max loss $14.63  (time machine avg R 0.038)
+- 2026-12-10 1:20 PM  SELL 11 FWONK @ 112.49  stop  P&L $-15.29  -1.04R

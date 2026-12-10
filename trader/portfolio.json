@@ -1,5 +1,5 @@
 {
-  "cash": 613.06,
+  "cash": 1850.45,
   "positions": [
     {
       "ticker": "JBS",
@@ -10,18 +10,6 @@
           "date": "2026-12-10",
           "shares": 238.0,
           "cost": 3013.08
-        }
-      ]
-    },
-    {
-      "ticker": "FWONK",
-      "shares": 11.0,
-      "lots": [
-        {
-          "id": "FWONK-1",
-          "date": "2026-12-10",
-          "shares": 11.0,
-          "cost": 1252.68
         }
       ]
     }
