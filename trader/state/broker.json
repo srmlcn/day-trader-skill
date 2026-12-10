@@ -2113,6 +2113,16 @@
       "qty": "11",
       "price": 112.49,
       "plain": "SELL 11 FWONK at 112.49"
+    },
+    {
+      "at": "2026-12-10T15:55:00-05:00",
+      "date": "2026-12-10",
+      "status": "filled",
+      "symbol": "JBS",
+      "side": "sell",
+      "qty": "238",
+      "price": 12.69,
+      "plain": "SELL 238 JBS at 12.69"
     }
   ]
 }

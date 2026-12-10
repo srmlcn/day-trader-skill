@@ -1,17 +1,4 @@
 {
-  "cash": 1850.45,
-  "positions": [
-    {
-      "ticker": "JBS",
-      "shares": 238.0,
-      "lots": [
-        {
-          "id": "JBS-1",
-          "date": "2026-12-10",
-          "shares": 238.0,
-          "cost": 3013.08
-        }
-      ]
-    }
-  ]
+  "cash": 4870.67,
+  "positions": []
 }

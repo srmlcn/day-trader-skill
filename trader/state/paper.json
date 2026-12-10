@@ -1,33 +1,5 @@
 {
-  "positions": [
-    {
-      "id": "2026-12-10-JBS",
-      "symbol": "JBS",
-      "date": "2026-12-10",
-      "qty": 238,
-      "fill": 12.66,
-      "ref": 12.65,
-      "fill_ts": 1796916000,
-      "fill_time": "10:20 AM",
-      "stop": 12.44,
-      "target": 12.86,
-      "risk_per_share": 0.21,
-      "max_loss": 49.98,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 12.64,
-        "low": 12.25,
-        "minutes": 15
-      },
-      "chase_pct": 0.079,
-      "timemachine": {
-        "avg_R": 0.03,
-        "p_target": 0.3394,
-        "p_stop": 0.3268,
-        "verdict": "Close to a coin flip: target first 33.9 % vs stop first 32.7 %."
-      }
-    }
-  ],
+  "positions": [],
   "closed": [
     {
       "id": "2026-11-11-TLN",
@@ -1884,6 +1856,38 @@
       "exit_time": "1:20 PM",
       "pnl": -15.29,
       "R": -1.045
+    },
+    {
+      "id": "2026-12-10-JBS",
+      "symbol": "JBS",
+      "date": "2026-12-10",
+      "qty": 238,
+      "fill": 12.66,
+      "ref": 12.65,
+      "fill_ts": 1796916000,
+      "fill_time": "10:20 AM",
+      "stop": 12.44,
+      "target": 12.86,
+      "risk_per_share": 0.21,
+      "max_loss": 49.98,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 12.64,
+        "low": 12.25,
+        "minutes": 15
+      },
+      "chase_pct": 0.079,
+      "timemachine": {
+        "avg_R": 0.03,
+        "p_target": 0.3394,
+        "p_stop": 0.3268,
+        "verdict": "Close to a coin flip: target first 33.9 % vs stop first 32.7 %."
+      },
+      "exit": 12.69,
+      "exit_reason": "flat",
+      "exit_time": "3:55 PM",
+      "pnl": 7.14,
+      "R": 0.143
     }
   ],
   "skipped": [

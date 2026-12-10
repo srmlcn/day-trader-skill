@@ -5,18 +5,19 @@ Simulated fills from real 5-minute bars. No broker, no real money. Not financial
 | | |
 | --- | --- |
 | starting budget | $5000.00 |
-| cash now | $4894.66 |
+| cash now | $4870.67 |
 | open positions | 0 |
-| closed trades | 56 |
-| win rate | 46.4 % |
-| realized P&L | $-105.34 |
-| average R | -0.145 |
-| exits | 17 target, 23 stop, 16 flat by the close |
+| closed trades | 59 |
+| win rate | 45.8 % |
+| realized P&L | $-129.33 |
+| average R | -0.171 |
+| exits | 17 target, 25 stop, 17 flat by the close |
 
 ## By day
 
 | day | trades | P&L |
 | --- | --- | --- |
+| 2026-12-10 | 3 | $-23.99 |
 | 2026-12-09 | 2 | $+24.41 |
 | 2026-12-08 | 3 | $+9.29 |
 | 2026-12-07 | 3 | $-98.92 |
