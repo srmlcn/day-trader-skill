@@ -1,5 +1,5 @@
 {
-  "cash": 1881.58,
+  "cash": 509.26,
   "positions": [
     {
       "ticker": "JBS",
@@ -10,6 +10,18 @@
           "date": "2026-12-10",
           "shares": 238.0,
           "cost": 3013.08
+        }
+      ]
+    },
+    {
+      "ticker": "NCLH",
+      "shares": 72.0,
+      "lots": [
+        {
+          "id": "NCLH-1",
+          "date": "2026-12-10",
+          "shares": 72.0,
+          "cost": 1372.32
         }
       ]
     }

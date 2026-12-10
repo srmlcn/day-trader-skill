@@ -113,3 +113,4 @@
 - 2026-12-09 12:50 PM  SELL 22 CSCO @ 120.18  target  P&L $+27.28  +0.95R
 - 2026-12-09 3:55 PM  SELL 7 COHR @ 238.56  flat  P&L $-2.87  -0.06R
 - 2026-12-10 10:20 AM  BUY 238 JBS @ 12.66  stop 12.44  target 12.86  max loss $49.98  (time machine avg R 0.030)
+- 2026-12-10 11:20 AM  BUY 72 NCLH @ 19.06  stop 18.84  target 19.26  max loss $15.12  (time machine avg R 0.114)

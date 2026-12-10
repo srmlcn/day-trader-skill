@@ -2041,6 +2041,32 @@
       "qty": "238",
       "price": 12.66,
       "plain": "BUY 238 JBS at 12.66"
+    },
+    {
+      "at": "2026-12-10T11:22:31-05:00",
+      "date": "2026-12-10",
+      "index": 1,
+      "fingerprint": "eec0a812fe089ed1",
+      "symbol": "NCLH",
+      "side": "buy",
+      "plain": "BUY 72 NCLH, market, good for today / stop-loss 18.84 / take-profit 19.26 / max loss about $15.12 if the stop fills at 18.84 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "72",
+      "kind": "entry",
+      "max_loss": 15.12,
+      "stop": 18.84,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-10T11:22:31-05:00",
+      "date": "2026-12-10",
+      "status": "filled",
+      "symbol": "NCLH",
+      "side": "buy",
+      "qty": "72",
+      "price": 19.06,
+      "plain": "BUY 72 NCLH at 19.06"
     }
   ]
 }

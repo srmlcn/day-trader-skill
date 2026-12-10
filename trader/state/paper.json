@@ -26,6 +26,33 @@
         "p_stop": 0.3268,
         "verdict": "Close to a coin flip: target first 33.9 % vs stop first 32.7 %."
       }
+    },
+    {
+      "id": "2026-12-10-NCLH",
+      "symbol": "NCLH",
+      "date": "2026-12-10",
+      "qty": 72,
+      "fill": 19.06,
+      "ref": 19.05,
+      "fill_ts": 1796919600,
+      "fill_time": "11:20 AM",
+      "stop": 18.84,
+      "target": 19.26,
+      "risk_per_share": 0.21,
+      "max_loss": 15.12,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 19.03,
+        "low": 18.65,
+        "minutes": 15
+      },
+      "chase_pct": 0.105,
+      "timemachine": {
+        "avg_R": 0.114,
+        "p_target": 0.5081,
+        "p_stop": 0.3859,
+        "verdict": "Leans toward the target: target first 50.8 % vs stop first 38.6 %."
+      }
     }
   ],
   "closed": [
@@ -1824,58 +1851,58 @@
   ],
   "skipped": [
     {
-      "symbol": "MTN",
-      "why": "time machine avg R -0.006 <= 0.000",
+      "symbol": "INSM",
+      "why": "time machine avg R -0.365 <= 0.000",
       "date": "2026-12-10"
     },
     {
-      "symbol": "MBX",
-      "why": "time machine could not run",
+      "symbol": "VSXY",
+      "why": "budget: one share of VSXY costs $79.73, more than your cash limit (cash $509.26 in trader/portfolio.json minus the $500 buffer = $9.26 / 79.73). No order.",
       "date": "2026-12-10"
     },
     {
-      "symbol": "HUM",
-      "why": "chase 1.01% over the range high (max 1.00%)",
+      "symbol": "LNT",
+      "why": "budget: one share of LNT costs $72.52, more than your cash limit (cash $509.26 in trader/portfolio.json minus the $500 buffer = $9.26 / 72.52). No order.",
       "date": "2026-12-10"
     },
     {
-      "symbol": "HAS",
+      "symbol": "T",
       "why": "back under the range high",
       "date": "2026-12-10"
     },
     {
-      "symbol": "EAT",
-      "why": "time machine avg R -0.067 <= 0.000",
+      "symbol": "CMS",
+      "why": "budget: one share of CMS costs $70.45, more than your cash limit (cash $509.26 in trader/portfolio.json minus the $500 buffer = $9.26 / 70.45). No order.",
       "date": "2026-12-10"
     },
     {
-      "symbol": "CASY",
+      "symbol": "NOC",
       "why": "back under the range high",
       "date": "2026-12-10"
     },
     {
-      "symbol": "GKOS",
+      "symbol": "BAH",
       "why": "back under the range high",
       "date": "2026-12-10"
     },
     {
-      "symbol": "HCA",
+      "symbol": "TMUS",
       "why": "back under the range high",
       "date": "2026-12-10"
     },
     {
-      "symbol": "RCL",
+      "symbol": "NLY",
+      "why": "time machine avg R -0.018 <= 0.000",
+      "date": "2026-12-10"
+    },
+    {
+      "symbol": "TDG",
       "why": "back under the range high",
       "date": "2026-12-10"
     },
     {
-      "symbol": "KTOS",
-      "why": "back under the range high",
-      "date": "2026-12-10"
-    },
-    {
-      "symbol": "CCL",
-      "why": "back under the range high",
+      "symbol": "LION",
+      "why": "time machine avg R -0.004 <= 0.000",
       "date": "2026-12-10"
     }
   ]
