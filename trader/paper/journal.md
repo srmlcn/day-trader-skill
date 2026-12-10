@@ -114,3 +114,5 @@
 - 2026-12-09 3:55 PM  SELL 7 COHR @ 238.56  flat  P&L $-2.87  -0.06R
 - 2026-12-10 10:20 AM  BUY 238 JBS @ 12.66  stop 12.44  target 12.86  max loss $49.98  (time machine avg R 0.030)
 - 2026-12-10 11:20 AM  BUY 72 NCLH @ 19.06  stop 18.84  target 19.26  max loss $15.12  (time machine avg R 0.114)
+- 2026-12-10 12:55 PM  SELL 72 NCLH @ 18.84  stop  P&L $-15.84  -1.05R
+- 2026-12-10 1:20 PM  BUY 11 FWONK @ 113.88  stop 112.49  target 115.15  max loss $14.63  (time machine avg R 0.038)

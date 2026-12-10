@@ -28,30 +28,30 @@
       }
     },
     {
-      "id": "2026-12-10-NCLH",
-      "symbol": "NCLH",
+      "id": "2026-12-10-FWONK",
+      "symbol": "FWONK",
       "date": "2026-12-10",
-      "qty": 72,
-      "fill": 19.06,
-      "ref": 19.05,
-      "fill_ts": 1796919600,
-      "fill_time": "11:20 AM",
-      "stop": 18.84,
-      "target": 19.26,
-      "risk_per_share": 0.21,
-      "max_loss": 15.12,
+      "qty": 11,
+      "fill": 113.88,
+      "ref": 113.82,
+      "fill_ts": 1796926800,
+      "fill_time": "1:20 PM",
+      "stop": 112.49,
+      "target": 115.15,
+      "risk_per_share": 1.33,
+      "max_loss": 14.63,
       "flat_by": "15:55",
       "opening_range": {
-        "high": 19.03,
-        "low": 18.65,
+        "high": 112.72,
+        "low": 112.26,
         "minutes": 15
       },
-      "chase_pct": 0.105,
+      "chase_pct": 0.976,
       "timemachine": {
-        "avg_R": 0.114,
-        "p_target": 0.5081,
-        "p_stop": 0.3859,
-        "verdict": "Leans toward the target: target first 50.8 % vs stop first 38.6 %."
+        "avg_R": 0.038,
+        "p_target": 0.1667,
+        "p_stop": 0.1599,
+        "verdict": "Close to a coin flip: target first 16.7 % vs stop first 16.0 %."
       }
     }
   ],
@@ -1847,67 +1847,49 @@
       "exit_time": "3:55 PM",
       "pnl": -2.87,
       "R": -0.06
+    },
+    {
+      "id": "2026-12-10-NCLH",
+      "symbol": "NCLH",
+      "date": "2026-12-10",
+      "qty": 72,
+      "fill": 19.06,
+      "ref": 19.05,
+      "fill_ts": 1796919600,
+      "fill_time": "11:20 AM",
+      "stop": 18.84,
+      "target": 19.26,
+      "risk_per_share": 0.21,
+      "max_loss": 15.12,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 19.03,
+        "low": 18.65,
+        "minutes": 15
+      },
+      "chase_pct": 0.105,
+      "timemachine": {
+        "avg_R": 0.114,
+        "p_target": 0.5081,
+        "p_stop": 0.3859,
+        "verdict": "Leans toward the target: target first 50.8 % vs stop first 38.6 %."
+      },
+      "exit": 18.84,
+      "exit_reason": "stop",
+      "exit_time": "12:55 PM",
+      "pnl": -15.84,
+      "R": -1.048
     }
   ],
   "skipped": [
     {
-      "symbol": "ATO",
-      "why": "back under the range midpoint",
+      "symbol": "ABBV",
+      "why": "time machine avg R -0.068 <= 0.000",
       "date": "2026-12-10"
     },
     {
-      "symbol": "ORLY",
-      "why": "back under the range high",
-      "date": "2026-12-10"
-    },
-    {
-      "symbol": "GM",
-      "why": "back under the range high",
-      "date": "2026-12-10"
-    },
-    {
-      "symbol": "NTSK",
-      "why": "back under the range high",
-      "date": "2026-12-10"
-    },
-    {
-      "symbol": "VKTX",
-      "why": "chase 3.20% over the range high (max 1.00%)",
-      "date": "2026-12-10"
-    },
-    {
-      "symbol": "INSM",
-      "why": "time machine avg R -0.182 <= 0.000",
-      "date": "2026-12-10"
-    },
-    {
-      "symbol": "VSXY",
-      "why": "back under the range high",
-      "date": "2026-12-10"
-    },
-    {
-      "symbol": "LNT",
-      "why": "budget: one share of LNT costs $72.35, more than your cash limit (cash $509.26 in trader/portfolio.json minus the $500 buffer = $9.26 / 72.35). No order.",
-      "date": "2026-12-10"
-    },
-    {
-      "symbol": "T",
-      "why": "back under the range midpoint",
-      "date": "2026-12-10"
-    },
-    {
-      "symbol": "CMS",
-      "why": "time machine avg R -0.048 <= 0.000",
-      "date": "2026-12-10"
-    },
-    {
-      "symbol": "CW",
-      "why": "back under the range high",
-      "date": "2026-12-10"
-    },
-    {
-      "symbol": "NOC",
-      "why": "back under the range high",
+      "symbol": "WST",
+      "why": "time machine avg R -0.132 <= 0.000",
       "date": "2026-12-10"
     }
   ]

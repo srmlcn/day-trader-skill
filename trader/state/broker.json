@@ -2067,6 +2067,42 @@
       "qty": "72",
       "price": 19.06,
       "plain": "BUY 72 NCLH at 19.06"
+    },
+    {
+      "at": "2026-12-10T12:55:00-05:00",
+      "date": "2026-12-10",
+      "status": "filled",
+      "symbol": "NCLH",
+      "side": "sell",
+      "qty": "72",
+      "price": 18.84,
+      "plain": "SELL 72 NCLH at 18.84"
+    },
+    {
+      "at": "2026-12-10T13:22:44-05:00",
+      "date": "2026-12-10",
+      "index": 1,
+      "fingerprint": "c662d168d42ff22f",
+      "symbol": "FWONK",
+      "side": "buy",
+      "plain": "BUY 11 FWONK, market, good for today / stop-loss 112.49 / take-profit 115.15 / max loss about $14.63 if the stop fills at 112.49 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "11",
+      "kind": "entry",
+      "max_loss": 14.63,
+      "stop": 112.49,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-10T13:22:44-05:00",
+      "date": "2026-12-10",
+      "status": "filled",
+      "symbol": "FWONK",
+      "side": "buy",
+      "qty": "11",
+      "price": 113.88,
+      "plain": "BUY 11 FWONK at 113.88"
     }
   ]
 }
