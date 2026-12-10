@@ -1,5 +1,33 @@
 {
-  "positions": [],
+  "positions": [
+    {
+      "id": "2026-12-10-JBS",
+      "symbol": "JBS",
+      "date": "2026-12-10",
+      "qty": 238,
+      "fill": 12.66,
+      "ref": 12.65,
+      "fill_ts": 1796916000,
+      "fill_time": "10:20 AM",
+      "stop": 12.44,
+      "target": 12.86,
+      "risk_per_share": 0.21,
+      "max_loss": 49.98,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 12.64,
+        "low": 12.25,
+        "minutes": 15
+      },
+      "chase_pct": 0.079,
+      "timemachine": {
+        "avg_R": 0.03,
+        "p_target": 0.3394,
+        "p_stop": 0.3268,
+        "verdict": "Close to a coin flip: target first 33.9 % vs stop first 32.7 %."
+      }
+    }
+  ],
   "closed": [
     {
       "id": "2026-11-11-TLN",
@@ -1796,64 +1824,59 @@
   ],
   "skipped": [
     {
-      "symbol": "ROST",
-      "why": "back under the range high",
-      "date": "2026-12-09"
+      "symbol": "MTN",
+      "why": "time machine avg R -0.006 <= 0.000",
+      "date": "2026-12-10"
     },
     {
-      "symbol": "LULU",
-      "why": "back under the range high",
-      "date": "2026-12-09"
+      "symbol": "MBX",
+      "why": "time machine could not run",
+      "date": "2026-12-10"
     },
     {
-      "symbol": "URI",
-      "why": "back under the range high",
-      "date": "2026-12-09"
+      "symbol": "HUM",
+      "why": "chase 1.01% over the range high (max 1.00%)",
+      "date": "2026-12-10"
     },
     {
-      "symbol": "NKE",
+      "symbol": "HAS",
       "why": "back under the range high",
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
-      "symbol": "HD",
-      "why": "back under the range midpoint",
-      "date": "2026-12-09"
+      "symbol": "EAT",
+      "why": "time machine avg R -0.067 <= 0.000",
+      "date": "2026-12-10"
     },
     {
       "symbol": "CASY",
-      "why": "chase 1.16% over the range high (max 1.00%)",
-      "date": "2026-12-09"
-    },
-    {
-      "symbol": "CRDO",
-      "why": "back under the range midpoint",
-      "date": "2026-12-09"
-    },
-    {
-      "symbol": "XOM",
-      "why": "back under the range midpoint",
-      "date": "2026-12-09"
-    },
-    {
-      "symbol": "INTU",
       "why": "back under the range high",
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
-      "symbol": "HONA",
+      "symbol": "GKOS",
       "why": "back under the range high",
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
-      "symbol": "GEV",
-      "why": "back under the range midpoint",
-      "date": "2026-12-09"
+      "symbol": "HCA",
+      "why": "back under the range high",
+      "date": "2026-12-10"
     },
     {
-      "symbol": "CIEN",
-      "why": "back under the range midpoint",
-      "date": "2026-12-09"
+      "symbol": "RCL",
+      "why": "back under the range high",
+      "date": "2026-12-10"
+    },
+    {
+      "symbol": "KTOS",
+      "why": "back under the range high",
+      "date": "2026-12-10"
+    },
+    {
+      "symbol": "CCL",
+      "why": "back under the range high",
+      "date": "2026-12-10"
     }
   ]
 }

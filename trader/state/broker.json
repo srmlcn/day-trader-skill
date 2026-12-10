@@ -2015,6 +2015,32 @@
       "qty": "7",
       "price": 238.56,
       "plain": "SELL 7 COHR at 238.56"
+    },
+    {
+      "at": "2026-12-10T10:22:29-05:00",
+      "date": "2026-12-10",
+      "index": 1,
+      "fingerprint": "594456848932e77f",
+      "symbol": "JBS",
+      "side": "buy",
+      "plain": "BUY 238 JBS, market, good for today / stop-loss 12.44 / take-profit 12.86 / max loss about $49.98 if the stop fills at 12.44 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "238",
+      "kind": "entry",
+      "max_loss": 49.98,
+      "stop": 12.44,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-10T10:22:29-05:00",
+      "date": "2026-12-10",
+      "status": "filled",
+      "symbol": "JBS",
+      "side": "buy",
+      "qty": "238",
+      "price": 12.66,
+      "plain": "BUY 238 JBS at 12.66"
     }
   ]
 }
