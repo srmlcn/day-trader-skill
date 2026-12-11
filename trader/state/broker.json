@@ -2201,6 +2201,16 @@
       "qty": "1",
       "price": 63.1,
       "plain": "BUY 1 ON at 63.10"
+    },
+    {
+      "at": "2026-12-11T13:35:00-05:00",
+      "date": "2026-12-11",
+      "status": "filled",
+      "symbol": "MRSH",
+      "side": "sell",
+      "qty": "17",
+      "price": 211.45,
+      "plain": "SELL 17 MRSH at 211.45"
     }
   ]
 }
