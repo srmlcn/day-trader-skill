@@ -118,3 +118,5 @@
 - 2026-12-10 1:20 PM  BUY 11 FWONK @ 113.88  stop 112.49  target 115.15  max loss $14.63  (time machine avg R 0.038)
 - 2026-12-10 1:20 PM  SELL 11 FWONK @ 112.49  stop  P&L $-15.29  -1.04R
 - 2026-12-10 3:55 PM  SELL 238 JBS @ 12.69  flat  P&L $+7.14  +0.14R
+- 2026-12-11 10:20 AM  BUY 17 MRSH @ 209.90  stop 208.15  target 211.45  max loss $28.05  (time machine avg R 0.027)
+- 2026-12-11 10:20 AM  BUY 2 SHW @ 355.51  stop 351.35  target 359.31  max loss $7.96  (time machine avg R 0.173)

@@ -1,4 +1,29 @@
 {
-  "cash": 4870.67,
-  "positions": []
+  "cash": 591.35,
+  "positions": [
+    {
+      "ticker": "MRSH",
+      "shares": 17.0,
+      "lots": [
+        {
+          "id": "MRSH-1",
+          "date": "2026-12-11",
+          "shares": 17.0,
+          "cost": 3568.3
+        }
+      ]
+    },
+    {
+      "ticker": "SHW",
+      "shares": 2.0,
+      "lots": [
+        {
+          "id": "SHW-1",
+          "date": "2026-12-11",
+          "shares": 2.0,
+          "cost": 711.02
+        }
+      ]
+    }
+  ]
 }

@@ -1,5 +1,60 @@
 {
-  "positions": [],
+  "positions": [
+    {
+      "id": "2026-12-11-MRSH",
+      "symbol": "MRSH",
+      "date": "2026-12-11",
+      "qty": 17,
+      "fill": 209.9,
+      "ref": 209.8,
+      "fill_ts": 1797002400,
+      "fill_time": "10:20 AM",
+      "stop": 208.15,
+      "target": 211.45,
+      "risk_per_share": 1.65,
+      "max_loss": 28.05,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 209.79,
+        "low": 206.51,
+        "minutes": 15
+      },
+      "chase_pct": 0.005,
+      "timemachine": {
+        "avg_R": 0.027,
+        "p_target": 0.3911,
+        "p_stop": 0.3594,
+        "verdict": "Close to a coin flip: target first 39.1 % vs stop first 35.9 %."
+      }
+    },
+    {
+      "id": "2026-12-11-SHW",
+      "symbol": "SHW",
+      "date": "2026-12-11",
+      "qty": 2,
+      "fill": 355.51,
+      "ref": 355.33,
+      "fill_ts": 1797002400,
+      "fill_time": "10:20 AM",
+      "stop": 351.35,
+      "target": 359.31,
+      "risk_per_share": 3.98,
+      "max_loss": 7.96,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 355.15,
+        "low": 347.55,
+        "minutes": 15
+      },
+      "chase_pct": 0.051,
+      "timemachine": {
+        "avg_R": 0.173,
+        "p_target": 0.3914,
+        "p_stop": 0.2149,
+        "verdict": "Leans toward the target: target first 39.1 % vs stop first 21.5 %."
+      }
+    }
+  ],
   "closed": [
     {
       "id": "2026-11-11-TLN",
@@ -1892,14 +1947,54 @@
   ],
   "skipped": [
     {
-      "symbol": "ABBV",
-      "why": "time machine avg R -0.068 <= 0.000",
-      "date": "2026-12-10"
+      "symbol": "V",
+      "why": "budget: one share of V costs $432.25, more than your cash limit (cash $591.35 in trader/portfolio.json minus the $500 buffer = $91.35 / 432.25). No order.",
+      "date": "2026-12-11"
     },
     {
-      "symbol": "WST",
-      "why": "time machine avg R -0.132 <= 0.000",
-      "date": "2026-12-10"
+      "symbol": "APO",
+      "why": "time machine avg R -0.055 <= 0.000",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "UNP",
+      "why": "budget: one share of UNP costs $286.04, more than your cash limit (cash $591.35 in trader/portfolio.json minus the $500 buffer = $91.35 / 286.04). No order.",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "MMM",
+      "why": "budget: one share of MMM costs $188.14, more than your cash limit (cash $591.35 in trader/portfolio.json minus the $500 buffer = $91.35 / 188.14). No order.",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "WFC",
+      "why": "time machine avg R -0.239 <= 0.000",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "USB",
+      "why": "time machine avg R -0.221 <= 0.000",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "JBHT",
+      "why": "time machine avg R -0.010 <= 0.000",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "DAL",
+      "why": "time machine avg R -0.054 <= 0.000",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "UPS",
+      "why": "budget: one share of UPS costs $110.27, more than your cash limit (cash $591.35 in trader/portfolio.json minus the $500 buffer = $91.35 / 110.27). No order.",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "FITB",
+      "why": "time machine avg R -0.226 <= 0.000",
+      "date": "2026-12-11"
     }
   ]
 }

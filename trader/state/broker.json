@@ -2123,6 +2123,58 @@
       "qty": "238",
       "price": 12.69,
       "plain": "SELL 238 JBS at 12.69"
+    },
+    {
+      "at": "2026-12-11T10:22:28-05:00",
+      "date": "2026-12-11",
+      "index": 1,
+      "fingerprint": "260085a3ade0e2a5",
+      "symbol": "MRSH",
+      "side": "buy",
+      "plain": "BUY 17 MRSH, market, good for today / stop-loss 208.15 / take-profit 211.45 / max loss about $28.05 if the stop fills at 208.15 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "17",
+      "kind": "entry",
+      "max_loss": 28.05,
+      "stop": 208.15,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-11T10:22:28-05:00",
+      "date": "2026-12-11",
+      "status": "filled",
+      "symbol": "MRSH",
+      "side": "buy",
+      "qty": "17",
+      "price": 209.9,
+      "plain": "BUY 17 MRSH at 209.90"
+    },
+    {
+      "at": "2026-12-11T10:22:28-05:00",
+      "date": "2026-12-11",
+      "index": 1,
+      "fingerprint": "d3fbb18c3f640be3",
+      "symbol": "SHW",
+      "side": "buy",
+      "plain": "BUY 2 SHW, market, good for today / stop-loss 351.35 / take-profit 359.31 / max loss about $7.96 if the stop fills at 351.35 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "2",
+      "kind": "entry",
+      "max_loss": 7.96,
+      "stop": 351.35,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-11T10:22:28-05:00",
+      "date": "2026-12-11",
+      "status": "filled",
+      "symbol": "SHW",
+      "side": "buy",
+      "qty": "2",
+      "price": 355.51,
+      "plain": "BUY 2 SHW at 355.51"
     }
   ]
 }
