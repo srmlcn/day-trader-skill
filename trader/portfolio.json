@@ -1,5 +1,5 @@
 {
-  "cash": 591.35,
+  "cash": 528.25,
   "positions": [
     {
       "ticker": "MRSH",
@@ -22,6 +22,18 @@
           "date": "2026-12-11",
           "shares": 2.0,
           "cost": 711.02
+        }
+      ]
+    },
+    {
+      "ticker": "ON",
+      "shares": 1.0,
+      "lots": [
+        {
+          "id": "ON-1",
+          "date": "2026-12-11",
+          "shares": 1.0,
+          "cost": 63.1
         }
       ]
     }

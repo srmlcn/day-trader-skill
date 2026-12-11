@@ -2175,6 +2175,32 @@
       "qty": "2",
       "price": 355.51,
       "plain": "BUY 2 SHW at 355.51"
+    },
+    {
+      "at": "2026-12-11T11:22:30-05:00",
+      "date": "2026-12-11",
+      "index": 1,
+      "fingerprint": "d268af266d6145c4",
+      "symbol": "ON",
+      "side": "buy",
+      "plain": "BUY 1 ON, market, good for today / stop-loss 62.15 / take-profit 63.99 / max loss about $0.92 if the stop fills at 62.15 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "1",
+      "kind": "entry",
+      "max_loss": 0.92,
+      "stop": 62.15,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-11T11:22:30-05:00",
+      "date": "2026-12-11",
+      "status": "filled",
+      "symbol": "ON",
+      "side": "buy",
+      "qty": "1",
+      "price": 63.1,
+      "plain": "BUY 1 ON at 63.10"
     }
   ]
 }

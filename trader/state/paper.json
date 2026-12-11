@@ -53,6 +53,33 @@
         "p_stop": 0.2149,
         "verdict": "Leans toward the target: target first 39.1 % vs stop first 21.5 %."
       }
+    },
+    {
+      "id": "2026-12-11-ON",
+      "symbol": "ON",
+      "date": "2026-12-11",
+      "qty": 1,
+      "fill": 63.1,
+      "ref": 63.07,
+      "fill_ts": 1797006000,
+      "fill_time": "11:20 AM",
+      "stop": 62.15,
+      "target": 63.99,
+      "risk_per_share": 0.92,
+      "max_loss": 0.92,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 62.68,
+        "low": 61.62,
+        "minutes": 15
+      },
+      "chase_pct": 0.622,
+      "timemachine": {
+        "avg_R": 0.079,
+        "p_target": 0.4881,
+        "p_stop": 0.4122,
+        "verdict": "Close to a coin flip: target first 48.8 % vs stop first 41.2 %."
+      }
     }
   ],
   "closed": [
@@ -1947,53 +1974,43 @@
   ],
   "skipped": [
     {
-      "symbol": "V",
-      "why": "budget: one share of V costs $432.25, more than your cash limit (cash $591.35 in trader/portfolio.json minus the $500 buffer = $91.35 / 432.25). No order.",
+      "symbol": "PFE",
+      "why": "time machine avg R -0.079 <= 0.000",
       "date": "2026-12-11"
     },
     {
-      "symbol": "APO",
-      "why": "time machine avg R -0.055 <= 0.000",
+      "symbol": "HTHT",
+      "why": "time machine avg R -0.030 <= 0.000",
       "date": "2026-12-11"
     },
     {
-      "symbol": "UNP",
-      "why": "budget: one share of UNP costs $286.04, more than your cash limit (cash $591.35 in trader/portfolio.json minus the $500 buffer = $91.35 / 286.04). No order.",
+      "symbol": "SPGI",
+      "why": "time machine avg R -0.011 <= 0.000",
       "date": "2026-12-11"
     },
     {
-      "symbol": "MMM",
-      "why": "budget: one share of MMM costs $188.14, more than your cash limit (cash $591.35 in trader/portfolio.json minus the $500 buffer = $91.35 / 188.14). No order.",
+      "symbol": "NVDA",
+      "why": "time machine avg R -0.168 <= 0.000",
       "date": "2026-12-11"
     },
     {
-      "symbol": "WFC",
-      "why": "time machine avg R -0.239 <= 0.000",
+      "symbol": "NTRA",
+      "why": "budget: one share of NTRA costs $283.66, more than your cash limit (cash $591.35 in trader/portfolio.json minus the $500 buffer = $91.35 / 283.66). No order.",
       "date": "2026-12-11"
     },
     {
-      "symbol": "USB",
-      "why": "time machine avg R -0.221 <= 0.000",
+      "symbol": "QCOM",
+      "why": "budget: one share of QCOM costs $154.81, more than your cash limit (cash $591.35 in trader/portfolio.json minus the $500 buffer = $91.35 / 154.81). No order.",
       "date": "2026-12-11"
     },
     {
-      "symbol": "JBHT",
-      "why": "time machine avg R -0.010 <= 0.000",
+      "symbol": "ALNY",
+      "why": "budget: one share of ALNY costs $176.59, more than your cash limit (cash $591.35 in trader/portfolio.json minus the $500 buffer = $91.35 / 176.59). No order.",
       "date": "2026-12-11"
     },
     {
-      "symbol": "DAL",
-      "why": "time machine avg R -0.054 <= 0.000",
-      "date": "2026-12-11"
-    },
-    {
-      "symbol": "UPS",
-      "why": "budget: one share of UPS costs $110.27, more than your cash limit (cash $591.35 in trader/portfolio.json minus the $500 buffer = $91.35 / 110.27). No order.",
-      "date": "2026-12-11"
-    },
-    {
-      "symbol": "FITB",
-      "why": "time machine avg R -0.226 <= 0.000",
+      "symbol": "GLW",
+      "why": "budget: one share of GLW costs $101.65, more than your cash limit (cash $591.35 in trader/portfolio.json minus the $500 buffer = $91.35 / 101.65). No order.",
       "date": "2026-12-11"
     }
   ]
