@@ -1,17 +1,4 @@
 {
-  "cash": 1372.15,
-  "positions": [
-    {
-      "ticker": "ROK",
-      "shares": 9.0,
-      "lots": [
-        {
-          "id": "ROK-1",
-          "date": "2026-12-14",
-          "shares": 9.0,
-          "cost": 3514.5
-        }
-      ]
-    }
-  ]
+  "cash": 4863.79,
+  "positions": []
 }

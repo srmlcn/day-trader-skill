@@ -2329,6 +2329,16 @@
       "qty": "9",
       "price": 390.5,
       "plain": "BUY 9 ROK at 390.50"
+    },
+    {
+      "at": "2026-12-14T11:45:00-05:00",
+      "date": "2026-12-14",
+      "status": "filled",
+      "symbol": "ROK",
+      "side": "sell",
+      "qty": "9",
+      "price": 387.96,
+      "plain": "SELL 9 ROK at 387.96"
     }
   ]
 }

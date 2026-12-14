@@ -1,33 +1,5 @@
 {
-  "positions": [
-    {
-      "id": "2026-12-14-ROK",
-      "symbol": "ROK",
-      "date": "2026-12-14",
-      "qty": 9,
-      "fill": 390.5,
-      "ref": 390.3,
-      "fill_ts": 1797265200,
-      "fill_time": "11:20 AM",
-      "stop": 387.96,
-      "target": 392.64,
-      "risk_per_share": 2.34,
-      "max_loss": 21.06,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 389.92,
-        "low": 386.0,
-        "minutes": 15
-      },
-      "chase_pct": 0.097,
-      "timemachine": {
-        "avg_R": 0.108,
-        "p_target": 0.5447,
-        "p_stop": 0.4364,
-        "verdict": "Leans toward the target: target first 54.5 % vs stop first 43.6 %."
-      }
-    }
-  ],
+  "positions": [],
   "closed": [
     {
       "id": "2026-11-11-TLN",
@@ -2076,6 +2048,38 @@
       "exit_time": "11:10 AM",
       "pnl": 6.84,
       "R": 0.95
+    },
+    {
+      "id": "2026-12-14-ROK",
+      "symbol": "ROK",
+      "date": "2026-12-14",
+      "qty": 9,
+      "fill": 390.5,
+      "ref": 390.3,
+      "fill_ts": 1797265200,
+      "fill_time": "11:20 AM",
+      "stop": 387.96,
+      "target": 392.64,
+      "risk_per_share": 2.34,
+      "max_loss": 21.06,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 389.92,
+        "low": 386.0,
+        "minutes": 15
+      },
+      "chase_pct": 0.097,
+      "timemachine": {
+        "avg_R": 0.108,
+        "p_target": 0.5447,
+        "p_stop": 0.4364,
+        "verdict": "Leans toward the target: target first 54.5 % vs stop first 43.6 %."
+      },
+      "exit": 387.96,
+      "exit_reason": "stop",
+      "exit_time": "11:45 AM",
+      "pnl": -22.86,
+      "R": -1.085
     }
   ],
   "skipped": [
