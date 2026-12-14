@@ -2231,6 +2231,58 @@
       "qty": "1",
       "price": 63.99,
       "plain": "SELL 1 ON at 63.99"
+    },
+    {
+      "at": "2026-12-14T10:22:35-05:00",
+      "date": "2026-12-14",
+      "index": 1,
+      "fingerprint": "399fdd180012b329",
+      "symbol": "V",
+      "side": "buy",
+      "plain": "BUY 8 V, market, good for today / stop-loss 430.02 / take-profit 432.90 / max loss about $11.52 if the stop fills at 430.02 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "8",
+      "kind": "entry",
+      "max_loss": 11.52,
+      "stop": 430.02,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-14T10:22:35-05:00",
+      "date": "2026-12-14",
+      "status": "filled",
+      "symbol": "V",
+      "side": "buy",
+      "qty": "8",
+      "price": 431.68,
+      "plain": "BUY 8 V at 431.68"
+    },
+    {
+      "at": "2026-12-14T10:22:35-05:00",
+      "date": "2026-12-14",
+      "index": 1,
+      "fingerprint": "9bc3cdfb0a651b54",
+      "symbol": "HWM",
+      "side": "buy",
+      "plain": "BUY 3 HWM, market, good for today / stop-loss 234.44 / take-profit 239.24 / max loss about $7.20 if the stop fills at 234.44 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "3",
+      "kind": "entry",
+      "max_loss": 7.2,
+      "stop": 234.44,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-14T10:22:35-05:00",
+      "date": "2026-12-14",
+      "status": "filled",
+      "symbol": "HWM",
+      "side": "buy",
+      "qty": "3",
+      "price": 236.96,
+      "plain": "BUY 3 HWM at 236.96"
     }
   ]
 }

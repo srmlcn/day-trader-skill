@@ -1,4 +1,29 @@
 {
-  "cash": 4893.09,
-  "positions": []
+  "cash": 728.77,
+  "positions": [
+    {
+      "ticker": "V",
+      "shares": 8.0,
+      "lots": [
+        {
+          "id": "V-1",
+          "date": "2026-12-14",
+          "shares": 8.0,
+          "cost": 3453.44
+        }
+      ]
+    },
+    {
+      "ticker": "HWM",
+      "shares": 3.0,
+      "lots": [
+        {
+          "id": "HWM-1",
+          "date": "2026-12-14",
+          "shares": 3.0,
+          "cost": 710.88
+        }
+      ]
+    }
+  ]
 }

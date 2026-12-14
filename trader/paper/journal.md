@@ -124,3 +124,5 @@
 - 2026-12-11 1:35 PM  SELL 17 MRSH @ 211.45  target  P&L $+26.35  +0.94R
 - 2026-12-11 3:55 PM  SELL 2 SHW @ 353.10  flat  P&L $-4.82  -0.61R
 - 2026-12-11 2:40 PM  SELL 1 ON @ 63.99  target  P&L $+0.89  +0.97R
+- 2026-12-14 10:20 AM  BUY 8 V @ 431.68  stop 430.02  target 432.90  max loss $11.52  (time machine avg R 0.022)
+- 2026-12-14 10:20 AM  BUY 3 HWM @ 236.96  stop 234.44  target 239.24  max loss $7.20  (time machine avg R 0.016)

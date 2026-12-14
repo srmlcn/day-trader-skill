@@ -1,5 +1,60 @@
 {
-  "positions": [],
+  "positions": [
+    {
+      "id": "2026-12-14-V",
+      "symbol": "V",
+      "date": "2026-12-14",
+      "qty": 8,
+      "fill": 431.68,
+      "ref": 431.46,
+      "fill_ts": 1797261600,
+      "fill_time": "10:20 AM",
+      "stop": 430.02,
+      "target": 432.9,
+      "risk_per_share": 1.44,
+      "max_loss": 11.52,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 431.41,
+        "low": 428.63,
+        "minutes": 15
+      },
+      "chase_pct": 0.012,
+      "timemachine": {
+        "avg_R": 0.022,
+        "p_target": 0.5101,
+        "p_stop": 0.4882,
+        "verdict": "Close to a coin flip: target first 51.0 % vs stop first 48.8 %."
+      }
+    },
+    {
+      "id": "2026-12-14-HWM",
+      "symbol": "HWM",
+      "date": "2026-12-14",
+      "qty": 3,
+      "fill": 236.96,
+      "ref": 236.84,
+      "fill_ts": 1797261600,
+      "fill_time": "10:20 AM",
+      "stop": 234.44,
+      "target": 239.24,
+      "risk_per_share": 2.4,
+      "max_loss": 7.2,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 236.4,
+        "low": 232.49,
+        "minutes": 15
+      },
+      "chase_pct": 0.186,
+      "timemachine": {
+        "avg_R": 0.016,
+        "p_target": 0.4631,
+        "p_stop": 0.4493,
+        "verdict": "Close to a coin flip: target first 46.3 % vs stop first 44.9 %."
+      }
+    }
+  ],
   "closed": [
     {
       "id": "2026-11-11-TLN",
@@ -1988,44 +2043,54 @@
   ],
   "skipped": [
     {
-      "symbol": "PFE",
-      "why": "time machine avg R -0.079 <= 0.000",
-      "date": "2026-12-11"
+      "symbol": "ETN",
+      "why": "time machine avg R -0.051 <= 0.000",
+      "date": "2026-12-14"
     },
     {
-      "symbol": "HTHT",
-      "why": "time machine avg R -0.030 <= 0.000",
-      "date": "2026-12-11"
+      "symbol": "MOD",
+      "why": "time machine avg R -0.413 <= 0.000",
+      "date": "2026-12-14"
     },
     {
-      "symbol": "SPGI",
-      "why": "time machine avg R -0.011 <= 0.000",
-      "date": "2026-12-11"
+      "symbol": "TMO",
+      "why": "time machine avg R -0.076 <= 0.000",
+      "date": "2026-12-14"
     },
     {
-      "symbol": "NVDA",
-      "why": "time machine avg R -0.168 <= 0.000",
-      "date": "2026-12-11"
+      "symbol": "ADI",
+      "why": "time machine avg R -0.017 <= 0.000",
+      "date": "2026-12-14"
+    },
+    {
+      "symbol": "MET",
+      "why": "time machine avg R -0.197 <= 0.000",
+      "date": "2026-12-14"
+    },
+    {
+      "symbol": "KEYS",
+      "why": "budget: one share of KEYS costs $304.17, more than your cash limit (cash $728.77 in trader/portfolio.json minus the $500 buffer = $228.77 / 304.17). No order.",
+      "date": "2026-12-14"
+    },
+    {
+      "symbol": "BMNR",
+      "why": "time machine avg R -0.033 <= 0.000",
+      "date": "2026-12-14"
     },
     {
       "symbol": "NTRA",
-      "why": "budget: one share of NTRA costs $283.66, more than your cash limit (cash $591.35 in trader/portfolio.json minus the $500 buffer = $91.35 / 283.66). No order.",
-      "date": "2026-12-11"
+      "why": "budget: one share of NTRA costs $294.33, more than your cash limit (cash $728.77 in trader/portfolio.json minus the $500 buffer = $228.77 / 294.33). No order.",
+      "date": "2026-12-14"
     },
     {
-      "symbol": "QCOM",
-      "why": "budget: one share of QCOM costs $154.81, more than your cash limit (cash $591.35 in trader/portfolio.json minus the $500 buffer = $91.35 / 154.81). No order.",
-      "date": "2026-12-11"
+      "symbol": "ILMN",
+      "why": "time machine avg R -0.045 <= 0.000",
+      "date": "2026-12-14"
     },
     {
-      "symbol": "ALNY",
-      "why": "budget: one share of ALNY costs $176.59, more than your cash limit (cash $591.35 in trader/portfolio.json minus the $500 buffer = $91.35 / 176.59). No order.",
-      "date": "2026-12-11"
-    },
-    {
-      "symbol": "GLW",
-      "why": "budget: one share of GLW costs $101.65, more than your cash limit (cash $591.35 in trader/portfolio.json minus the $500 buffer = $91.35 / 101.65). No order.",
-      "date": "2026-12-11"
+      "symbol": "SAP",
+      "why": "time machine avg R -0.080 <= 0.000",
+      "date": "2026-12-14"
     }
   ]
 }
