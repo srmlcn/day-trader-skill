@@ -1,57 +1,30 @@
 {
   "positions": [
     {
-      "id": "2026-12-14-V",
-      "symbol": "V",
+      "id": "2026-12-14-ROK",
+      "symbol": "ROK",
       "date": "2026-12-14",
-      "qty": 8,
-      "fill": 431.68,
-      "ref": 431.46,
-      "fill_ts": 1797261600,
-      "fill_time": "10:20 AM",
-      "stop": 430.02,
-      "target": 432.9,
-      "risk_per_share": 1.44,
-      "max_loss": 11.52,
+      "qty": 9,
+      "fill": 390.5,
+      "ref": 390.3,
+      "fill_ts": 1797265200,
+      "fill_time": "11:20 AM",
+      "stop": 387.96,
+      "target": 392.64,
+      "risk_per_share": 2.34,
+      "max_loss": 21.06,
       "flat_by": "15:55",
       "opening_range": {
-        "high": 431.41,
-        "low": 428.63,
+        "high": 389.92,
+        "low": 386.0,
         "minutes": 15
       },
-      "chase_pct": 0.012,
+      "chase_pct": 0.097,
       "timemachine": {
-        "avg_R": 0.022,
-        "p_target": 0.5101,
-        "p_stop": 0.4882,
-        "verdict": "Close to a coin flip: target first 51.0 % vs stop first 48.8 %."
-      }
-    },
-    {
-      "id": "2026-12-14-HWM",
-      "symbol": "HWM",
-      "date": "2026-12-14",
-      "qty": 3,
-      "fill": 236.96,
-      "ref": 236.84,
-      "fill_ts": 1797261600,
-      "fill_time": "10:20 AM",
-      "stop": 234.44,
-      "target": 239.24,
-      "risk_per_share": 2.4,
-      "max_loss": 7.2,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 236.4,
-        "low": 232.49,
-        "minutes": 15
-      },
-      "chase_pct": 0.186,
-      "timemachine": {
-        "avg_R": 0.016,
-        "p_target": 0.4631,
-        "p_stop": 0.4493,
-        "verdict": "Close to a coin flip: target first 46.3 % vs stop first 44.9 %."
+        "avg_R": 0.108,
+        "p_target": 0.5447,
+        "p_stop": 0.4364,
+        "verdict": "Leans toward the target: target first 54.5 % vs stop first 43.6 %."
       }
     }
   ],
@@ -2039,57 +2012,101 @@
       "exit_time": "2:40 PM",
       "pnl": 0.89,
       "R": 0.967
+    },
+    {
+      "id": "2026-12-14-V",
+      "symbol": "V",
+      "date": "2026-12-14",
+      "qty": 8,
+      "fill": 431.68,
+      "ref": 431.46,
+      "fill_ts": 1797261600,
+      "fill_time": "10:20 AM",
+      "stop": 430.02,
+      "target": 432.9,
+      "risk_per_share": 1.44,
+      "max_loss": 11.52,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 431.41,
+        "low": 428.63,
+        "minutes": 15
+      },
+      "chase_pct": 0.012,
+      "timemachine": {
+        "avg_R": 0.022,
+        "p_target": 0.5101,
+        "p_stop": 0.4882,
+        "verdict": "Close to a coin flip: target first 51.0 % vs stop first 48.8 %."
+      },
+      "exit": 430.02,
+      "exit_reason": "stop",
+      "exit_time": "10:45 AM",
+      "pnl": -13.28,
+      "R": -1.153
+    },
+    {
+      "id": "2026-12-14-HWM",
+      "symbol": "HWM",
+      "date": "2026-12-14",
+      "qty": 3,
+      "fill": 236.96,
+      "ref": 236.84,
+      "fill_ts": 1797261600,
+      "fill_time": "10:20 AM",
+      "stop": 234.44,
+      "target": 239.24,
+      "risk_per_share": 2.4,
+      "max_loss": 7.2,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 236.4,
+        "low": 232.49,
+        "minutes": 15
+      },
+      "chase_pct": 0.186,
+      "timemachine": {
+        "avg_R": 0.016,
+        "p_target": 0.4631,
+        "p_stop": 0.4493,
+        "verdict": "Close to a coin flip: target first 46.3 % vs stop first 44.9 %."
+      },
+      "exit": 239.24,
+      "exit_reason": "target",
+      "exit_time": "11:10 AM",
+      "pnl": 6.84,
+      "R": 0.95
     }
   ],
   "skipped": [
     {
-      "symbol": "ETN",
-      "why": "time machine avg R -0.051 <= 0.000",
+      "symbol": "LLY",
+      "why": "time machine avg R -0.217 <= 0.000",
       "date": "2026-12-14"
     },
     {
-      "symbol": "MOD",
-      "why": "time machine avg R -0.413 <= 0.000",
+      "symbol": "SCHW",
+      "why": "time machine avg R -0.006 <= 0.000",
       "date": "2026-12-14"
     },
     {
-      "symbol": "TMO",
-      "why": "time machine avg R -0.076 <= 0.000",
+      "symbol": "TT",
+      "why": "back under the range high",
       "date": "2026-12-14"
     },
     {
-      "symbol": "ADI",
-      "why": "time machine avg R -0.017 <= 0.000",
+      "symbol": "TMUS",
+      "why": "time machine avg R -0.036 <= 0.000",
       "date": "2026-12-14"
     },
     {
-      "symbol": "MET",
-      "why": "time machine avg R -0.197 <= 0.000",
+      "symbol": "INSM",
+      "why": "time machine avg R -0.458 <= 0.000",
       "date": "2026-12-14"
     },
     {
-      "symbol": "KEYS",
-      "why": "budget: one share of KEYS costs $304.17, more than your cash limit (cash $728.77 in trader/portfolio.json minus the $500 buffer = $228.77 / 304.17). No order.",
-      "date": "2026-12-14"
-    },
-    {
-      "symbol": "BMNR",
-      "why": "time machine avg R -0.033 <= 0.000",
-      "date": "2026-12-14"
-    },
-    {
-      "symbol": "NTRA",
-      "why": "budget: one share of NTRA costs $294.33, more than your cash limit (cash $728.77 in trader/portfolio.json minus the $500 buffer = $228.77 / 294.33). No order.",
-      "date": "2026-12-14"
-    },
-    {
-      "symbol": "ILMN",
-      "why": "time machine avg R -0.045 <= 0.000",
-      "date": "2026-12-14"
-    },
-    {
-      "symbol": "SAP",
-      "why": "time machine avg R -0.080 <= 0.000",
+      "symbol": "ROST",
+      "why": "time machine avg R -0.070 <= 0.000",
       "date": "2026-12-14"
     }
   ]

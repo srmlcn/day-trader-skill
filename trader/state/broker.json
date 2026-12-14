@@ -2283,6 +2283,52 @@
       "qty": "3",
       "price": 236.96,
       "plain": "BUY 3 HWM at 236.96"
+    },
+    {
+      "at": "2026-12-14T10:45:00-05:00",
+      "date": "2026-12-14",
+      "status": "filled",
+      "symbol": "V",
+      "side": "sell",
+      "qty": "8",
+      "price": 430.02,
+      "plain": "SELL 8 V at 430.02"
+    },
+    {
+      "at": "2026-12-14T11:10:00-05:00",
+      "date": "2026-12-14",
+      "status": "filled",
+      "symbol": "HWM",
+      "side": "sell",
+      "qty": "3",
+      "price": 239.24,
+      "plain": "SELL 3 HWM at 239.24"
+    },
+    {
+      "at": "2026-12-14T11:22:39-05:00",
+      "date": "2026-12-14",
+      "index": 1,
+      "fingerprint": "92225426b0d7fdb2",
+      "symbol": "ROK",
+      "side": "buy",
+      "plain": "BUY 9 ROK, market, good for today / stop-loss 387.96 / take-profit 392.64 / max loss about $21.06 if the stop fills at 387.96 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "9",
+      "kind": "entry",
+      "max_loss": 21.06,
+      "stop": 387.96,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-14T11:22:39-05:00",
+      "date": "2026-12-14",
+      "status": "filled",
+      "symbol": "ROK",
+      "side": "buy",
+      "qty": "9",
+      "price": 390.5,
+      "plain": "BUY 9 ROK at 390.50"
     }
   ]
 }

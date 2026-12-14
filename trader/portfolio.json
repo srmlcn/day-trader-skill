@@ -1,27 +1,15 @@
 {
-  "cash": 728.77,
+  "cash": 1372.15,
   "positions": [
     {
-      "ticker": "V",
-      "shares": 8.0,
+      "ticker": "ROK",
+      "shares": 9.0,
       "lots": [
         {
-          "id": "V-1",
+          "id": "ROK-1",
           "date": "2026-12-14",
-          "shares": 8.0,
-          "cost": 3453.44
-        }
-      ]
-    },
-    {
-      "ticker": "HWM",
-      "shares": 3.0,
-      "lots": [
-        {
-          "id": "HWM-1",
-          "date": "2026-12-14",
-          "shares": 3.0,
-          "cost": 710.88
+          "shares": 9.0,
+          "cost": 3514.5
         }
       ]
     }

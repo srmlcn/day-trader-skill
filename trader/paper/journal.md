@@ -126,3 +126,6 @@
 - 2026-12-11 2:40 PM  SELL 1 ON @ 63.99  target  P&L $+0.89  +0.97R
 - 2026-12-14 10:20 AM  BUY 8 V @ 431.68  stop 430.02  target 432.90  max loss $11.52  (time machine avg R 0.022)
 - 2026-12-14 10:20 AM  BUY 3 HWM @ 236.96  stop 234.44  target 239.24  max loss $7.20  (time machine avg R 0.016)
+- 2026-12-14 10:45 AM  SELL 8 V @ 430.02  stop  P&L $-13.28  -1.15R
+- 2026-12-14 11:10 AM  SELL 3 HWM @ 239.24  target  P&L $+6.84  +0.95R
+- 2026-12-14 11:20 AM  BUY 9 ROK @ 390.50  stop 387.96  target 392.64  max loss $21.06  (time machine avg R 0.108)
