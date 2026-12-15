@@ -1,29 +1,4 @@
 {
-  "cash": 1318.17,
-  "positions": [
-    {
-      "ticker": "ASND",
-      "shares": 13.0,
-      "lots": [
-        {
-          "id": "ASND-1",
-          "date": "2026-12-15",
-          "shares": 13.0,
-          "cost": 3515.07
-        }
-      ]
-    },
-    {
-      "ticker": "DT",
-      "shares": 1.0,
-      "lots": [
-        {
-          "id": "DT-1",
-          "date": "2026-12-15",
-          "shares": 1.0,
-          "cost": 48.1
-        }
-      ]
-    }
-  ]
+  "cash": 4849.99,
+  "positions": []
 }

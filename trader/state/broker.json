@@ -2427,6 +2427,26 @@
       "qty": "15",
       "price": 54.4,
       "plain": "SELL 15 QNT at 54.40"
+    },
+    {
+      "at": "2026-12-15T11:55:00-05:00",
+      "date": "2026-12-15",
+      "status": "filled",
+      "symbol": "ASND",
+      "side": "sell",
+      "qty": "13",
+      "price": 267.92,
+      "plain": "SELL 13 ASND at 267.92"
+    },
+    {
+      "at": "2026-12-15T11:25:00-05:00",
+      "date": "2026-12-15",
+      "status": "filled",
+      "symbol": "DT",
+      "side": "sell",
+      "qty": "1",
+      "price": 48.86,
+      "plain": "SELL 1 DT at 48.86"
     }
   ]
 }
