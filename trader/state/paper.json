@@ -1,5 +1,87 @@
 {
-  "positions": [],
+  "positions": [
+    {
+      "id": "2026-12-15-ASND",
+      "symbol": "ASND",
+      "date": "2026-12-15",
+      "qty": 13,
+      "fill": 270.39,
+      "ref": 270.25,
+      "fill_ts": 1797348000,
+      "fill_time": "10:20 AM",
+      "stop": 267.92,
+      "target": 272.58,
+      "risk_per_share": 2.33,
+      "max_loss": 30.29,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 270.1,
+        "low": 265.75,
+        "minutes": 15
+      },
+      "chase_pct": 0.056,
+      "timemachine": {
+        "avg_R": 0.04,
+        "p_target": 0.5093,
+        "p_stop": 0.4703,
+        "verdict": "Close to a coin flip: target first 50.9 % vs stop first 47.0 %."
+      }
+    },
+    {
+      "id": "2026-12-15-QNT",
+      "symbol": "QNT",
+      "date": "2026-12-15",
+      "qty": 15,
+      "fill": 53.23,
+      "ref": 53.2,
+      "fill_ts": 1797348000,
+      "fill_time": "10:20 AM",
+      "stop": 52.0,
+      "target": 54.4,
+      "risk_per_share": 1.2,
+      "max_loss": 18.0,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 53.15,
+        "low": 50.85,
+        "minutes": 15
+      },
+      "chase_pct": 0.094,
+      "timemachine": {
+        "avg_R": 0.04,
+        "p_target": 0.5092,
+        "p_stop": 0.4658,
+        "verdict": "Close to a coin flip: target first 50.9 % vs stop first 46.6 %."
+      }
+    },
+    {
+      "id": "2026-12-15-DT",
+      "symbol": "DT",
+      "date": "2026-12-15",
+      "qty": 1,
+      "fill": 48.1,
+      "ref": 48.08,
+      "fill_ts": 1797348000,
+      "fill_time": "10:20 AM",
+      "stop": 47.3,
+      "target": 48.86,
+      "risk_per_share": 0.78,
+      "max_loss": 0.78,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 47.99,
+        "low": 46.62,
+        "minutes": 15
+      },
+      "chase_pct": 0.188,
+      "timemachine": {
+        "avg_R": 0.032,
+        "p_target": 0.3649,
+        "p_stop": 0.3133,
+        "verdict": "Close to a coin flip: target first 36.5 % vs stop first 31.3 %."
+      }
+    }
+  ],
   "closed": [
     {
       "id": "2026-11-11-TLN",
@@ -2084,34 +2166,39 @@
   ],
   "skipped": [
     {
-      "symbol": "LLY",
-      "why": "time machine avg R -0.217 <= 0.000",
-      "date": "2026-12-14"
+      "symbol": "SHOP",
+      "why": "time machine avg R -0.001 <= 0.000",
+      "date": "2026-12-15"
     },
     {
-      "symbol": "SCHW",
-      "why": "time machine avg R -0.006 <= 0.000",
-      "date": "2026-12-14"
+      "symbol": "TWLO",
+      "why": "time machine avg R -0.063 <= 0.000",
+      "date": "2026-12-15"
     },
     {
-      "symbol": "TT",
-      "why": "back under the range high",
-      "date": "2026-12-14"
+      "symbol": "TEVA",
+      "why": "time machine avg R -0.050 <= 0.000",
+      "date": "2026-12-15"
     },
     {
-      "symbol": "TMUS",
-      "why": "time machine avg R -0.036 <= 0.000",
-      "date": "2026-12-14"
+      "symbol": "HONA",
+      "why": "time machine avg R -0.048 <= 0.000",
+      "date": "2026-12-15"
     },
     {
-      "symbol": "INSM",
-      "why": "time machine avg R -0.458 <= 0.000",
-      "date": "2026-12-14"
+      "symbol": "NET",
+      "why": "time machine avg R -0.076 <= 0.000",
+      "date": "2026-12-15"
     },
     {
-      "symbol": "ROST",
-      "why": "time machine avg R -0.070 <= 0.000",
-      "date": "2026-12-14"
+      "symbol": "NTRA",
+      "why": "time machine avg R -0.013 <= 0.000",
+      "date": "2026-12-15"
+    },
+    {
+      "symbol": "PDD",
+      "why": "time machine avg R -0.007 <= 0.000",
+      "date": "2026-12-15"
     }
   ]
 }

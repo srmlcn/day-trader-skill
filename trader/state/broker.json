@@ -2339,6 +2339,84 @@
       "qty": "9",
       "price": 387.96,
       "plain": "SELL 9 ROK at 387.96"
+    },
+    {
+      "at": "2026-12-15T10:22:38-05:00",
+      "date": "2026-12-15",
+      "index": 1,
+      "fingerprint": "e503efdc3ec57161",
+      "symbol": "ASND",
+      "side": "buy",
+      "plain": "BUY 13 ASND, market, good for today / stop-loss 267.92 / take-profit 272.58 / max loss about $30.29 if the stop fills at 267.92 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "13",
+      "kind": "entry",
+      "max_loss": 30.29,
+      "stop": 267.92,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-15T10:22:38-05:00",
+      "date": "2026-12-15",
+      "status": "filled",
+      "symbol": "ASND",
+      "side": "buy",
+      "qty": "13",
+      "price": 270.39,
+      "plain": "BUY 13 ASND at 270.39"
+    },
+    {
+      "at": "2026-12-15T10:22:38-05:00",
+      "date": "2026-12-15",
+      "index": 1,
+      "fingerprint": "5851b0a5f806ea39",
+      "symbol": "QNT",
+      "side": "buy",
+      "plain": "BUY 15 QNT, market, good for today / stop-loss 52.00 / take-profit 54.40 / max loss about $18 if the stop fills at 52.00 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "15",
+      "kind": "entry",
+      "max_loss": 18.0,
+      "stop": 52.0,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-15T10:22:38-05:00",
+      "date": "2026-12-15",
+      "status": "filled",
+      "symbol": "QNT",
+      "side": "buy",
+      "qty": "15",
+      "price": 53.23,
+      "plain": "BUY 15 QNT at 53.23"
+    },
+    {
+      "at": "2026-12-15T10:22:38-05:00",
+      "date": "2026-12-15",
+      "index": 1,
+      "fingerprint": "675968042f462f88",
+      "symbol": "DT",
+      "side": "buy",
+      "plain": "BUY 1 DT, market, good for today / stop-loss 47.30 / take-profit 48.86 / max loss about $0.78 if the stop fills at 47.30 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "1",
+      "kind": "entry",
+      "max_loss": 0.78,
+      "stop": 47.3,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-15T10:22:38-05:00",
+      "date": "2026-12-15",
+      "status": "filled",
+      "symbol": "DT",
+      "side": "buy",
+      "qty": "1",
+      "price": 48.1,
+      "plain": "BUY 1 DT at 48.10"
     }
   ]
 }
