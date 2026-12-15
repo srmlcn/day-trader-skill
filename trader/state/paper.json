@@ -28,33 +28,6 @@
       }
     },
     {
-      "id": "2026-12-15-QNT",
-      "symbol": "QNT",
-      "date": "2026-12-15",
-      "qty": 15,
-      "fill": 53.23,
-      "ref": 53.2,
-      "fill_ts": 1797348000,
-      "fill_time": "10:20 AM",
-      "stop": 52.0,
-      "target": 54.4,
-      "risk_per_share": 1.2,
-      "max_loss": 18.0,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 53.15,
-        "low": 50.85,
-        "minutes": 15
-      },
-      "chase_pct": 0.094,
-      "timemachine": {
-        "avg_R": 0.04,
-        "p_target": 0.5092,
-        "p_stop": 0.4658,
-        "verdict": "Close to a coin flip: target first 50.9 % vs stop first 46.6 %."
-      }
-    },
-    {
       "id": "2026-12-15-DT",
       "symbol": "DT",
       "date": "2026-12-15",
@@ -2162,6 +2135,38 @@
       "exit_time": "11:45 AM",
       "pnl": -22.86,
       "R": -1.085
+    },
+    {
+      "id": "2026-12-15-QNT",
+      "symbol": "QNT",
+      "date": "2026-12-15",
+      "qty": 15,
+      "fill": 53.23,
+      "ref": 53.2,
+      "fill_ts": 1797348000,
+      "fill_time": "10:20 AM",
+      "stop": 52.0,
+      "target": 54.4,
+      "risk_per_share": 1.2,
+      "max_loss": 18.0,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 53.15,
+        "low": 50.85,
+        "minutes": 15
+      },
+      "chase_pct": 0.094,
+      "timemachine": {
+        "avg_R": 0.04,
+        "p_target": 0.5092,
+        "p_stop": 0.4658,
+        "verdict": "Close to a coin flip: target first 50.9 % vs stop first 46.6 %."
+      },
+      "exit": 54.4,
+      "exit_reason": "target",
+      "exit_time": "10:35 AM",
+      "pnl": 17.55,
+      "R": 0.975
     }
   ],
   "skipped": [

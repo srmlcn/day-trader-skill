@@ -133,3 +133,4 @@
 - 2026-12-15 10:20 AM  BUY 13 ASND @ 270.39  stop 267.92  target 272.58  max loss $30.29  (time machine avg R 0.040)
 - 2026-12-15 10:20 AM  BUY 15 QNT @ 53.23  stop 52.00  target 54.40  max loss $18.00  (time machine avg R 0.040)
 - 2026-12-15 10:20 AM  BUY 1 DT @ 48.10  stop 47.30  target 48.86  max loss $0.78  (time machine avg R 0.032)
+- 2026-12-15 10:35 AM  SELL 15 QNT @ 54.40  target  P&L $+17.55  +0.97R

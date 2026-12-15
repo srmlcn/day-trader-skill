@@ -2417,6 +2417,16 @@
       "qty": "1",
       "price": 48.1,
       "plain": "BUY 1 DT at 48.10"
+    },
+    {
+      "at": "2026-12-15T10:35:00-05:00",
+      "date": "2026-12-15",
+      "status": "filled",
+      "symbol": "QNT",
+      "side": "sell",
+      "qty": "15",
+      "price": 54.4,
+      "plain": "SELL 15 QNT at 54.40"
     }
   ]
 }

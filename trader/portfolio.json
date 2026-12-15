@@ -1,5 +1,5 @@
 {
-  "cash": 502.17,
+  "cash": 1318.17,
   "positions": [
     {
       "ticker": "ASND",
@@ -10,18 +10,6 @@
           "date": "2026-12-15",
           "shares": 13.0,
           "cost": 3515.07
-        }
-      ]
-    },
-    {
-      "ticker": "QNT",
-      "shares": 15.0,
-      "lots": [
-        {
-          "id": "QNT-1",
-          "date": "2026-12-15",
-          "shares": 15.0,
-          "cost": 798.45
         }
       ]
     },
