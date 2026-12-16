@@ -1,5 +1,87 @@
 {
-  "positions": [],
+  "positions": [
+    {
+      "id": "2026-12-16-META",
+      "symbol": "META",
+      "date": "2026-12-16",
+      "qty": 5,
+      "fill": 676.92,
+      "ref": 676.58,
+      "fill_ts": 1797434400,
+      "fill_time": "10:20 AM",
+      "stop": 669.02,
+      "target": 684.14,
+      "risk_per_share": 7.56,
+      "max_loss": 37.8,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 676.5,
+        "low": 661.55,
+        "minutes": 15
+      },
+      "chase_pct": 0.012,
+      "timemachine": {
+        "avg_R": 0.022,
+        "p_target": 0.4551,
+        "p_stop": 0.4234,
+        "verdict": "Close to a coin flip: target first 45.5 % vs stop first 42.3 %."
+      }
+    },
+    {
+      "id": "2026-12-16-V",
+      "symbol": "V",
+      "date": "2026-12-16",
+      "qty": 2,
+      "fill": 417.31,
+      "ref": 417.1,
+      "fill_ts": 1797434400,
+      "fill_time": "10:20 AM",
+      "stop": 414.78,
+      "target": 419.42,
+      "risk_per_share": 2.32,
+      "max_loss": 4.64,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 417.01,
+        "low": 412.56,
+        "minutes": 15
+      },
+      "chase_pct": 0.022,
+      "timemachine": {
+        "avg_R": 0.05,
+        "p_target": 0.4598,
+        "p_stop": 0.4056,
+        "verdict": "Close to a coin flip: target first 46.0 % vs stop first 40.6 %."
+      }
+    },
+    {
+      "id": "2026-12-16-XEL",
+      "symbol": "XEL",
+      "date": "2026-12-16",
+      "qty": 1,
+      "fill": 77.02,
+      "ref": 76.98,
+      "fill_ts": 1797434400,
+      "fill_time": "10:20 AM",
+      "stop": 76.73,
+      "target": 77.23,
+      "risk_per_share": 0.25,
+      "max_loss": 0.25,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 76.93,
+        "low": 76.54,
+        "minutes": 15
+      },
+      "chase_pct": 0.065,
+      "timemachine": {
+        "avg_R": 0.051,
+        "p_target": 0.5248,
+        "p_stop": 0.4738,
+        "verdict": "Close to a coin flip: target first 52.5 % vs stop first 47.4 %."
+      }
+    }
+  ],
   "closed": [
     {
       "id": "2026-11-11-TLN",
@@ -2180,39 +2262,24 @@
   ],
   "skipped": [
     {
-      "symbol": "SHOP",
-      "why": "time machine avg R -0.001 <= 0.000",
-      "date": "2026-12-15"
+      "symbol": "CTAS",
+      "why": "time machine avg R -0.064 <= 0.000",
+      "date": "2026-12-16"
     },
     {
-      "symbol": "TWLO",
-      "why": "time machine avg R -0.063 <= 0.000",
-      "date": "2026-12-15"
+      "symbol": "ISRG",
+      "why": "time machine avg R -0.004 <= 0.000",
+      "date": "2026-12-16"
     },
     {
-      "symbol": "TEVA",
-      "why": "time machine avg R -0.050 <= 0.000",
-      "date": "2026-12-15"
+      "symbol": "MAR",
+      "why": "time machine avg R -0.054 <= 0.000",
+      "date": "2026-12-16"
     },
     {
-      "symbol": "HONA",
-      "why": "time machine avg R -0.048 <= 0.000",
-      "date": "2026-12-15"
-    },
-    {
-      "symbol": "NET",
-      "why": "time machine avg R -0.076 <= 0.000",
-      "date": "2026-12-15"
-    },
-    {
-      "symbol": "NTRA",
-      "why": "time machine avg R -0.013 <= 0.000",
-      "date": "2026-12-15"
-    },
-    {
-      "symbol": "PDD",
-      "why": "time machine avg R -0.007 <= 0.000",
-      "date": "2026-12-15"
+      "symbol": "SPGI",
+      "why": "time machine avg R -0.112 <= 0.000",
+      "date": "2026-12-16"
     }
   ]
 }

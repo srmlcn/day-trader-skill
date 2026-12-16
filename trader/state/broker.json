@@ -2447,6 +2447,84 @@
       "qty": "1",
       "price": 48.86,
       "plain": "SELL 1 DT at 48.86"
+    },
+    {
+      "at": "2026-12-16T10:22:42-05:00",
+      "date": "2026-12-16",
+      "index": 1,
+      "fingerprint": "9fad14a0815558c6",
+      "symbol": "META",
+      "side": "buy",
+      "plain": "BUY 5 META, market, good for today / stop-loss 669.02 / take-profit 684.14 / max loss about $37.80 if the stop fills at 669.02 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "5",
+      "kind": "entry",
+      "max_loss": 37.8,
+      "stop": 669.02,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-16T10:22:42-05:00",
+      "date": "2026-12-16",
+      "status": "filled",
+      "symbol": "META",
+      "side": "buy",
+      "qty": "5",
+      "price": 676.92,
+      "plain": "BUY 5 META at 676.92"
+    },
+    {
+      "at": "2026-12-16T10:22:42-05:00",
+      "date": "2026-12-16",
+      "index": 1,
+      "fingerprint": "f4db7a3646872cde",
+      "symbol": "V",
+      "side": "buy",
+      "plain": "BUY 2 V, market, good for today / stop-loss 414.78 / take-profit 419.42 / max loss about $4.64 if the stop fills at 414.78 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "2",
+      "kind": "entry",
+      "max_loss": 4.64,
+      "stop": 414.78,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-16T10:22:42-05:00",
+      "date": "2026-12-16",
+      "status": "filled",
+      "symbol": "V",
+      "side": "buy",
+      "qty": "2",
+      "price": 417.31,
+      "plain": "BUY 2 V at 417.31"
+    },
+    {
+      "at": "2026-12-16T10:22:42-05:00",
+      "date": "2026-12-16",
+      "index": 1,
+      "fingerprint": "9cad131cd2e7e8b1",
+      "symbol": "XEL",
+      "side": "buy",
+      "plain": "BUY 1 XEL, market, good for today / stop-loss 76.73 / take-profit 77.23 / max loss about $0.25 if the stop fills at 76.73 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "1",
+      "kind": "entry",
+      "max_loss": 0.25,
+      "stop": 76.73,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-16T10:22:42-05:00",
+      "date": "2026-12-16",
+      "status": "filled",
+      "symbol": "XEL",
+      "side": "buy",
+      "qty": "1",
+      "price": 77.02,
+      "plain": "BUY 1 XEL at 77.02"
     }
   ]
 }
