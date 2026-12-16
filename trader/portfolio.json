@@ -1,41 +1,4 @@
 {
-  "cash": 553.75,
-  "positions": [
-    {
-      "ticker": "META",
-      "shares": 5.0,
-      "lots": [
-        {
-          "id": "META-1",
-          "date": "2026-12-16",
-          "shares": 5.0,
-          "cost": 3384.6
-        }
-      ]
-    },
-    {
-      "ticker": "V",
-      "shares": 2.0,
-      "lots": [
-        {
-          "id": "V-1",
-          "date": "2026-12-16",
-          "shares": 2.0,
-          "cost": 834.62
-        }
-      ]
-    },
-    {
-      "ticker": "XEL",
-      "shares": 1.0,
-      "lots": [
-        {
-          "id": "XEL-1",
-          "date": "2026-12-16",
-          "shares": 1.0,
-          "cost": 77.02
-        }
-      ]
-    }
-  ]
+  "cash": 4814.42,
+  "positions": []
 }

@@ -2525,6 +2525,36 @@
       "qty": "1",
       "price": 77.02,
       "plain": "BUY 1 XEL at 77.02"
+    },
+    {
+      "at": "2026-12-16T10:35:00-05:00",
+      "date": "2026-12-16",
+      "status": "filled",
+      "symbol": "META",
+      "side": "sell",
+      "qty": "5",
+      "price": 669.02,
+      "plain": "SELL 5 META at 669.02"
+    },
+    {
+      "at": "2026-12-16T10:30:00-05:00",
+      "date": "2026-12-16",
+      "status": "filled",
+      "symbol": "V",
+      "side": "sell",
+      "qty": "2",
+      "price": 419.42,
+      "plain": "SELL 2 V at 419.42"
+    },
+    {
+      "at": "2026-12-16T10:45:00-05:00",
+      "date": "2026-12-16",
+      "status": "filled",
+      "symbol": "XEL",
+      "side": "sell",
+      "qty": "1",
+      "price": 76.73,
+      "plain": "SELL 1 XEL at 76.73"
     }
   ]
 }

@@ -139,3 +139,6 @@
 - 2026-12-16 10:20 AM  BUY 5 META @ 676.92  stop 669.02  target 684.14  max loss $37.80  (time machine avg R 0.022)
 - 2026-12-16 10:20 AM  BUY 2 V @ 417.31  stop 414.78  target 419.42  max loss $4.64  (time machine avg R 0.050)
 - 2026-12-16 10:20 AM  BUY 1 XEL @ 77.02  stop 76.73  target 77.23  max loss $0.25  (time machine avg R 0.051)
+- 2026-12-16 10:35 AM  SELL 5 META @ 669.02  stop  P&L $-39.50  -1.04R
+- 2026-12-16 10:30 AM  SELL 2 V @ 419.42  target  P&L $+4.22  +0.91R
+- 2026-12-16 10:45 AM  SELL 1 XEL @ 76.73  stop  P&L $-0.29  -1.16R
