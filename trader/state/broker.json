@@ -2633,6 +2633,16 @@
       "qty": "9",
       "price": 71.54,
       "plain": "BUY 9 RBLX at 71.54"
+    },
+    {
+      "at": "2026-12-17T13:30:00-05:00",
+      "date": "2026-12-17",
+      "status": "filled",
+      "symbol": "RBLX",
+      "side": "sell",
+      "qty": "9",
+      "price": 72.51,
+      "plain": "SELL 9 RBLX at 72.51"
     }
   ]
 }

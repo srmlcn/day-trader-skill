@@ -1,5 +1,5 @@
 {
-  "cash": 562.29,
+  "cash": 1214.88,
   "positions": [
     {
       "ticker": "HUM",
@@ -22,18 +22,6 @@
           "date": "2026-12-17",
           "shares": 1.0,
           "cost": 1019.27
-        }
-      ]
-    },
-    {
-      "ticker": "RBLX",
-      "shares": 9.0,
-      "lots": [
-        {
-          "id": "RBLX-1",
-          "date": "2026-12-17",
-          "shares": 9.0,
-          "cost": 643.86
         }
       ]
     }

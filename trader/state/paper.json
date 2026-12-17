@@ -53,33 +53,6 @@
         "p_stop": 0.3021,
         "verdict": "Leans toward the target: target first 41.2 % vs stop first 30.2 %."
       }
-    },
-    {
-      "id": "2026-12-17-RBLX",
-      "symbol": "RBLX",
-      "date": "2026-12-17",
-      "qty": 9,
-      "fill": 71.54,
-      "ref": 71.5,
-      "fill_ts": 1797520800,
-      "fill_time": "10:20 AM",
-      "stop": 70.49,
-      "target": 72.51,
-      "risk_per_share": 1.01,
-      "max_loss": 9.09,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 71.25,
-        "low": 69.74,
-        "minutes": 15
-      },
-      "chase_pct": 0.351,
-      "timemachine": {
-        "avg_R": 0.032,
-        "p_target": 0.5044,
-        "p_stop": 0.4735,
-        "verdict": "Close to a coin flip: target first 50.4 % vs stop first 47.3 %."
-      }
     }
   ],
   "closed": [
@@ -2354,6 +2327,38 @@
       "exit_time": "10:45 AM",
       "pnl": -0.29,
       "R": -1.16
+    },
+    {
+      "id": "2026-12-17-RBLX",
+      "symbol": "RBLX",
+      "date": "2026-12-17",
+      "qty": 9,
+      "fill": 71.54,
+      "ref": 71.5,
+      "fill_ts": 1797520800,
+      "fill_time": "10:20 AM",
+      "stop": 70.49,
+      "target": 72.51,
+      "risk_per_share": 1.01,
+      "max_loss": 9.09,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 71.25,
+        "low": 69.74,
+        "minutes": 15
+      },
+      "chase_pct": 0.351,
+      "timemachine": {
+        "avg_R": 0.032,
+        "p_target": 0.5044,
+        "p_stop": 0.4735,
+        "verdict": "Close to a coin flip: target first 50.4 % vs stop first 47.3 %."
+      },
+      "exit": 72.51,
+      "exit_reason": "target",
+      "exit_time": "1:30 PM",
+      "pnl": 8.73,
+      "R": 0.96
     }
   ],
   "skipped": [
