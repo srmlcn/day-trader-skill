@@ -2555,6 +2555,84 @@
       "qty": "1",
       "price": 76.73,
       "plain": "SELL 1 XEL at 76.73"
+    },
+    {
+      "at": "2026-12-17T10:22:39-05:00",
+      "date": "2026-12-17",
+      "index": 1,
+      "fingerprint": "fd8c4ba6b7bcfd24",
+      "symbol": "HUM",
+      "side": "buy",
+      "plain": "BUY 6 HUM, market, good for today / stop-loss 424.01 / take-profit 438.55 / max loss about $43.62 if the stop fills at 424.01 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "6",
+      "kind": "entry",
+      "max_loss": 43.62,
+      "stop": 424.01,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-17T10:22:39-05:00",
+      "date": "2026-12-17",
+      "status": "filled",
+      "symbol": "HUM",
+      "side": "buy",
+      "qty": "6",
+      "price": 431.5,
+      "plain": "BUY 6 HUM at 431.50"
+    },
+    {
+      "at": "2026-12-17T10:22:39-05:00",
+      "date": "2026-12-17",
+      "index": 1,
+      "fingerprint": "fadf63f4d1981164",
+      "symbol": "COST",
+      "side": "buy",
+      "plain": "BUY 1 COST, market, good for today / stop-loss 1011.85 / take-profit 1025.67 / max loss about $6.91 if the stop fills at 1011.85 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "1",
+      "kind": "entry",
+      "max_loss": 6.91,
+      "stop": 1011.85,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-17T10:22:39-05:00",
+      "date": "2026-12-17",
+      "status": "filled",
+      "symbol": "COST",
+      "side": "buy",
+      "qty": "1",
+      "price": 1019.27,
+      "plain": "BUY 1 COST at 1019.27"
+    },
+    {
+      "at": "2026-12-17T10:22:39-05:00",
+      "date": "2026-12-17",
+      "index": 1,
+      "fingerprint": "cdba0027b9f6793d",
+      "symbol": "RBLX",
+      "side": "buy",
+      "plain": "BUY 9 RBLX, market, good for today / stop-loss 70.49 / take-profit 72.51 / max loss about $9.09 if the stop fills at 70.49 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "9",
+      "kind": "entry",
+      "max_loss": 9.09,
+      "stop": 70.49,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-17T10:22:39-05:00",
+      "date": "2026-12-17",
+      "status": "filled",
+      "symbol": "RBLX",
+      "side": "buy",
+      "qty": "9",
+      "price": 71.54,
+      "plain": "BUY 9 RBLX at 71.54"
     }
   ]
 }

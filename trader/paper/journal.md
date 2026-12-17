@@ -142,3 +142,6 @@
 - 2026-12-16 10:35 AM  SELL 5 META @ 669.02  stop  P&L $-39.50  -1.04R
 - 2026-12-16 10:30 AM  SELL 2 V @ 419.42  target  P&L $+4.22  +0.91R
 - 2026-12-16 10:45 AM  SELL 1 XEL @ 76.73  stop  P&L $-0.29  -1.16R
+- 2026-12-17 10:20 AM  BUY 6 HUM @ 431.50  stop 424.01  target 438.55  max loss $43.62  (time machine avg R 0.035)
+- 2026-12-17 10:20 AM  BUY 1 COST @ 1019.27  stop 1011.85  target 1025.67  max loss $6.91  (time machine avg R 0.101)
+- 2026-12-17 10:20 AM  BUY 9 RBLX @ 71.54  stop 70.49  target 72.51  max loss $9.09  (time machine avg R 0.032)
