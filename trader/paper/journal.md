@@ -146,3 +146,5 @@
 - 2026-12-17 10:20 AM  BUY 1 COST @ 1019.27  stop 1011.85  target 1025.67  max loss $6.91  (time machine avg R 0.101)
 - 2026-12-17 10:20 AM  BUY 9 RBLX @ 71.54  stop 70.49  target 72.51  max loss $9.09  (time machine avg R 0.032)
 - 2026-12-17 1:30 PM  SELL 9 RBLX @ 72.51  target  P&L $+8.73  +0.96R
+- 2026-12-17 3:55 PM  SELL 6 HUM @ 429.76  flat  P&L $-10.44  -0.24R
+- 2026-12-17 3:55 PM  SELL 1 COST @ 1019.92  flat  P&L $+0.65  +0.09R

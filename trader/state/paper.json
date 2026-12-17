@@ -1,60 +1,5 @@
 {
-  "positions": [
-    {
-      "id": "2026-12-17-HUM",
-      "symbol": "HUM",
-      "date": "2026-12-17",
-      "qty": 6,
-      "fill": 431.5,
-      "ref": 431.28,
-      "fill_ts": 1797520800,
-      "fill_time": "10:20 AM",
-      "stop": 424.01,
-      "target": 438.55,
-      "risk_per_share": 7.27,
-      "max_loss": 43.62,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 429.7,
-        "low": 418.32,
-        "minutes": 15
-      },
-      "chase_pct": 0.368,
-      "timemachine": {
-        "avg_R": 0.035,
-        "p_target": 0.4216,
-        "p_stop": 0.3766,
-        "verdict": "Close to a coin flip: target first 42.2 % vs stop first 37.7 %."
-      }
-    },
-    {
-      "id": "2026-12-17-COST",
-      "symbol": "COST",
-      "date": "2026-12-17",
-      "qty": 1,
-      "fill": 1019.27,
-      "ref": 1018.76,
-      "fill_ts": 1797520800,
-      "fill_time": "10:20 AM",
-      "stop": 1011.85,
-      "target": 1025.67,
-      "risk_per_share": 6.91,
-      "max_loss": 6.91,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 1015.37,
-        "low": 1008.34,
-        "minutes": 15
-      },
-      "chase_pct": 0.334,
-      "timemachine": {
-        "avg_R": 0.101,
-        "p_target": 0.4121,
-        "p_stop": 0.3021,
-        "verdict": "Leans toward the target: target first 41.2 % vs stop first 30.2 %."
-      }
-    }
-  ],
+  "positions": [],
   "closed": [
     {
       "id": "2026-11-11-TLN",
@@ -2359,6 +2304,70 @@
       "exit_time": "1:30 PM",
       "pnl": 8.73,
       "R": 0.96
+    },
+    {
+      "id": "2026-12-17-HUM",
+      "symbol": "HUM",
+      "date": "2026-12-17",
+      "qty": 6,
+      "fill": 431.5,
+      "ref": 431.28,
+      "fill_ts": 1797520800,
+      "fill_time": "10:20 AM",
+      "stop": 424.01,
+      "target": 438.55,
+      "risk_per_share": 7.27,
+      "max_loss": 43.62,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 429.7,
+        "low": 418.32,
+        "minutes": 15
+      },
+      "chase_pct": 0.368,
+      "timemachine": {
+        "avg_R": 0.035,
+        "p_target": 0.4216,
+        "p_stop": 0.3766,
+        "verdict": "Close to a coin flip: target first 42.2 % vs stop first 37.7 %."
+      },
+      "exit": 429.76,
+      "exit_reason": "flat",
+      "exit_time": "3:55 PM",
+      "pnl": -10.44,
+      "R": -0.239
+    },
+    {
+      "id": "2026-12-17-COST",
+      "symbol": "COST",
+      "date": "2026-12-17",
+      "qty": 1,
+      "fill": 1019.27,
+      "ref": 1018.76,
+      "fill_ts": 1797520800,
+      "fill_time": "10:20 AM",
+      "stop": 1011.85,
+      "target": 1025.67,
+      "risk_per_share": 6.91,
+      "max_loss": 6.91,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 1015.37,
+        "low": 1008.34,
+        "minutes": 15
+      },
+      "chase_pct": 0.334,
+      "timemachine": {
+        "avg_R": 0.101,
+        "p_target": 0.4121,
+        "p_stop": 0.3021,
+        "verdict": "Leans toward the target: target first 41.2 % vs stop first 30.2 %."
+      },
+      "exit": 1019.92,
+      "exit_reason": "flat",
+      "exit_time": "3:55 PM",
+      "pnl": 0.65,
+      "R": 0.094
     }
   ],
   "skipped": [

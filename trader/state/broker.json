@@ -2643,6 +2643,26 @@
       "qty": "9",
       "price": 72.51,
       "plain": "SELL 9 RBLX at 72.51"
+    },
+    {
+      "at": "2026-12-17T15:55:00-05:00",
+      "date": "2026-12-17",
+      "status": "filled",
+      "symbol": "HUM",
+      "side": "sell",
+      "qty": "6",
+      "price": 429.76,
+      "plain": "SELL 6 HUM at 429.76"
+    },
+    {
+      "at": "2026-12-17T15:55:00-05:00",
+      "date": "2026-12-17",
+      "status": "filled",
+      "symbol": "COST",
+      "side": "sell",
+      "qty": "1",
+      "price": 1019.92,
+      "plain": "SELL 1 COST at 1019.92"
     }
   ]
 }

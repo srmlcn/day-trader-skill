@@ -1,29 +1,4 @@
 {
-  "cash": 1214.88,
-  "positions": [
-    {
-      "ticker": "HUM",
-      "shares": 6.0,
-      "lots": [
-        {
-          "id": "HUM-1",
-          "date": "2026-12-17",
-          "shares": 6.0,
-          "cost": 2589.0
-        }
-      ]
-    },
-    {
-      "ticker": "COST",
-      "shares": 1.0,
-      "lots": [
-        {
-          "id": "COST-1",
-          "date": "2026-12-17",
-          "shares": 1.0,
-          "cost": 1019.27
-        }
-      ]
-    }
-  ]
+  "cash": 4813.36,
+  "positions": []
 }
