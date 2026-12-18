@@ -2751,6 +2751,16 @@
       "qty": "54",
       "price": 63.62,
       "plain": "BUY 54 MCHP at 63.62"
+    },
+    {
+      "at": "2026-12-18T11:50:00-05:00",
+      "date": "2026-12-18",
+      "status": "filled",
+      "symbol": "MCHP",
+      "side": "sell",
+      "qty": "54",
+      "price": 64.29,
+      "plain": "SELL 54 MCHP at 64.29"
     }
   ]
 }

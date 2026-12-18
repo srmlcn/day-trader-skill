@@ -1,5 +1,5 @@
 {
-  "cash": 541.49,
+  "cash": 4013.15,
   "positions": [
     {
       "ticker": "CCL",
@@ -10,18 +10,6 @@
           "date": "2026-12-18",
           "shares": 27.0,
           "cost": 844.02
-        }
-      ]
-    },
-    {
-      "ticker": "MCHP",
-      "shares": 54.0,
-      "lots": [
-        {
-          "id": "MCHP-1",
-          "date": "2026-12-18",
-          "shares": 54.0,
-          "cost": 3435.48
         }
       ]
     }

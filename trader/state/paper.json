@@ -26,33 +26,6 @@
         "p_stop": 0.1302,
         "verdict": "Leans toward the target: target first 20.7 % vs stop first 13.0 %."
       }
-    },
-    {
-      "id": "2026-12-18-MCHP",
-      "symbol": "MCHP",
-      "date": "2026-12-18",
-      "qty": 54,
-      "fill": 63.62,
-      "ref": 63.59,
-      "fill_ts": 1797610800,
-      "fill_time": "11:20 AM",
-      "stop": 62.89,
-      "target": 64.29,
-      "risk_per_share": 0.7,
-      "max_loss": 37.8,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 63.45,
-        "low": 62.34,
-        "minutes": 15
-      },
-      "chase_pct": 0.221,
-      "timemachine": {
-        "avg_R": 0.056,
-        "p_target": 0.5213,
-        "p_stop": 0.4651,
-        "verdict": "Close to a coin flip: target first 52.1 % vs stop first 46.5 %."
-      }
     }
   ],
   "closed": [
@@ -2455,6 +2428,38 @@
       "exit_time": "10:45 AM",
       "pnl": 7.63,
       "R": 0.813
+    },
+    {
+      "id": "2026-12-18-MCHP",
+      "symbol": "MCHP",
+      "date": "2026-12-18",
+      "qty": 54,
+      "fill": 63.62,
+      "ref": 63.59,
+      "fill_ts": 1797610800,
+      "fill_time": "11:20 AM",
+      "stop": 62.89,
+      "target": 64.29,
+      "risk_per_share": 0.7,
+      "max_loss": 37.8,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 63.45,
+        "low": 62.34,
+        "minutes": 15
+      },
+      "chase_pct": 0.221,
+      "timemachine": {
+        "avg_R": 0.056,
+        "p_target": 0.5213,
+        "p_stop": 0.4651,
+        "verdict": "Close to a coin flip: target first 52.1 % vs stop first 46.5 %."
+      },
+      "exit": 64.29,
+      "exit_reason": "target",
+      "exit_time": "11:50 AM",
+      "pnl": 36.18,
+      "R": 0.957
     }
   ],
   "skipped": []
