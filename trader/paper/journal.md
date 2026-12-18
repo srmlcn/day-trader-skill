@@ -148,3 +148,5 @@
 - 2026-12-17 1:30 PM  SELL 9 RBLX @ 72.51  target  P&L $+8.73  +0.96R
 - 2026-12-17 3:55 PM  SELL 6 HUM @ 429.76  flat  P&L $-10.44  -0.24R
 - 2026-12-17 3:55 PM  SELL 1 COST @ 1019.92  flat  P&L $+0.65  +0.09R
+- 2026-12-18 10:20 AM  BUY 7 LIN @ 494.64  stop 493.05  target 495.73  max loss $9.38  (time machine avg R 0.080)
+- 2026-12-18 10:20 AM  BUY 27 CCL @ 31.26  stop 30.59  target 31.89  max loss $17.55  (time machine avg R 0.072)

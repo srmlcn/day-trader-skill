@@ -1,5 +1,60 @@
 {
-  "positions": [],
+  "positions": [
+    {
+      "id": "2026-12-18-LIN",
+      "symbol": "LIN",
+      "date": "2026-12-18",
+      "qty": 7,
+      "fill": 494.64,
+      "ref": 494.39,
+      "fill_ts": 1797607200,
+      "fill_time": "10:20 AM",
+      "stop": 493.05,
+      "target": 495.73,
+      "risk_per_share": 1.34,
+      "max_loss": 9.38,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 494.2,
+        "low": 491.9,
+        "minutes": 15
+      },
+      "chase_pct": 0.038,
+      "timemachine": {
+        "avg_R": 0.08,
+        "p_target": 0.5398,
+        "p_stop": 0.4602,
+        "verdict": "Close to a coin flip: target first 54.0 % vs stop first 46.0 %."
+      }
+    },
+    {
+      "id": "2026-12-18-CCL",
+      "symbol": "CCL",
+      "date": "2026-12-18",
+      "qty": 27,
+      "fill": 31.26,
+      "ref": 31.24,
+      "fill_ts": 1797607200,
+      "fill_time": "10:20 AM",
+      "stop": 30.59,
+      "target": 31.89,
+      "risk_per_share": 0.65,
+      "max_loss": 17.55,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 31.22,
+        "low": 29.96,
+        "minutes": 15
+      },
+      "chase_pct": 0.064,
+      "timemachine": {
+        "avg_R": 0.072,
+        "p_target": 0.207,
+        "p_stop": 0.1302,
+        "verdict": "Leans toward the target: target first 20.7 % vs stop first 13.0 %."
+      }
+    }
+  ],
   "closed": [
     {
       "id": "2026-11-11-TLN",
@@ -2372,34 +2427,54 @@
   ],
   "skipped": [
     {
-      "symbol": "FLEX",
-      "why": "time machine avg R -0.058 <= 0.000",
-      "date": "2026-12-17"
+      "symbol": "HOOD",
+      "why": "time machine avg R -0.093 <= 0.000",
+      "date": "2026-12-18"
     },
     {
-      "symbol": "SNPS",
-      "why": "time machine avg R -0.065 <= 0.000",
-      "date": "2026-12-17"
+      "symbol": "IBKR",
+      "why": "time machine avg R -0.061 <= 0.000",
+      "date": "2026-12-18"
     },
     {
-      "symbol": "SHEL",
-      "why": "back under the range high",
-      "date": "2026-12-17"
+      "symbol": "CVX",
+      "why": "time machine avg R -0.053 <= 0.000",
+      "date": "2026-12-18"
     },
     {
-      "symbol": "KLAC",
-      "why": "time machine avg R -0.062 <= 0.000",
-      "date": "2026-12-17"
+      "symbol": "ACN",
+      "why": "budget: one share of ACN costs $222.49, more than your cash limit (cash $506.86 in trader/portfolio.json minus the $500 buffer = $6.86 / 222.49). No order.",
+      "date": "2026-12-18"
     },
     {
-      "symbol": "MU",
-      "why": "time machine avg R -0.088 <= 0.000",
-      "date": "2026-12-17"
+      "symbol": "CEG",
+      "why": "budget: one share of CEG costs $270.99, more than your cash limit (cash $506.86 in trader/portfolio.json minus the $500 buffer = $6.86 / 270.99). No order.",
+      "date": "2026-12-18"
     },
     {
-      "symbol": "QCOM",
-      "why": "back under the range high",
-      "date": "2026-12-17"
+      "symbol": "TJX",
+      "why": "budget: one share of TJX costs $140.62, more than your cash limit (cash $506.86 in trader/portfolio.json minus the $500 buffer = $6.86 / 140.62). No order.",
+      "date": "2026-12-18"
+    },
+    {
+      "symbol": "VST",
+      "why": "time machine avg R -0.072 <= 0.000",
+      "date": "2026-12-18"
+    },
+    {
+      "symbol": "BABA",
+      "why": "time machine avg R -0.166 <= 0.000",
+      "date": "2026-12-18"
+    },
+    {
+      "symbol": "AAPL",
+      "why": "time machine avg R -0.153 <= 0.000",
+      "date": "2026-12-18"
+    },
+    {
+      "symbol": "FFIV",
+      "why": "budget: one share of FFIV costs $468.43, more than your cash limit (cash $506.86 in trader/portfolio.json minus the $500 buffer = $6.86 / 468.43). No order.",
+      "date": "2026-12-18"
     }
   ]
 }

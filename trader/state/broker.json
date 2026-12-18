@@ -2663,6 +2663,58 @@
       "qty": "1",
       "price": 1019.92,
       "plain": "SELL 1 COST at 1019.92"
+    },
+    {
+      "at": "2026-12-18T10:22:30-05:00",
+      "date": "2026-12-18",
+      "index": 1,
+      "fingerprint": "eb33db70fe7327b9",
+      "symbol": "LIN",
+      "side": "buy",
+      "plain": "BUY 7 LIN, market, good for today / stop-loss 493.05 / take-profit 495.73 / max loss about $9.38 if the stop fills at 493.05 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "7",
+      "kind": "entry",
+      "max_loss": 9.38,
+      "stop": 493.05,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-18T10:22:30-05:00",
+      "date": "2026-12-18",
+      "status": "filled",
+      "symbol": "LIN",
+      "side": "buy",
+      "qty": "7",
+      "price": 494.64,
+      "plain": "BUY 7 LIN at 494.64"
+    },
+    {
+      "at": "2026-12-18T10:22:30-05:00",
+      "date": "2026-12-18",
+      "index": 1,
+      "fingerprint": "b3d718930250a2e7",
+      "symbol": "CCL",
+      "side": "buy",
+      "plain": "BUY 27 CCL, market, good for today / stop-loss 30.59 / take-profit 31.89 / max loss about $17.55 if the stop fills at 30.59 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "27",
+      "kind": "entry",
+      "max_loss": 17.55,
+      "stop": 30.59,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-18T10:22:30-05:00",
+      "date": "2026-12-18",
+      "status": "filled",
+      "symbol": "CCL",
+      "side": "buy",
+      "qty": "27",
+      "price": 31.26,
+      "plain": "BUY 27 CCL at 31.26"
     }
   ]
 }

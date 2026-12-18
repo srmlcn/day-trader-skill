@@ -1,4 +1,29 @@
 {
-  "cash": 4813.36,
-  "positions": []
+  "cash": 506.86,
+  "positions": [
+    {
+      "ticker": "LIN",
+      "shares": 7.0,
+      "lots": [
+        {
+          "id": "LIN-1",
+          "date": "2026-12-18",
+          "shares": 7.0,
+          "cost": 3462.48
+        }
+      ]
+    },
+    {
+      "ticker": "CCL",
+      "shares": 27.0,
+      "lots": [
+        {
+          "id": "CCL-1",
+          "date": "2026-12-18",
+          "shares": 27.0,
+          "cost": 844.02
+        }
+      ]
+    }
+  ]
 }
