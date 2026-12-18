@@ -2715,6 +2715,42 @@
       "qty": "27",
       "price": 31.26,
       "plain": "BUY 27 CCL at 31.26"
+    },
+    {
+      "at": "2026-12-18T10:45:00-05:00",
+      "date": "2026-12-18",
+      "status": "filled",
+      "symbol": "LIN",
+      "side": "sell",
+      "qty": "7",
+      "price": 495.73,
+      "plain": "SELL 7 LIN at 495.73"
+    },
+    {
+      "at": "2026-12-18T11:22:37-05:00",
+      "date": "2026-12-18",
+      "index": 1,
+      "fingerprint": "32ec8928799e7da2",
+      "symbol": "MCHP",
+      "side": "buy",
+      "plain": "BUY 54 MCHP, market, good for today / stop-loss 62.89 / take-profit 64.29 / max loss about $37.80 if the stop fills at 62.89 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "54",
+      "kind": "entry",
+      "max_loss": 37.8,
+      "stop": 62.89,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-18T11:22:37-05:00",
+      "date": "2026-12-18",
+      "status": "filled",
+      "symbol": "MCHP",
+      "side": "buy",
+      "qty": "54",
+      "price": 63.62,
+      "plain": "BUY 54 MCHP at 63.62"
     }
   ]
 }

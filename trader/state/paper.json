@@ -1,33 +1,6 @@
 {
   "positions": [
     {
-      "id": "2026-12-18-LIN",
-      "symbol": "LIN",
-      "date": "2026-12-18",
-      "qty": 7,
-      "fill": 494.64,
-      "ref": 494.39,
-      "fill_ts": 1797607200,
-      "fill_time": "10:20 AM",
-      "stop": 493.05,
-      "target": 495.73,
-      "risk_per_share": 1.34,
-      "max_loss": 9.38,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 494.2,
-        "low": 491.9,
-        "minutes": 15
-      },
-      "chase_pct": 0.038,
-      "timemachine": {
-        "avg_R": 0.08,
-        "p_target": 0.5398,
-        "p_stop": 0.4602,
-        "verdict": "Close to a coin flip: target first 54.0 % vs stop first 46.0 %."
-      }
-    },
-    {
       "id": "2026-12-18-CCL",
       "symbol": "CCL",
       "date": "2026-12-18",
@@ -52,6 +25,33 @@
         "p_target": 0.207,
         "p_stop": 0.1302,
         "verdict": "Leans toward the target: target first 20.7 % vs stop first 13.0 %."
+      }
+    },
+    {
+      "id": "2026-12-18-MCHP",
+      "symbol": "MCHP",
+      "date": "2026-12-18",
+      "qty": 54,
+      "fill": 63.62,
+      "ref": 63.59,
+      "fill_ts": 1797610800,
+      "fill_time": "11:20 AM",
+      "stop": 62.89,
+      "target": 64.29,
+      "risk_per_share": 0.7,
+      "max_loss": 37.8,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 63.45,
+        "low": 62.34,
+        "minutes": 15
+      },
+      "chase_pct": 0.221,
+      "timemachine": {
+        "avg_R": 0.056,
+        "p_target": 0.5213,
+        "p_stop": 0.4651,
+        "verdict": "Close to a coin flip: target first 52.1 % vs stop first 46.5 %."
       }
     }
   ],
@@ -2423,58 +2423,39 @@
       "exit_time": "3:55 PM",
       "pnl": 0.65,
       "R": 0.094
+    },
+    {
+      "id": "2026-12-18-LIN",
+      "symbol": "LIN",
+      "date": "2026-12-18",
+      "qty": 7,
+      "fill": 494.64,
+      "ref": 494.39,
+      "fill_ts": 1797607200,
+      "fill_time": "10:20 AM",
+      "stop": 493.05,
+      "target": 495.73,
+      "risk_per_share": 1.34,
+      "max_loss": 9.38,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 494.2,
+        "low": 491.9,
+        "minutes": 15
+      },
+      "chase_pct": 0.038,
+      "timemachine": {
+        "avg_R": 0.08,
+        "p_target": 0.5398,
+        "p_stop": 0.4602,
+        "verdict": "Close to a coin flip: target first 54.0 % vs stop first 46.0 %."
+      },
+      "exit": 495.73,
+      "exit_reason": "target",
+      "exit_time": "10:45 AM",
+      "pnl": 7.63,
+      "R": 0.813
     }
   ],
-  "skipped": [
-    {
-      "symbol": "HOOD",
-      "why": "time machine avg R -0.093 <= 0.000",
-      "date": "2026-12-18"
-    },
-    {
-      "symbol": "IBKR",
-      "why": "time machine avg R -0.061 <= 0.000",
-      "date": "2026-12-18"
-    },
-    {
-      "symbol": "CVX",
-      "why": "time machine avg R -0.053 <= 0.000",
-      "date": "2026-12-18"
-    },
-    {
-      "symbol": "ACN",
-      "why": "budget: one share of ACN costs $222.49, more than your cash limit (cash $506.86 in trader/portfolio.json minus the $500 buffer = $6.86 / 222.49). No order.",
-      "date": "2026-12-18"
-    },
-    {
-      "symbol": "CEG",
-      "why": "budget: one share of CEG costs $270.99, more than your cash limit (cash $506.86 in trader/portfolio.json minus the $500 buffer = $6.86 / 270.99). No order.",
-      "date": "2026-12-18"
-    },
-    {
-      "symbol": "TJX",
-      "why": "budget: one share of TJX costs $140.62, more than your cash limit (cash $506.86 in trader/portfolio.json minus the $500 buffer = $6.86 / 140.62). No order.",
-      "date": "2026-12-18"
-    },
-    {
-      "symbol": "VST",
-      "why": "time machine avg R -0.072 <= 0.000",
-      "date": "2026-12-18"
-    },
-    {
-      "symbol": "BABA",
-      "why": "time machine avg R -0.166 <= 0.000",
-      "date": "2026-12-18"
-    },
-    {
-      "symbol": "AAPL",
-      "why": "time machine avg R -0.153 <= 0.000",
-      "date": "2026-12-18"
-    },
-    {
-      "symbol": "FFIV",
-      "why": "budget: one share of FFIV costs $468.43, more than your cash limit (cash $506.86 in trader/portfolio.json minus the $500 buffer = $6.86 / 468.43). No order.",
-      "date": "2026-12-18"
-    }
-  ]
+  "skipped": []
 }

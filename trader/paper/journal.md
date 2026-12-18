@@ -150,3 +150,5 @@
 - 2026-12-17 3:55 PM  SELL 1 COST @ 1019.92  flat  P&L $+0.65  +0.09R
 - 2026-12-18 10:20 AM  BUY 7 LIN @ 494.64  stop 493.05  target 495.73  max loss $9.38  (time machine avg R 0.080)
 - 2026-12-18 10:20 AM  BUY 27 CCL @ 31.26  stop 30.59  target 31.89  max loss $17.55  (time machine avg R 0.072)
+- 2026-12-18 10:45 AM  SELL 7 LIN @ 495.73  target  P&L $+7.63  +0.81R
+- 2026-12-18 11:20 AM  BUY 54 MCHP @ 63.62  stop 62.89  target 64.29  max loss $37.80  (time machine avg R 0.056)
