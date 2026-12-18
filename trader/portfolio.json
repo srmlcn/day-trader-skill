@@ -1,17 +1,4 @@
 {
-  "cash": 4013.15,
-  "positions": [
-    {
-      "ticker": "CCL",
-      "shares": 27.0,
-      "lots": [
-        {
-          "id": "CCL-1",
-          "date": "2026-12-18",
-          "shares": 27.0,
-          "cost": 844.02
-        }
-      ]
-    }
-  ]
+  "cash": 4861.22,
+  "positions": []
 }

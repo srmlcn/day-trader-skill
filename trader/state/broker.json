@@ -2761,6 +2761,16 @@
       "qty": "54",
       "price": 64.29,
       "plain": "SELL 54 MCHP at 64.29"
+    },
+    {
+      "at": "2026-12-18T15:55:00-05:00",
+      "date": "2026-12-18",
+      "status": "filled",
+      "symbol": "CCL",
+      "side": "sell",
+      "qty": "27",
+      "price": 31.41,
+      "plain": "SELL 27 CCL at 31.41"
     }
   ]
 }

@@ -1,33 +1,5 @@
 {
-  "positions": [
-    {
-      "id": "2026-12-18-CCL",
-      "symbol": "CCL",
-      "date": "2026-12-18",
-      "qty": 27,
-      "fill": 31.26,
-      "ref": 31.24,
-      "fill_ts": 1797607200,
-      "fill_time": "10:20 AM",
-      "stop": 30.59,
-      "target": 31.89,
-      "risk_per_share": 0.65,
-      "max_loss": 17.55,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 31.22,
-        "low": 29.96,
-        "minutes": 15
-      },
-      "chase_pct": 0.064,
-      "timemachine": {
-        "avg_R": 0.072,
-        "p_target": 0.207,
-        "p_stop": 0.1302,
-        "verdict": "Leans toward the target: target first 20.7 % vs stop first 13.0 %."
-      }
-    }
-  ],
+  "positions": [],
   "closed": [
     {
       "id": "2026-11-11-TLN",
@@ -2460,6 +2432,38 @@
       "exit_time": "11:50 AM",
       "pnl": 36.18,
       "R": 0.957
+    },
+    {
+      "id": "2026-12-18-CCL",
+      "symbol": "CCL",
+      "date": "2026-12-18",
+      "qty": 27,
+      "fill": 31.26,
+      "ref": 31.24,
+      "fill_ts": 1797607200,
+      "fill_time": "10:20 AM",
+      "stop": 30.59,
+      "target": 31.89,
+      "risk_per_share": 0.65,
+      "max_loss": 17.55,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 31.22,
+        "low": 29.96,
+        "minutes": 15
+      },
+      "chase_pct": 0.064,
+      "timemachine": {
+        "avg_R": 0.072,
+        "p_target": 0.207,
+        "p_stop": 0.1302,
+        "verdict": "Leans toward the target: target first 20.7 % vs stop first 13.0 %."
+      },
+      "exit": 31.41,
+      "exit_reason": "flat",
+      "exit_time": "3:55 PM",
+      "pnl": 4.05,
+      "R": 0.231
     }
   ],
   "skipped": []
