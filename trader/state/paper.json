@@ -1,5 +1,33 @@
 {
-  "positions": [],
+  "positions": [
+    {
+      "id": "2026-12-21-AG",
+      "symbol": "AG",
+      "date": "2026-12-21",
+      "qty": 227,
+      "fill": 11.66,
+      "ref": 11.65,
+      "fill_ts": 1797866400,
+      "fill_time": "10:20 AM",
+      "stop": 11.43,
+      "target": 11.87,
+      "risk_per_share": 0.22,
+      "max_loss": 49.94,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 11.61,
+        "low": 11.25,
+        "minutes": 15
+      },
+      "chase_pct": 0.345,
+      "timemachine": {
+        "avg_R": 0.027,
+        "p_target": 0.3889,
+        "p_stop": 0.3538,
+        "verdict": "Close to a coin flip: target first 38.9 % vs stop first 35.4 %."
+      }
+    }
+  ],
   "closed": [
     {
       "id": "2026-11-11-TLN",
@@ -2466,5 +2494,61 @@
       "R": 0.231
     }
   ],
-  "skipped": []
+  "skipped": [
+    {
+      "symbol": "FCX",
+      "why": "time machine avg R -0.030 <= 0.000",
+      "date": "2026-12-21"
+    },
+    {
+      "symbol": "META",
+      "why": "risk BLOCK: position: META would be $3,667.95, 75.5% of the $4,861.22 account, over your 75% cap",
+      "date": "2026-12-21"
+    },
+    {
+      "symbol": "PFE",
+      "why": "time machine avg R -0.107 <= 0.000",
+      "date": "2026-12-21"
+    },
+    {
+      "symbol": "MSFT",
+      "why": "time machine avg R -0.145 <= 0.000",
+      "date": "2026-12-21"
+    },
+    {
+      "symbol": "TECK",
+      "why": "time machine avg R -0.014 <= 0.000",
+      "date": "2026-12-21"
+    },
+    {
+      "symbol": "TMUS",
+      "why": "time machine avg R -0.082 <= 0.000",
+      "date": "2026-12-21"
+    },
+    {
+      "symbol": "AU",
+      "why": "risk BLOCK: position: AU would be $3,675.98, 75.6% of the $4,861.22 account, over your 75% cap",
+      "date": "2026-12-21"
+    },
+    {
+      "symbol": "TLN",
+      "why": "back under the range high",
+      "date": "2026-12-21"
+    },
+    {
+      "symbol": "VRT",
+      "why": "back under the range high",
+      "date": "2026-12-21"
+    },
+    {
+      "symbol": "CDE",
+      "why": "time machine avg R -0.047 <= 0.000",
+      "date": "2026-12-21"
+    },
+    {
+      "symbol": "NET",
+      "why": "time machine avg R -0.057 <= 0.000",
+      "date": "2026-12-21"
+    }
+  ]
 }

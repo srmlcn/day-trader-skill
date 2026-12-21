@@ -1,4 +1,17 @@
 {
-  "cash": 4861.22,
-  "positions": []
+  "cash": 2214.4,
+  "positions": [
+    {
+      "ticker": "AG",
+      "shares": 227.0,
+      "lots": [
+        {
+          "id": "AG-1",
+          "date": "2026-12-21",
+          "shares": 227.0,
+          "cost": 2646.82
+        }
+      ]
+    }
+  ]
 }

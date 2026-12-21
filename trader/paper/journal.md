@@ -154,3 +154,4 @@
 - 2026-12-18 11:20 AM  BUY 54 MCHP @ 63.62  stop 62.89  target 64.29  max loss $37.80  (time machine avg R 0.056)
 - 2026-12-18 11:50 AM  SELL 54 MCHP @ 64.29  target  P&L $+36.18  +0.96R
 - 2026-12-18 3:55 PM  SELL 27 CCL @ 31.41  flat  P&L $+4.05  +0.23R
+- 2026-12-21 10:20 AM  BUY 227 AG @ 11.66  stop 11.43  target 11.87  max loss $49.94  (time machine avg R 0.027)

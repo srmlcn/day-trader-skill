@@ -2771,6 +2771,32 @@
       "qty": "27",
       "price": 31.41,
       "plain": "SELL 27 CCL at 31.41"
+    },
+    {
+      "at": "2026-12-21T10:22:42-05:00",
+      "date": "2026-12-21",
+      "index": 1,
+      "fingerprint": "5f000085eea45485",
+      "symbol": "AG",
+      "side": "buy",
+      "plain": "BUY 227 AG, market, good for today / stop-loss 11.43 / take-profit 11.87 / max loss about $49.94 if the stop fills at 11.43 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "227",
+      "kind": "entry",
+      "max_loss": 49.94,
+      "stop": 11.43,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-21T10:22:42-05:00",
+      "date": "2026-12-21",
+      "status": "filled",
+      "symbol": "AG",
+      "side": "buy",
+      "qty": "227",
+      "price": 11.66,
+      "plain": "BUY 227 AG at 11.66"
     }
   ]
 }
