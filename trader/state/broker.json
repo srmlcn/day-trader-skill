@@ -2797,6 +2797,58 @@
       "qty": "227",
       "price": 11.66,
       "plain": "BUY 227 AG at 11.66"
+    },
+    {
+      "at": "2026-12-21T11:22:41-05:00",
+      "date": "2026-12-21",
+      "index": 1,
+      "fingerprint": "cc6315e10338fc2d",
+      "symbol": "TDG",
+      "side": "buy",
+      "plain": "BUY 1 TDG, market, good for today / stop-loss 1278.78 / take-profit 1289.74 / max loss about $5.48 if the stop fills at 1278.78 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "1",
+      "kind": "entry",
+      "max_loss": 5.48,
+      "stop": 1278.78,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-21T11:22:41-05:00",
+      "date": "2026-12-21",
+      "status": "filled",
+      "symbol": "TDG",
+      "side": "buy",
+      "qty": "1",
+      "price": 1284.9,
+      "plain": "BUY 1 TDG at 1284.90"
+    },
+    {
+      "at": "2026-12-21T11:22:41-05:00",
+      "date": "2026-12-21",
+      "index": 1,
+      "fingerprint": "486fc55606f14a37",
+      "symbol": "WM",
+      "side": "buy",
+      "plain": "BUY 1 WM, market, good for today / stop-loss 235.00 / take-profit 236.54 / max loss about $0.77 if the stop fills at 235.00 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "1",
+      "kind": "entry",
+      "max_loss": 0.77,
+      "stop": 235.0,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-21T11:22:41-05:00",
+      "date": "2026-12-21",
+      "status": "filled",
+      "symbol": "WM",
+      "side": "buy",
+      "qty": "1",
+      "price": 235.89,
+      "plain": "BUY 1 WM at 235.89"
     }
   ]
 }

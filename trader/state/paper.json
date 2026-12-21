@@ -26,6 +26,60 @@
         "p_stop": 0.3538,
         "verdict": "Close to a coin flip: target first 38.9 % vs stop first 35.4 %."
       }
+    },
+    {
+      "id": "2026-12-21-TDG",
+      "symbol": "TDG",
+      "date": "2026-12-21",
+      "qty": 1,
+      "fill": 1284.9,
+      "ref": 1284.26,
+      "fill_ts": 1797870000,
+      "fill_time": "11:20 AM",
+      "stop": 1278.78,
+      "target": 1289.74,
+      "risk_per_share": 5.48,
+      "max_loss": 5.48,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 1284.0,
+        "low": 1273.56,
+        "minutes": 15
+      },
+      "chase_pct": 0.02,
+      "timemachine": {
+        "avg_R": 0.035,
+        "p_target": 0.5167,
+        "p_stop": 0.4821,
+        "verdict": "Close to a coin flip: target first 51.7 % vs stop first 48.2 %."
+      }
+    },
+    {
+      "id": "2026-12-21-WM",
+      "symbol": "WM",
+      "date": "2026-12-21",
+      "qty": 1,
+      "fill": 235.89,
+      "ref": 235.77,
+      "fill_ts": 1797870000,
+      "fill_time": "11:20 AM",
+      "stop": 235.0,
+      "target": 236.54,
+      "risk_per_share": 0.77,
+      "max_loss": 0.77,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 235.74,
+        "low": 234.27,
+        "minutes": 15
+      },
+      "chase_pct": 0.013,
+      "timemachine": {
+        "avg_R": 0.067,
+        "p_target": 0.5272,
+        "p_stop": 0.4604,
+        "verdict": "Close to a coin flip: target first 52.7 % vs stop first 46.0 %."
+      }
     }
   ],
   "closed": [
@@ -2494,61 +2548,5 @@
       "R": 0.231
     }
   ],
-  "skipped": [
-    {
-      "symbol": "FCX",
-      "why": "time machine avg R -0.030 <= 0.000",
-      "date": "2026-12-21"
-    },
-    {
-      "symbol": "META",
-      "why": "risk BLOCK: position: META would be $3,667.95, 75.5% of the $4,861.22 account, over your 75% cap",
-      "date": "2026-12-21"
-    },
-    {
-      "symbol": "PFE",
-      "why": "time machine avg R -0.107 <= 0.000",
-      "date": "2026-12-21"
-    },
-    {
-      "symbol": "MSFT",
-      "why": "time machine avg R -0.145 <= 0.000",
-      "date": "2026-12-21"
-    },
-    {
-      "symbol": "TECK",
-      "why": "time machine avg R -0.014 <= 0.000",
-      "date": "2026-12-21"
-    },
-    {
-      "symbol": "TMUS",
-      "why": "time machine avg R -0.082 <= 0.000",
-      "date": "2026-12-21"
-    },
-    {
-      "symbol": "AU",
-      "why": "risk BLOCK: position: AU would be $3,675.98, 75.6% of the $4,861.22 account, over your 75% cap",
-      "date": "2026-12-21"
-    },
-    {
-      "symbol": "TLN",
-      "why": "back under the range high",
-      "date": "2026-12-21"
-    },
-    {
-      "symbol": "VRT",
-      "why": "back under the range high",
-      "date": "2026-12-21"
-    },
-    {
-      "symbol": "CDE",
-      "why": "time machine avg R -0.047 <= 0.000",
-      "date": "2026-12-21"
-    },
-    {
-      "symbol": "NET",
-      "why": "time machine avg R -0.057 <= 0.000",
-      "date": "2026-12-21"
-    }
-  ]
+  "skipped": []
 }
