@@ -2869,6 +2869,16 @@
       "qty": "1",
       "price": 235.0,
       "plain": "SELL 1 WM at 235.00"
+    },
+    {
+      "at": "2026-12-21T15:45:00-05:00",
+      "date": "2026-12-21",
+      "status": "filled",
+      "symbol": "AG",
+      "side": "sell",
+      "qty": "227",
+      "price": 11.43,
+      "plain": "SELL 227 AG at 11.43"
     }
   ]
 }
