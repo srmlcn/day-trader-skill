@@ -2849,6 +2849,26 @@
       "qty": "1",
       "price": 235.89,
       "plain": "BUY 1 WM at 235.89"
+    },
+    {
+      "at": "2026-12-21T11:30:00-05:00",
+      "date": "2026-12-21",
+      "status": "filled",
+      "symbol": "TDG",
+      "side": "sell",
+      "qty": "1",
+      "price": 1278.78,
+      "plain": "SELL 1 TDG at 1278.78"
+    },
+    {
+      "at": "2026-12-21T11:50:00-05:00",
+      "date": "2026-12-21",
+      "status": "filled",
+      "symbol": "WM",
+      "side": "sell",
+      "qty": "1",
+      "price": 235.0,
+      "plain": "SELL 1 WM at 235.00"
     }
   ]
 }

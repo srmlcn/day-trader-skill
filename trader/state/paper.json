@@ -26,60 +26,6 @@
         "p_stop": 0.3538,
         "verdict": "Close to a coin flip: target first 38.9 % vs stop first 35.4 %."
       }
-    },
-    {
-      "id": "2026-12-21-TDG",
-      "symbol": "TDG",
-      "date": "2026-12-21",
-      "qty": 1,
-      "fill": 1284.9,
-      "ref": 1284.26,
-      "fill_ts": 1797870000,
-      "fill_time": "11:20 AM",
-      "stop": 1278.78,
-      "target": 1289.74,
-      "risk_per_share": 5.48,
-      "max_loss": 5.48,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 1284.0,
-        "low": 1273.56,
-        "minutes": 15
-      },
-      "chase_pct": 0.02,
-      "timemachine": {
-        "avg_R": 0.035,
-        "p_target": 0.5167,
-        "p_stop": 0.4821,
-        "verdict": "Close to a coin flip: target first 51.7 % vs stop first 48.2 %."
-      }
-    },
-    {
-      "id": "2026-12-21-WM",
-      "symbol": "WM",
-      "date": "2026-12-21",
-      "qty": 1,
-      "fill": 235.89,
-      "ref": 235.77,
-      "fill_ts": 1797870000,
-      "fill_time": "11:20 AM",
-      "stop": 235.0,
-      "target": 236.54,
-      "risk_per_share": 0.77,
-      "max_loss": 0.77,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 235.74,
-        "low": 234.27,
-        "minutes": 15
-      },
-      "chase_pct": 0.013,
-      "timemachine": {
-        "avg_R": 0.067,
-        "p_target": 0.5272,
-        "p_stop": 0.4604,
-        "verdict": "Close to a coin flip: target first 52.7 % vs stop first 46.0 %."
-      }
     }
   ],
   "closed": [
@@ -2546,6 +2492,70 @@
       "exit_time": "3:55 PM",
       "pnl": 4.05,
       "R": 0.231
+    },
+    {
+      "id": "2026-12-21-TDG",
+      "symbol": "TDG",
+      "date": "2026-12-21",
+      "qty": 1,
+      "fill": 1284.9,
+      "ref": 1284.26,
+      "fill_ts": 1797870000,
+      "fill_time": "11:20 AM",
+      "stop": 1278.78,
+      "target": 1289.74,
+      "risk_per_share": 5.48,
+      "max_loss": 5.48,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 1284.0,
+        "low": 1273.56,
+        "minutes": 15
+      },
+      "chase_pct": 0.02,
+      "timemachine": {
+        "avg_R": 0.035,
+        "p_target": 0.5167,
+        "p_stop": 0.4821,
+        "verdict": "Close to a coin flip: target first 51.7 % vs stop first 48.2 %."
+      },
+      "exit": 1278.78,
+      "exit_reason": "stop",
+      "exit_time": "11:30 AM",
+      "pnl": -6.12,
+      "R": -1.117
+    },
+    {
+      "id": "2026-12-21-WM",
+      "symbol": "WM",
+      "date": "2026-12-21",
+      "qty": 1,
+      "fill": 235.89,
+      "ref": 235.77,
+      "fill_ts": 1797870000,
+      "fill_time": "11:20 AM",
+      "stop": 235.0,
+      "target": 236.54,
+      "risk_per_share": 0.77,
+      "max_loss": 0.77,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 235.74,
+        "low": 234.27,
+        "minutes": 15
+      },
+      "chase_pct": 0.013,
+      "timemachine": {
+        "avg_R": 0.067,
+        "p_target": 0.5272,
+        "p_stop": 0.4604,
+        "verdict": "Close to a coin flip: target first 52.7 % vs stop first 46.0 %."
+      },
+      "exit": 235.0,
+      "exit_reason": "stop",
+      "exit_time": "11:50 AM",
+      "pnl": -0.89,
+      "R": -1.156
     }
   ],
   "skipped": []

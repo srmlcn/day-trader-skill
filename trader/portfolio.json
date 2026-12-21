@@ -1,5 +1,5 @@
 {
-  "cash": 693.61,
+  "cash": 2207.39,
   "positions": [
     {
       "ticker": "AG",
@@ -10,30 +10,6 @@
           "date": "2026-12-21",
           "shares": 227.0,
           "cost": 2646.82
-        }
-      ]
-    },
-    {
-      "ticker": "TDG",
-      "shares": 1.0,
-      "lots": [
-        {
-          "id": "TDG-1",
-          "date": "2026-12-21",
-          "shares": 1.0,
-          "cost": 1284.9
-        }
-      ]
-    },
-    {
-      "ticker": "WM",
-      "shares": 1.0,
-      "lots": [
-        {
-          "id": "WM-1",
-          "date": "2026-12-21",
-          "shares": 1.0,
-          "cost": 235.89
         }
       ]
     }

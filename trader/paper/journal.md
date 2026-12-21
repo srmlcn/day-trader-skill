@@ -157,3 +157,5 @@
 - 2026-12-21 10:20 AM  BUY 227 AG @ 11.66  stop 11.43  target 11.87  max loss $49.94  (time machine avg R 0.027)
 - 2026-12-21 11:20 AM  BUY 1 TDG @ 1284.90  stop 1278.78  target 1289.74  max loss $5.48  (time machine avg R 0.035)
 - 2026-12-21 11:20 AM  BUY 1 WM @ 235.89  stop 235.00  target 236.54  max loss $0.77  (time machine avg R 0.067)
+- 2026-12-21 11:30 AM  SELL 1 TDG @ 1278.78  stop  P&L $-6.12  -1.12R
+- 2026-12-21 11:50 AM  SELL 1 WM @ 235.00  stop  P&L $-0.89  -1.16R
