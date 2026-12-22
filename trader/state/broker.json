@@ -2931,6 +2931,42 @@
       "qty": "3",
       "price": 258.06,
       "plain": "BUY 3 WELL at 258.06"
+    },
+    {
+      "at": "2026-12-22T12:00:00-05:00",
+      "date": "2026-12-22",
+      "status": "filled",
+      "symbol": "BB",
+      "side": "sell",
+      "qty": "263",
+      "price": 13.11,
+      "plain": "SELL 263 BB at 13.11"
+    },
+    {
+      "at": "2026-12-22T12:22:31-05:00",
+      "date": "2026-12-22",
+      "index": 1,
+      "fingerprint": "97f277476afee08e",
+      "symbol": "MTSI",
+      "side": "buy",
+      "plain": "BUY 13 MTSI, market, good for today / stop-loss 247.74 / take-profit 255.12 / max loss about $47.97 if the stop fills at 247.74 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "13",
+      "kind": "entry",
+      "max_loss": 47.97,
+      "stop": 247.74,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-22T12:22:31-05:00",
+      "date": "2026-12-22",
+      "status": "filled",
+      "symbol": "MTSI",
+      "side": "buy",
+      "qty": "13",
+      "price": 251.56,
+      "plain": "BUY 13 MTSI at 251.56"
     }
   ]
 }

@@ -1,18 +1,6 @@
 {
-  "cash": 527.29,
+  "cash": 704.94,
   "positions": [
-    {
-      "ticker": "BB",
-      "shares": 263.0,
-      "lots": [
-        {
-          "id": "BB-1",
-          "date": "2026-12-22",
-          "shares": 263.0,
-          "cost": 3500.53
-        }
-      ]
-    },
     {
       "ticker": "WELL",
       "shares": 3.0,
@@ -22,6 +10,18 @@
           "date": "2026-12-22",
           "shares": 3.0,
           "cost": 774.18
+        }
+      ]
+    },
+    {
+      "ticker": "MTSI",
+      "shares": 13.0,
+      "lots": [
+        {
+          "id": "MTSI-1",
+          "date": "2026-12-22",
+          "shares": 13.0,
+          "cost": 3270.28
         }
       ]
     }
