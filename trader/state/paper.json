@@ -1,5 +1,60 @@
 {
-  "positions": [],
+  "positions": [
+    {
+      "id": "2026-12-22-BB",
+      "symbol": "BB",
+      "date": "2026-12-22",
+      "qty": 263,
+      "fill": 13.31,
+      "ref": 13.3,
+      "fill_ts": 1797952800,
+      "fill_time": "10:20 AM",
+      "stop": 13.11,
+      "target": 13.49,
+      "risk_per_share": 0.19,
+      "max_loss": 49.97,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 13.3,
+        "low": 12.93,
+        "minutes": 15
+      },
+      "chase_pct": 0.0,
+      "timemachine": {
+        "avg_R": 0.062,
+        "p_target": 0.5209,
+        "p_stop": 0.4594,
+        "verdict": "Close to a coin flip: target first 52.1 % vs stop first 45.9 %."
+      }
+    },
+    {
+      "id": "2026-12-22-WELL",
+      "symbol": "WELL",
+      "date": "2026-12-22",
+      "qty": 3,
+      "fill": 258.06,
+      "ref": 257.93,
+      "fill_ts": 1797952800,
+      "fill_time": "10:20 AM",
+      "stop": 256.94,
+      "target": 258.92,
+      "risk_per_share": 0.99,
+      "max_loss": 2.97,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 257.89,
+        "low": 256.0,
+        "minutes": 15
+      },
+      "chase_pct": 0.016,
+      "timemachine": {
+        "avg_R": 0.061,
+        "p_target": 0.5302,
+        "p_stop": 0.4691,
+        "verdict": "Close to a coin flip: target first 53.0 % vs stop first 46.9 %."
+      }
+    }
+  ],
   "closed": [
     {
       "id": "2026-11-11-TLN",
@@ -2562,5 +2617,56 @@
       "R": -1.045
     }
   ],
-  "skipped": []
+  "skipped": [
+    {
+      "symbol": "AMZN",
+      "why": "time machine avg R -0.078 <= 0.000",
+      "date": "2026-12-22"
+    },
+    {
+      "symbol": "MU",
+      "why": "time machine avg R -0.061 <= 0.000",
+      "date": "2026-12-22"
+    },
+    {
+      "symbol": "CPAY",
+      "why": "time machine avg R -0.009 <= 0.000",
+      "date": "2026-12-22"
+    },
+    {
+      "symbol": "AZN",
+      "why": "budget: one share of AZN costs $175.17, more than your cash limit (cash $527.29 in trader/portfolio.json minus the $500 buffer = $27.29 / 175.17). No order.",
+      "date": "2026-12-22"
+    },
+    {
+      "symbol": "MCO",
+      "why": "time machine avg R -0.072 <= 0.000",
+      "date": "2026-12-22"
+    },
+    {
+      "symbol": "SOFI",
+      "why": "time machine avg R -0.134 <= 0.000",
+      "date": "2026-12-22"
+    },
+    {
+      "symbol": "PANW",
+      "why": "budget: one share of PANW costs $492.27, more than your cash limit (cash $527.29 in trader/portfolio.json minus the $500 buffer = $27.29 / 492.27). No order.",
+      "date": "2026-12-22"
+    },
+    {
+      "symbol": "UPS",
+      "why": "budget: one share of UPS costs $113.22, more than your cash limit (cash $527.29 in trader/portfolio.json minus the $500 buffer = $27.29 / 113.22). No order.",
+      "date": "2026-12-22"
+    },
+    {
+      "symbol": "SPOT",
+      "why": "budget: one share of SPOT costs $626.37, more than your cash limit (cash $527.29 in trader/portfolio.json minus the $500 buffer = $27.29 / 626.37). No order.",
+      "date": "2026-12-22"
+    },
+    {
+      "symbol": "NVO",
+      "why": "budget: one share of NVO costs $39.03, more than your cash limit (cash $527.29 in trader/portfolio.json minus the $500 buffer = $27.29 / 39.03). No order.",
+      "date": "2026-12-22"
+    }
+  ]
 }

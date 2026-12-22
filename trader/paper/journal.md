@@ -160,3 +160,5 @@
 - 2026-12-21 11:30 AM  SELL 1 TDG @ 1278.78  stop  P&L $-6.12  -1.12R
 - 2026-12-21 11:50 AM  SELL 1 WM @ 235.00  stop  P&L $-0.89  -1.16R
 - 2026-12-21 3:45 PM  SELL 227 AG @ 11.43  stop  P&L $-52.21  -1.04R
+- 2026-12-22 10:20 AM  BUY 263 BB @ 13.31  stop 13.11  target 13.49  max loss $49.97  (time machine avg R 0.062)
+- 2026-12-22 10:20 AM  BUY 3 WELL @ 258.06  stop 256.94  target 258.92  max loss $2.97  (time machine avg R 0.061)
