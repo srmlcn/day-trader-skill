@@ -2967,6 +2967,16 @@
       "qty": "13",
       "price": 251.56,
       "plain": "BUY 13 MTSI at 251.56"
+    },
+    {
+      "at": "2026-12-22T12:55:00-05:00",
+      "date": "2026-12-22",
+      "status": "filled",
+      "symbol": "WELL",
+      "side": "sell",
+      "qty": "3",
+      "price": 258.92,
+      "plain": "SELL 3 WELL at 258.92"
     }
   ]
 }

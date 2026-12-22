@@ -1,18 +1,6 @@
 {
-  "cash": 704.94,
+  "cash": 1481.7,
   "positions": [
-    {
-      "ticker": "WELL",
-      "shares": 3.0,
-      "lots": [
-        {
-          "id": "WELL-1",
-          "date": "2026-12-22",
-          "shares": 3.0,
-          "cost": 774.18
-        }
-      ]
-    },
     {
       "ticker": "MTSI",
       "shares": 13.0,

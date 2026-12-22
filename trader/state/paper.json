@@ -1,33 +1,6 @@
 {
   "positions": [
     {
-      "id": "2026-12-22-WELL",
-      "symbol": "WELL",
-      "date": "2026-12-22",
-      "qty": 3,
-      "fill": 258.06,
-      "ref": 257.93,
-      "fill_ts": 1797952800,
-      "fill_time": "10:20 AM",
-      "stop": 256.94,
-      "target": 258.92,
-      "risk_per_share": 0.99,
-      "max_loss": 2.97,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 257.89,
-        "low": 256.0,
-        "minutes": 15
-      },
-      "chase_pct": 0.016,
-      "timemachine": {
-        "avg_R": 0.061,
-        "p_target": 0.5302,
-        "p_stop": 0.4691,
-        "verdict": "Close to a coin flip: target first 53.0 % vs stop first 46.9 %."
-      }
-    },
-    {
       "id": "2026-12-22-MTSI",
       "symbol": "MTSI",
       "date": "2026-12-22",
@@ -2647,6 +2620,38 @@
       "exit_time": "12:00 PM",
       "pnl": -52.6,
       "R": -1.053
+    },
+    {
+      "id": "2026-12-22-WELL",
+      "symbol": "WELL",
+      "date": "2026-12-22",
+      "qty": 3,
+      "fill": 258.06,
+      "ref": 257.93,
+      "fill_ts": 1797952800,
+      "fill_time": "10:20 AM",
+      "stop": 256.94,
+      "target": 258.92,
+      "risk_per_share": 0.99,
+      "max_loss": 2.97,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 257.89,
+        "low": 256.0,
+        "minutes": 15
+      },
+      "chase_pct": 0.016,
+      "timemachine": {
+        "avg_R": 0.061,
+        "p_target": 0.5302,
+        "p_stop": 0.4691,
+        "verdict": "Close to a coin flip: target first 53.0 % vs stop first 46.9 %."
+      },
+      "exit": 258.92,
+      "exit_reason": "target",
+      "exit_time": "12:55 PM",
+      "pnl": 2.58,
+      "R": 0.869
     }
   ],
   "skipped": [

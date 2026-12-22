@@ -164,3 +164,4 @@
 - 2026-12-22 10:20 AM  BUY 3 WELL @ 258.06  stop 256.94  target 258.92  max loss $2.97  (time machine avg R 0.061)
 - 2026-12-22 12:00 PM  SELL 263 BB @ 13.11  stop  P&L $-52.60  -1.05R
 - 2026-12-22 12:20 PM  BUY 13 MTSI @ 251.56  stop 247.74  target 255.12  max loss $47.97  (time machine avg R 0.023)
+- 2026-12-22 12:55 PM  SELL 3 WELL @ 258.92  target  P&L $+2.58  +0.87R
