@@ -2619,53 +2619,63 @@
   ],
   "skipped": [
     {
-      "symbol": "AMZN",
-      "why": "time machine avg R -0.078 <= 0.000",
+      "symbol": "F",
+      "why": "time machine avg R -0.003 <= 0.000",
       "date": "2026-12-22"
     },
     {
-      "symbol": "MU",
-      "why": "time machine avg R -0.061 <= 0.000",
+      "symbol": "NVS",
+      "why": "back under the range high",
       "date": "2026-12-22"
     },
     {
-      "symbol": "CPAY",
-      "why": "time machine avg R -0.009 <= 0.000",
+      "symbol": "UL",
+      "why": "time machine avg R -0.011 <= 0.000",
       "date": "2026-12-22"
     },
     {
-      "symbol": "AZN",
-      "why": "budget: one share of AZN costs $175.17, more than your cash limit (cash $527.29 in trader/portfolio.json minus the $500 buffer = $27.29 / 175.17). No order.",
+      "symbol": "MTSI",
+      "why": "back under the range high",
       "date": "2026-12-22"
     },
     {
-      "symbol": "MCO",
-      "why": "time machine avg R -0.072 <= 0.000",
+      "symbol": "STX",
+      "why": "back under the range high",
       "date": "2026-12-22"
     },
     {
-      "symbol": "SOFI",
-      "why": "time machine avg R -0.134 <= 0.000",
+      "symbol": "S",
+      "why": "budget: one share of S costs $34, more than your cash limit (cash $527.29 in trader/portfolio.json minus the $500 buffer = $27.29 / 34.00). No order.",
       "date": "2026-12-22"
     },
     {
-      "symbol": "PANW",
-      "why": "budget: one share of PANW costs $492.27, more than your cash limit (cash $527.29 in trader/portfolio.json minus the $500 buffer = $27.29 / 492.27). No order.",
+      "symbol": "MCHP",
+      "why": "back under the range high",
       "date": "2026-12-22"
     },
     {
-      "symbol": "UPS",
-      "why": "budget: one share of UPS costs $113.22, more than your cash limit (cash $527.29 in trader/portfolio.json minus the $500 buffer = $27.29 / 113.22). No order.",
+      "symbol": "NRG",
+      "why": "back under the range midpoint",
       "date": "2026-12-22"
     },
     {
-      "symbol": "SPOT",
-      "why": "budget: one share of SPOT costs $626.37, more than your cash limit (cash $527.29 in trader/portfolio.json minus the $500 buffer = $27.29 / 626.37). No order.",
+      "symbol": "SCHW",
+      "why": "back under the range high",
       "date": "2026-12-22"
     },
     {
-      "symbol": "NVO",
-      "why": "budget: one share of NVO costs $39.03, more than your cash limit (cash $527.29 in trader/portfolio.json minus the $500 buffer = $27.29 / 39.03). No order.",
+      "symbol": "SKHY",
+      "why": "back under the range high",
+      "date": "2026-12-22"
+    },
+    {
+      "symbol": "ENTG",
+      "why": "back under the range midpoint",
+      "date": "2026-12-22"
+    },
+    {
+      "symbol": "TLN",
+      "why": "budget: one share of TLN costs $421.33, more than your cash limit (cash $527.29 in trader/portfolio.json minus the $500 buffer = $27.29 / 421.33). No order.",
       "date": "2026-12-22"
     }
   ]
