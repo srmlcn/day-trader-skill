@@ -1,17 +1,4 @@
 {
-  "cash": 1481.7,
-  "positions": [
-    {
-      "ticker": "MTSI",
-      "shares": 13.0,
-      "lots": [
-        {
-          "id": "MTSI-1",
-          "date": "2026-12-22",
-          "shares": 13.0,
-          "cost": 3270.28
-        }
-      ]
-    }
-  ]
+  "cash": 4798.26,
+  "positions": []
 }
