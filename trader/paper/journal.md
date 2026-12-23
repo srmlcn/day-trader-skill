@@ -169,3 +169,5 @@
 - 2026-12-23 10:20 AM  BUY 10 HLT @ 352.99  stop 351.57  target 354.05  max loss $12.40  (time machine avg R 0.054)
 - 2026-12-23 10:20 AM  BUY 2 CAH @ 278.22  stop 277.06  target 279.10  max loss $2.04  (time machine avg R 0.060)
 - 2026-12-23 10:20 AM  BUY 1 PM @ 184.15  stop 183.44  target 184.68  max loss $0.62  (time machine avg R 0.019)
+- 2026-12-23 11:20 AM  SELL 10 HLT @ 351.57  stop  P&L $-14.20  -1.15R
+- 2026-12-23 11:25 AM  SELL 1 PM @ 184.68  target  P&L $+0.53  +0.85R

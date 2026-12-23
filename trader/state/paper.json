@@ -1,33 +1,6 @@
 {
   "positions": [
     {
-      "id": "2026-12-23-HLT",
-      "symbol": "HLT",
-      "date": "2026-12-23",
-      "qty": 10,
-      "fill": 352.99,
-      "ref": 352.81,
-      "fill_ts": 1798039200,
-      "fill_time": "10:20 AM",
-      "stop": 351.57,
-      "target": 354.05,
-      "risk_per_share": 1.24,
-      "max_loss": 12.4,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 352.61,
-        "low": 350.53,
-        "minutes": 15
-      },
-      "chase_pct": 0.057,
-      "timemachine": {
-        "avg_R": 0.054,
-        "p_target": 0.5267,
-        "p_stop": 0.4731,
-        "verdict": "Close to a coin flip: target first 52.7 % vs stop first 47.3 %."
-      }
-    },
-    {
       "id": "2026-12-23-CAH",
       "symbol": "CAH",
       "date": "2026-12-23",
@@ -52,33 +25,6 @@
         "p_target": 0.5298,
         "p_stop": 0.4701,
         "verdict": "Close to a coin flip: target first 53.0 % vs stop first 47.0 %."
-      }
-    },
-    {
-      "id": "2026-12-23-PM",
-      "symbol": "PM",
-      "date": "2026-12-23",
-      "qty": 1,
-      "fill": 184.15,
-      "ref": 184.06,
-      "fill_ts": 1798039200,
-      "fill_time": "10:20 AM",
-      "stop": 183.44,
-      "target": 184.68,
-      "risk_per_share": 0.62,
-      "max_loss": 0.62,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 183.89,
-        "low": 183.0,
-        "minutes": 15
-      },
-      "chase_pct": 0.092,
-      "timemachine": {
-        "avg_R": 0.019,
-        "p_target": 0.5094,
-        "p_stop": 0.4906,
-        "verdict": "Close to a coin flip: target first 50.9 % vs stop first 49.1 %."
       }
     }
   ],
@@ -2738,6 +2684,70 @@
       "exit_time": "1:25 PM",
       "pnl": 46.28,
       "R": 0.965
+    },
+    {
+      "id": "2026-12-23-HLT",
+      "symbol": "HLT",
+      "date": "2026-12-23",
+      "qty": 10,
+      "fill": 352.99,
+      "ref": 352.81,
+      "fill_ts": 1798039200,
+      "fill_time": "10:20 AM",
+      "stop": 351.57,
+      "target": 354.05,
+      "risk_per_share": 1.24,
+      "max_loss": 12.4,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 352.61,
+        "low": 350.53,
+        "minutes": 15
+      },
+      "chase_pct": 0.057,
+      "timemachine": {
+        "avg_R": 0.054,
+        "p_target": 0.5267,
+        "p_stop": 0.4731,
+        "verdict": "Close to a coin flip: target first 52.7 % vs stop first 47.3 %."
+      },
+      "exit": 351.57,
+      "exit_reason": "stop",
+      "exit_time": "11:20 AM",
+      "pnl": -14.2,
+      "R": -1.145
+    },
+    {
+      "id": "2026-12-23-PM",
+      "symbol": "PM",
+      "date": "2026-12-23",
+      "qty": 1,
+      "fill": 184.15,
+      "ref": 184.06,
+      "fill_ts": 1798039200,
+      "fill_time": "10:20 AM",
+      "stop": 183.44,
+      "target": 184.68,
+      "risk_per_share": 0.62,
+      "max_loss": 0.62,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 183.89,
+        "low": 183.0,
+        "minutes": 15
+      },
+      "chase_pct": 0.092,
+      "timemachine": {
+        "avg_R": 0.019,
+        "p_target": 0.5094,
+        "p_stop": 0.4906,
+        "verdict": "Close to a coin flip: target first 50.9 % vs stop first 49.1 %."
+      },
+      "exit": 184.68,
+      "exit_reason": "target",
+      "exit_time": "11:25 AM",
+      "pnl": 0.53,
+      "R": 0.855
     }
   ],
   "skipped": [

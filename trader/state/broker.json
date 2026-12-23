@@ -3065,6 +3065,26 @@
       "qty": "1",
       "price": 184.15,
       "plain": "BUY 1 PM at 184.15"
+    },
+    {
+      "at": "2026-12-23T11:20:00-05:00",
+      "date": "2026-12-23",
+      "status": "filled",
+      "symbol": "HLT",
+      "side": "sell",
+      "qty": "10",
+      "price": 351.57,
+      "plain": "SELL 10 HLT at 351.57"
+    },
+    {
+      "at": "2026-12-23T11:25:00-05:00",
+      "date": "2026-12-23",
+      "status": "filled",
+      "symbol": "PM",
+      "side": "sell",
+      "qty": "1",
+      "price": 184.68,
+      "plain": "SELL 1 PM at 184.68"
     }
   ]
 }
