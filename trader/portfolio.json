@@ -1,4 +1,41 @@
 {
-  "cash": 4798.26,
-  "positions": []
+  "cash": 527.77,
+  "positions": [
+    {
+      "ticker": "HLT",
+      "shares": 10.0,
+      "lots": [
+        {
+          "id": "HLT-1",
+          "date": "2026-12-23",
+          "shares": 10.0,
+          "cost": 3529.9
+        }
+      ]
+    },
+    {
+      "ticker": "CAH",
+      "shares": 2.0,
+      "lots": [
+        {
+          "id": "CAH-1",
+          "date": "2026-12-23",
+          "shares": 2.0,
+          "cost": 556.44
+        }
+      ]
+    },
+    {
+      "ticker": "PM",
+      "shares": 1.0,
+      "lots": [
+        {
+          "id": "PM-1",
+          "date": "2026-12-23",
+          "shares": 1.0,
+          "cost": 184.15
+        }
+      ]
+    }
+  ]
 }

@@ -166,3 +166,6 @@
 - 2026-12-22 12:20 PM  BUY 13 MTSI @ 251.56  stop 247.74  target 255.12  max loss $47.97  (time machine avg R 0.023)
 - 2026-12-22 12:55 PM  SELL 3 WELL @ 258.92  target  P&L $+2.58  +0.87R
 - 2026-12-22 1:25 PM  SELL 13 MTSI @ 255.12  target  P&L $+46.28  +0.96R
+- 2026-12-23 10:20 AM  BUY 10 HLT @ 352.99  stop 351.57  target 354.05  max loss $12.40  (time machine avg R 0.054)
+- 2026-12-23 10:20 AM  BUY 2 CAH @ 278.22  stop 277.06  target 279.10  max loss $2.04  (time machine avg R 0.060)
+- 2026-12-23 10:20 AM  BUY 1 PM @ 184.15  stop 183.44  target 184.68  max loss $0.62  (time machine avg R 0.019)

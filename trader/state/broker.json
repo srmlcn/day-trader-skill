@@ -2987,6 +2987,84 @@
       "qty": "13",
       "price": 255.12,
       "plain": "SELL 13 MTSI at 255.12"
+    },
+    {
+      "at": "2026-12-23T10:22:29-05:00",
+      "date": "2026-12-23",
+      "index": 1,
+      "fingerprint": "29e4f718b55196c3",
+      "symbol": "HLT",
+      "side": "buy",
+      "plain": "BUY 10 HLT, market, good for today / stop-loss 351.57 / take-profit 354.05 / max loss about $12.40 if the stop fills at 351.57 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "10",
+      "kind": "entry",
+      "max_loss": 12.4,
+      "stop": 351.57,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-23T10:22:29-05:00",
+      "date": "2026-12-23",
+      "status": "filled",
+      "symbol": "HLT",
+      "side": "buy",
+      "qty": "10",
+      "price": 352.99,
+      "plain": "BUY 10 HLT at 352.99"
+    },
+    {
+      "at": "2026-12-23T10:22:29-05:00",
+      "date": "2026-12-23",
+      "index": 1,
+      "fingerprint": "583e640cae77ed40",
+      "symbol": "CAH",
+      "side": "buy",
+      "plain": "BUY 2 CAH, market, good for today / stop-loss 277.06 / take-profit 279.10 / max loss about $2.04 if the stop fills at 277.06 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "2",
+      "kind": "entry",
+      "max_loss": 2.04,
+      "stop": 277.06,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-23T10:22:29-05:00",
+      "date": "2026-12-23",
+      "status": "filled",
+      "symbol": "CAH",
+      "side": "buy",
+      "qty": "2",
+      "price": 278.22,
+      "plain": "BUY 2 CAH at 278.22"
+    },
+    {
+      "at": "2026-12-23T10:22:29-05:00",
+      "date": "2026-12-23",
+      "index": 1,
+      "fingerprint": "678351118061d30f",
+      "symbol": "PM",
+      "side": "buy",
+      "plain": "BUY 1 PM, market, good for today / stop-loss 183.44 / take-profit 184.68 / max loss about $0.62 if the stop fills at 183.44 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "1",
+      "kind": "entry",
+      "max_loss": 0.62,
+      "stop": 183.44,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-23T10:22:29-05:00",
+      "date": "2026-12-23",
+      "status": "filled",
+      "symbol": "PM",
+      "side": "buy",
+      "qty": "1",
+      "price": 184.15,
+      "plain": "BUY 1 PM at 184.15"
     }
   ]
 }

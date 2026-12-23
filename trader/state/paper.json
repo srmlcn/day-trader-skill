@@ -1,5 +1,87 @@
 {
-  "positions": [],
+  "positions": [
+    {
+      "id": "2026-12-23-HLT",
+      "symbol": "HLT",
+      "date": "2026-12-23",
+      "qty": 10,
+      "fill": 352.99,
+      "ref": 352.81,
+      "fill_ts": 1798039200,
+      "fill_time": "10:20 AM",
+      "stop": 351.57,
+      "target": 354.05,
+      "risk_per_share": 1.24,
+      "max_loss": 12.4,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 352.61,
+        "low": 350.53,
+        "minutes": 15
+      },
+      "chase_pct": 0.057,
+      "timemachine": {
+        "avg_R": 0.054,
+        "p_target": 0.5267,
+        "p_stop": 0.4731,
+        "verdict": "Close to a coin flip: target first 52.7 % vs stop first 47.3 %."
+      }
+    },
+    {
+      "id": "2026-12-23-CAH",
+      "symbol": "CAH",
+      "date": "2026-12-23",
+      "qty": 2,
+      "fill": 278.22,
+      "ref": 278.08,
+      "fill_ts": 1798039200,
+      "fill_time": "10:20 AM",
+      "stop": 277.06,
+      "target": 279.1,
+      "risk_per_share": 1.02,
+      "max_loss": 2.04,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 277.75,
+        "low": 276.38,
+        "minutes": 15
+      },
+      "chase_pct": 0.119,
+      "timemachine": {
+        "avg_R": 0.06,
+        "p_target": 0.5298,
+        "p_stop": 0.4701,
+        "verdict": "Close to a coin flip: target first 53.0 % vs stop first 47.0 %."
+      }
+    },
+    {
+      "id": "2026-12-23-PM",
+      "symbol": "PM",
+      "date": "2026-12-23",
+      "qty": 1,
+      "fill": 184.15,
+      "ref": 184.06,
+      "fill_ts": 1798039200,
+      "fill_time": "10:20 AM",
+      "stop": 183.44,
+      "target": 184.68,
+      "risk_per_share": 0.62,
+      "max_loss": 0.62,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 183.89,
+        "low": 183.0,
+        "minutes": 15
+      },
+      "chase_pct": 0.092,
+      "timemachine": {
+        "avg_R": 0.019,
+        "p_target": 0.5094,
+        "p_stop": 0.4906,
+        "verdict": "Close to a coin flip: target first 50.9 % vs stop first 49.1 %."
+      }
+    }
+  ],
   "closed": [
     {
       "id": "2026-11-11-TLN",
@@ -2660,49 +2742,49 @@
   ],
   "skipped": [
     {
-      "symbol": "SMCI",
-      "why": "back under the range high",
-      "date": "2026-12-22"
-    },
-    {
-      "symbol": "OKTA",
-      "why": "time machine avg R -0.121 <= 0.000",
-      "date": "2026-12-22"
-    },
-    {
-      "symbol": "DELL",
-      "why": "back under the range high",
-      "date": "2026-12-22"
-    },
-    {
-      "symbol": "RBRK",
-      "why": "back under the range midpoint",
-      "date": "2026-12-22"
-    },
-    {
-      "symbol": "DE",
-      "why": "back under the range high",
-      "date": "2026-12-22"
-    },
-    {
-      "symbol": "TPR",
-      "why": "back under the range midpoint",
-      "date": "2026-12-22"
-    },
-    {
-      "symbol": "F",
-      "why": "back under the range high",
-      "date": "2026-12-22"
-    },
-    {
-      "symbol": "NVS",
-      "why": "back under the range high",
-      "date": "2026-12-22"
+      "symbol": "MCK",
+      "why": "time machine avg R -0.041 <= 0.000",
+      "date": "2026-12-23"
     },
     {
       "symbol": "UL",
-      "why": "time machine avg R -0.012 <= 0.000",
-      "date": "2026-12-22"
+      "why": "risk BLOCK: position: UL would be $3,733.50, 77.8% of the $4,798.26 account, over your 75% cap",
+      "date": "2026-12-23"
+    },
+    {
+      "symbol": "WELL",
+      "why": "risk BLOCK: position: WELL would be $3,648.26, 76.0% of the $4,798.26 account, over your 75% cap",
+      "date": "2026-12-23"
+    },
+    {
+      "symbol": "AMD",
+      "why": "back under the range high",
+      "date": "2026-12-23"
+    },
+    {
+      "symbol": "ASML",
+      "why": "back under the range high",
+      "date": "2026-12-23"
+    },
+    {
+      "symbol": "GE",
+      "why": "back under the range high",
+      "date": "2026-12-23"
+    },
+    {
+      "symbol": "EQIX",
+      "why": "time machine avg R -0.037 <= 0.000",
+      "date": "2026-12-23"
+    },
+    {
+      "symbol": "FTNT",
+      "why": "back under the range high",
+      "date": "2026-12-23"
+    },
+    {
+      "symbol": "CEG",
+      "why": "back under the range high",
+      "date": "2026-12-23"
     }
   ]
 }
