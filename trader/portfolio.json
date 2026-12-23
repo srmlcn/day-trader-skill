@@ -1,17 +1,4 @@
 {
-  "cash": 4228.15,
-  "positions": [
-    {
-      "ticker": "CAH",
-      "shares": 2.0,
-      "lots": [
-        {
-          "id": "CAH-1",
-          "date": "2026-12-23",
-          "shares": 2.0,
-          "cost": 556.44
-        }
-      ]
-    }
-  ]
+  "cash": 4786.35,
+  "positions": []
 }

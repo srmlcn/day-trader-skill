@@ -3085,6 +3085,16 @@
       "qty": "1",
       "price": 184.68,
       "plain": "SELL 1 PM at 184.68"
+    },
+    {
+      "at": "2026-12-23T15:50:00-05:00",
+      "date": "2026-12-23",
+      "status": "filled",
+      "symbol": "CAH",
+      "side": "sell",
+      "qty": "2",
+      "price": 279.1,
+      "plain": "SELL 2 CAH at 279.10"
     }
   ]
 }

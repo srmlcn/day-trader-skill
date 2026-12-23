@@ -1,33 +1,5 @@
 {
-  "positions": [
-    {
-      "id": "2026-12-23-CAH",
-      "symbol": "CAH",
-      "date": "2026-12-23",
-      "qty": 2,
-      "fill": 278.22,
-      "ref": 278.08,
-      "fill_ts": 1798039200,
-      "fill_time": "10:20 AM",
-      "stop": 277.06,
-      "target": 279.1,
-      "risk_per_share": 1.02,
-      "max_loss": 2.04,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 277.75,
-        "low": 276.38,
-        "minutes": 15
-      },
-      "chase_pct": 0.119,
-      "timemachine": {
-        "avg_R": 0.06,
-        "p_target": 0.5298,
-        "p_stop": 0.4701,
-        "verdict": "Close to a coin flip: target first 53.0 % vs stop first 47.0 %."
-      }
-    }
-  ],
+  "positions": [],
   "closed": [
     {
       "id": "2026-11-11-TLN",
@@ -2748,6 +2720,38 @@
       "exit_time": "11:25 AM",
       "pnl": 0.53,
       "R": 0.855
+    },
+    {
+      "id": "2026-12-23-CAH",
+      "symbol": "CAH",
+      "date": "2026-12-23",
+      "qty": 2,
+      "fill": 278.22,
+      "ref": 278.08,
+      "fill_ts": 1798039200,
+      "fill_time": "10:20 AM",
+      "stop": 277.06,
+      "target": 279.1,
+      "risk_per_share": 1.02,
+      "max_loss": 2.04,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 277.75,
+        "low": 276.38,
+        "minutes": 15
+      },
+      "chase_pct": 0.119,
+      "timemachine": {
+        "avg_R": 0.06,
+        "p_target": 0.5298,
+        "p_stop": 0.4701,
+        "verdict": "Close to a coin flip: target first 53.0 % vs stop first 47.0 %."
+      },
+      "exit": 279.1,
+      "exit_reason": "target",
+      "exit_time": "3:50 PM",
+      "pnl": 1.76,
+      "R": 0.863
     }
   ],
   "skipped": [
