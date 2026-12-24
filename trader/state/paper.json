@@ -1,5 +1,60 @@
 {
-  "positions": [],
+  "positions": [
+    {
+      "id": "2026-12-24-LNG",
+      "symbol": "LNG",
+      "date": "2026-12-24",
+      "qty": 11,
+      "fill": 314.06,
+      "ref": 313.9,
+      "fill_ts": 1798125600,
+      "fill_time": "10:20 AM",
+      "stop": 311.31,
+      "target": 316.49,
+      "risk_per_share": 2.59,
+      "max_loss": 28.49,
+      "flat_by": "12:55",
+      "opening_range": {
+        "high": 313.0,
+        "low": 309.62,
+        "minutes": 15
+      },
+      "chase_pct": 0.288,
+      "timemachine": {
+        "avg_R": 0.04,
+        "p_target": 0.3485,
+        "p_stop": 0.3258,
+        "verdict": "Close to a coin flip: target first 34.8 % vs stop first 32.6 %."
+      }
+    },
+    {
+      "id": "2026-12-24-KMB",
+      "symbol": "KMB",
+      "date": "2026-12-24",
+      "qty": 8,
+      "fill": 102.41,
+      "ref": 102.36,
+      "fill_ts": 1798125600,
+      "fill_time": "10:20 AM",
+      "stop": 101.77,
+      "target": 102.95,
+      "risk_per_share": 0.59,
+      "max_loss": 4.72,
+      "flat_by": "12:55",
+      "opening_range": {
+        "high": 102.06,
+        "low": 101.49,
+        "minutes": 15
+      },
+      "chase_pct": 0.294,
+      "timemachine": {
+        "avg_R": 0.117,
+        "p_target": 0.4876,
+        "p_stop": 0.3708,
+        "verdict": "Leans toward the target: target first 48.8 % vs stop first 37.1 %."
+      }
+    }
+  ],
   "closed": [
     {
       "id": "2026-11-11-TLN",
@@ -2756,49 +2811,54 @@
   ],
   "skipped": [
     {
-      "symbol": "MCK",
-      "why": "time machine avg R -0.041 <= 0.000",
-      "date": "2026-12-23"
+      "symbol": "PFE",
+      "why": "time machine avg R -0.123 <= 0.000",
+      "date": "2026-12-24"
     },
     {
-      "symbol": "UL",
-      "why": "risk BLOCK: position: UL would be $3,733.50, 77.8% of the $4,798.26 account, over your 75% cap",
-      "date": "2026-12-23"
+      "symbol": "INSM",
+      "why": "time machine avg R -0.411 <= 0.000",
+      "date": "2026-12-24"
     },
     {
-      "symbol": "WELL",
-      "why": "risk BLOCK: position: WELL would be $3,648.26, 76.0% of the $4,798.26 account, over your 75% cap",
-      "date": "2026-12-23"
+      "symbol": "NET",
+      "why": "time machine avg R -0.086 <= 0.000",
+      "date": "2026-12-24"
     },
     {
-      "symbol": "AMD",
+      "symbol": "BSX",
+      "why": "time machine avg R -0.025 <= 0.000",
+      "date": "2026-12-24"
+    },
+    {
+      "symbol": "ABT",
+      "why": "risk BLOCK: position: ABT would be $3,653.64, 76.3% of the $4,786.35 account, over your 75% cap",
+      "date": "2026-12-24"
+    },
+    {
+      "symbol": "REGN",
+      "why": "time machine avg R -0.055 <= 0.000",
+      "date": "2026-12-24"
+    },
+    {
+      "symbol": "EMR",
       "why": "back under the range high",
-      "date": "2026-12-23"
+      "date": "2026-12-24"
     },
     {
-      "symbol": "ASML",
+      "symbol": "JD",
       "why": "back under the range high",
-      "date": "2026-12-23"
+      "date": "2026-12-24"
     },
     {
-      "symbol": "GE",
+      "symbol": "VST",
       "why": "back under the range high",
-      "date": "2026-12-23"
+      "date": "2026-12-24"
     },
     {
-      "symbol": "EQIX",
-      "why": "time machine avg R -0.037 <= 0.000",
-      "date": "2026-12-23"
-    },
-    {
-      "symbol": "FTNT",
+      "symbol": "BLK",
       "why": "back under the range high",
-      "date": "2026-12-23"
-    },
-    {
-      "symbol": "CEG",
-      "why": "back under the range high",
-      "date": "2026-12-23"
+      "date": "2026-12-24"
     }
   ]
 }

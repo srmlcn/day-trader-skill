@@ -1,4 +1,29 @@
 {
-  "cash": 4786.35,
-  "positions": []
+  "cash": 512.41,
+  "positions": [
+    {
+      "ticker": "LNG",
+      "shares": 11.0,
+      "lots": [
+        {
+          "id": "LNG-1",
+          "date": "2026-12-24",
+          "shares": 11.0,
+          "cost": 3454.66
+        }
+      ]
+    },
+    {
+      "ticker": "KMB",
+      "shares": 8.0,
+      "lots": [
+        {
+          "id": "KMB-1",
+          "date": "2026-12-24",
+          "shares": 8.0,
+          "cost": 819.28
+        }
+      ]
+    }
+  ]
 }

@@ -3095,6 +3095,58 @@
       "qty": "2",
       "price": 279.1,
       "plain": "SELL 2 CAH at 279.10"
+    },
+    {
+      "at": "2026-12-24T10:22:36-05:00",
+      "date": "2026-12-24",
+      "index": 1,
+      "fingerprint": "b70cb908affabf7e",
+      "symbol": "LNG",
+      "side": "buy",
+      "plain": "BUY 11 LNG, market, good for today / stop-loss 311.31 / take-profit 316.49 / max loss about $28.49 if the stop fills at 311.31 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "11",
+      "kind": "entry",
+      "max_loss": 28.49,
+      "stop": 311.31,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-24T10:22:36-05:00",
+      "date": "2026-12-24",
+      "status": "filled",
+      "symbol": "LNG",
+      "side": "buy",
+      "qty": "11",
+      "price": 314.06,
+      "plain": "BUY 11 LNG at 314.06"
+    },
+    {
+      "at": "2026-12-24T10:22:36-05:00",
+      "date": "2026-12-24",
+      "index": 1,
+      "fingerprint": "362b2b7f8724b7c5",
+      "symbol": "KMB",
+      "side": "buy",
+      "plain": "BUY 8 KMB, market, good for today / stop-loss 101.77 / take-profit 102.95 / max loss about $4.72 if the stop fills at 101.77 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "8",
+      "kind": "entry",
+      "max_loss": 4.72,
+      "stop": 101.77,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-24T10:22:36-05:00",
+      "date": "2026-12-24",
+      "status": "filled",
+      "symbol": "KMB",
+      "side": "buy",
+      "qty": "8",
+      "price": 102.41,
+      "plain": "BUY 8 KMB at 102.41"
     }
   ]
 }
