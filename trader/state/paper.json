@@ -2811,63 +2811,63 @@
   ],
   "skipped": [
     {
-      "symbol": "PG",
-      "why": "time machine avg R -0.140 <= 0.000",
+      "symbol": "SPOT",
+      "why": "time machine avg R -0.070 <= 0.000",
       "date": "2026-12-24"
     },
     {
-      "symbol": "IONQ",
-      "why": "time machine avg R -0.005 <= 0.000",
-      "date": "2026-12-24"
-    },
-    {
-      "symbol": "NFLX",
-      "why": "budget: one share of NFLX costs $65.71, more than your cash limit (cash $512.41 in trader/portfolio.json minus the $500 buffer = $12.41 / 65.71). No order.",
-      "date": "2026-12-24"
-    },
-    {
-      "symbol": "CMCSA",
-      "why": "time machine avg R -0.011 <= 0.000",
-      "date": "2026-12-24"
-    },
-    {
-      "symbol": "DAL",
-      "why": "time machine avg R -0.005 <= 0.000",
-      "date": "2026-12-24"
-    },
-    {
-      "symbol": "BKNG",
+      "symbol": "AVGO",
       "why": "back under the range high",
       "date": "2026-12-24"
     },
     {
-      "symbol": "CRS",
-      "why": "budget: one share of CRS costs $330.90, more than your cash limit (cash $512.41 in trader/portfolio.json minus the $500 buffer = $12.41 / 330.90). No order.",
-      "date": "2026-12-24"
-    },
-    {
-      "symbol": "ANT",
-      "why": "budget: one share of ANT costs $161.41, more than your cash limit (cash $512.41 in trader/portfolio.json minus the $500 buffer = $12.41 / 161.41). No order.",
-      "date": "2026-12-24"
-    },
-    {
-      "symbol": "SYK",
-      "why": "budget: one share of SYK costs $298.37, more than your cash limit (cash $512.41 in trader/portfolio.json minus the $500 buffer = $12.41 / 298.37). No order.",
-      "date": "2026-12-24"
-    },
-    {
-      "symbol": "NEE",
+      "symbol": "WFC",
       "why": "back under the range high",
       "date": "2026-12-24"
     },
     {
-      "symbol": "MS",
+      "symbol": "CLS",
+      "why": "time machine avg R -0.104 <= 0.000",
+      "date": "2026-12-24"
+    },
+    {
+      "symbol": "SBUX",
       "why": "back under the range high",
       "date": "2026-12-24"
     },
     {
-      "symbol": "SHEL",
+      "symbol": "MCO",
+      "why": "time machine avg R -0.034 <= 0.000",
+      "date": "2026-12-24"
+    },
+    {
+      "symbol": "MRK",
+      "why": "budget: one share of MRK costs $138.66, more than your cash limit (cash $512.41 in trader/portfolio.json minus the $500 buffer = $12.41 / 138.66). No order.",
+      "date": "2026-12-24"
+    },
+    {
+      "symbol": "DKS",
       "why": "back under the range high",
+      "date": "2026-12-24"
+    },
+    {
+      "symbol": "PH",
+      "why": "back under the range high",
+      "date": "2026-12-24"
+    },
+    {
+      "symbol": "NOW",
+      "why": "time machine avg R -0.110 <= 0.000",
+      "date": "2026-12-24"
+    },
+    {
+      "symbol": "PPL",
+      "why": "budget: one share of PPL costs $33.38, more than your cash limit (cash $512.41 in trader/portfolio.json minus the $500 buffer = $12.41 / 33.38). No order.",
+      "date": "2026-12-24"
+    },
+    {
+      "symbol": "TT",
+      "why": "time machine avg R -0.004 <= 0.000",
       "date": "2026-12-24"
     }
   ]
