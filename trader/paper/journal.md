@@ -174,3 +174,5 @@
 - 2026-12-23 3:50 PM  SELL 2 CAH @ 279.10  target  P&L $+1.76  +0.86R
 - 2026-12-24 10:20 AM  BUY 11 LNG @ 314.06  stop 311.31  target 316.49  max loss $28.49  (time machine avg R 0.040)
 - 2026-12-24 10:20 AM  BUY 8 KMB @ 102.41  stop 101.77  target 102.95  max loss $4.72  (time machine avg R 0.117)
+- 2026-12-24 1:00 PM  SELL 11 LNG @ 314.60  flat  P&L $+5.94  +0.21R
+- 2026-12-24 12:50 PM  SELL 8 KMB @ 102.95  target  P&L $+4.32  +0.92R

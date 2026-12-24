@@ -3147,6 +3147,26 @@
       "qty": "8",
       "price": 102.41,
       "plain": "BUY 8 KMB at 102.41"
+    },
+    {
+      "at": "2026-12-24T13:00:00-05:00",
+      "date": "2026-12-24",
+      "status": "filled",
+      "symbol": "LNG",
+      "side": "sell",
+      "qty": "11",
+      "price": 314.6,
+      "plain": "SELL 11 LNG at 314.60"
+    },
+    {
+      "at": "2026-12-24T12:50:00-05:00",
+      "date": "2026-12-24",
+      "status": "filled",
+      "symbol": "KMB",
+      "side": "sell",
+      "qty": "8",
+      "price": 102.95,
+      "plain": "SELL 8 KMB at 102.95"
     }
   ]
 }

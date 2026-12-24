@@ -1,60 +1,5 @@
 {
-  "positions": [
-    {
-      "id": "2026-12-24-LNG",
-      "symbol": "LNG",
-      "date": "2026-12-24",
-      "qty": 11,
-      "fill": 314.06,
-      "ref": 313.9,
-      "fill_ts": 1798125600,
-      "fill_time": "10:20 AM",
-      "stop": 311.31,
-      "target": 316.49,
-      "risk_per_share": 2.59,
-      "max_loss": 28.49,
-      "flat_by": "12:55",
-      "opening_range": {
-        "high": 313.0,
-        "low": 309.62,
-        "minutes": 15
-      },
-      "chase_pct": 0.288,
-      "timemachine": {
-        "avg_R": 0.04,
-        "p_target": 0.3485,
-        "p_stop": 0.3258,
-        "verdict": "Close to a coin flip: target first 34.8 % vs stop first 32.6 %."
-      }
-    },
-    {
-      "id": "2026-12-24-KMB",
-      "symbol": "KMB",
-      "date": "2026-12-24",
-      "qty": 8,
-      "fill": 102.41,
-      "ref": 102.36,
-      "fill_ts": 1798125600,
-      "fill_time": "10:20 AM",
-      "stop": 101.77,
-      "target": 102.95,
-      "risk_per_share": 0.59,
-      "max_loss": 4.72,
-      "flat_by": "12:55",
-      "opening_range": {
-        "high": 102.06,
-        "low": 101.49,
-        "minutes": 15
-      },
-      "chase_pct": 0.294,
-      "timemachine": {
-        "avg_R": 0.117,
-        "p_target": 0.4876,
-        "p_stop": 0.3708,
-        "verdict": "Leans toward the target: target first 48.8 % vs stop first 37.1 %."
-      }
-    }
-  ],
+  "positions": [],
   "closed": [
     {
       "id": "2026-11-11-TLN",
@@ -2807,6 +2752,70 @@
       "exit_time": "3:50 PM",
       "pnl": 1.76,
       "R": 0.863
+    },
+    {
+      "id": "2026-12-24-LNG",
+      "symbol": "LNG",
+      "date": "2026-12-24",
+      "qty": 11,
+      "fill": 314.06,
+      "ref": 313.9,
+      "fill_ts": 1798125600,
+      "fill_time": "10:20 AM",
+      "stop": 311.31,
+      "target": 316.49,
+      "risk_per_share": 2.59,
+      "max_loss": 28.49,
+      "flat_by": "12:55",
+      "opening_range": {
+        "high": 313.0,
+        "low": 309.62,
+        "minutes": 15
+      },
+      "chase_pct": 0.288,
+      "timemachine": {
+        "avg_R": 0.04,
+        "p_target": 0.3485,
+        "p_stop": 0.3258,
+        "verdict": "Close to a coin flip: target first 34.8 % vs stop first 32.6 %."
+      },
+      "exit": 314.6,
+      "exit_reason": "flat",
+      "exit_time": "1:00 PM",
+      "pnl": 5.94,
+      "R": 0.208
+    },
+    {
+      "id": "2026-12-24-KMB",
+      "symbol": "KMB",
+      "date": "2026-12-24",
+      "qty": 8,
+      "fill": 102.41,
+      "ref": 102.36,
+      "fill_ts": 1798125600,
+      "fill_time": "10:20 AM",
+      "stop": 101.77,
+      "target": 102.95,
+      "risk_per_share": 0.59,
+      "max_loss": 4.72,
+      "flat_by": "12:55",
+      "opening_range": {
+        "high": 102.06,
+        "low": 101.49,
+        "minutes": 15
+      },
+      "chase_pct": 0.294,
+      "timemachine": {
+        "avg_R": 0.117,
+        "p_target": 0.4876,
+        "p_stop": 0.3708,
+        "verdict": "Leans toward the target: target first 48.8 % vs stop first 37.1 %."
+      },
+      "exit": 102.95,
+      "exit_reason": "target",
+      "exit_time": "12:50 PM",
+      "pnl": 4.32,
+      "R": 0.915
     }
   ],
   "skipped": [
