@@ -3255,6 +3255,26 @@
       "qty": "7",
       "price": 497.44,
       "plain": "SELL 7 APP at 497.44"
+    },
+    {
+      "at": "2026-12-28T15:00:00-05:00",
+      "date": "2026-12-28",
+      "status": "filled",
+      "symbol": "CHTR",
+      "side": "sell",
+      "qty": "4",
+      "price": 184.22,
+      "plain": "SELL 4 CHTR at 184.22"
+    },
+    {
+      "at": "2026-12-28T15:55:00-05:00",
+      "date": "2026-12-28",
+      "status": "filled",
+      "symbol": "S",
+      "side": "sell",
+      "qty": "1",
+      "price": 34.82,
+      "plain": "SELL 1 S at 34.82"
     }
   ]
 }

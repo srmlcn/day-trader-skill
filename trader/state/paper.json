@@ -1,60 +1,5 @@
 {
-  "positions": [
-    {
-      "id": "2026-12-28-CHTR",
-      "symbol": "CHTR",
-      "date": "2026-12-28",
-      "qty": 4,
-      "fill": 185.9,
-      "ref": 185.81,
-      "fill_ts": 1798471200,
-      "fill_time": "10:20 AM",
-      "stop": 184.22,
-      "target": 187.4,
-      "risk_per_share": 1.59,
-      "max_loss": 6.36,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 185.38,
-        "low": 183.06,
-        "minutes": 15
-      },
-      "chase_pct": 0.232,
-      "timemachine": {
-        "avg_R": 0.11,
-        "p_target": 0.555,
-        "p_stop": 0.4449,
-        "verdict": "Leans toward the target: target first 55.5 % vs stop first 44.5 %."
-      }
-    },
-    {
-      "id": "2026-12-28-S",
-      "symbol": "S",
-      "date": "2026-12-28",
-      "qty": 1,
-      "fill": 34.79,
-      "ref": 34.77,
-      "fill_ts": 1798471200,
-      "fill_time": "10:20 AM",
-      "stop": 34.27,
-      "target": 35.27,
-      "risk_per_share": 0.5,
-      "max_loss": 0.5,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 34.68,
-        "low": 33.87,
-        "minutes": 15
-      },
-      "chase_pct": 0.26,
-      "timemachine": {
-        "avg_R": 0.048,
-        "p_target": 0.4982,
-        "p_stop": 0.4488,
-        "verdict": "Close to a coin flip: target first 49.8 % vs stop first 44.9 %."
-      }
-    }
-  ],
+  "positions": [],
   "closed": [
     {
       "id": "2026-11-11-TLN",
@@ -2903,6 +2848,70 @@
       "exit_time": "12:30 PM",
       "pnl": -33.67,
       "R": -1.055
+    },
+    {
+      "id": "2026-12-28-CHTR",
+      "symbol": "CHTR",
+      "date": "2026-12-28",
+      "qty": 4,
+      "fill": 185.9,
+      "ref": 185.81,
+      "fill_ts": 1798471200,
+      "fill_time": "10:20 AM",
+      "stop": 184.22,
+      "target": 187.4,
+      "risk_per_share": 1.59,
+      "max_loss": 6.36,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 185.38,
+        "low": 183.06,
+        "minutes": 15
+      },
+      "chase_pct": 0.232,
+      "timemachine": {
+        "avg_R": 0.11,
+        "p_target": 0.555,
+        "p_stop": 0.4449,
+        "verdict": "Leans toward the target: target first 55.5 % vs stop first 44.5 %."
+      },
+      "exit": 184.22,
+      "exit_reason": "stop",
+      "exit_time": "3:00 PM",
+      "pnl": -6.72,
+      "R": -1.057
+    },
+    {
+      "id": "2026-12-28-S",
+      "symbol": "S",
+      "date": "2026-12-28",
+      "qty": 1,
+      "fill": 34.79,
+      "ref": 34.77,
+      "fill_ts": 1798471200,
+      "fill_time": "10:20 AM",
+      "stop": 34.27,
+      "target": 35.27,
+      "risk_per_share": 0.5,
+      "max_loss": 0.5,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 34.68,
+        "low": 33.87,
+        "minutes": 15
+      },
+      "chase_pct": 0.26,
+      "timemachine": {
+        "avg_R": 0.048,
+        "p_target": 0.4982,
+        "p_stop": 0.4488,
+        "verdict": "Close to a coin flip: target first 49.8 % vs stop first 44.9 %."
+      },
+      "exit": 34.82,
+      "exit_reason": "flat",
+      "exit_time": "3:55 PM",
+      "pnl": 0.03,
+      "R": 0.06
     }
   ],
   "skipped": [
