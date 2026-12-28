@@ -1,4 +1,41 @@
 {
-  "cash": 4796.61,
-  "positions": []
+  "cash": 502.47,
+  "positions": [
+    {
+      "ticker": "APP",
+      "shares": 7.0,
+      "lots": [
+        {
+          "id": "APP-1",
+          "date": "2026-12-28",
+          "shares": 7.0,
+          "cost": 3515.75
+        }
+      ]
+    },
+    {
+      "ticker": "CHTR",
+      "shares": 4.0,
+      "lots": [
+        {
+          "id": "CHTR-1",
+          "date": "2026-12-28",
+          "shares": 4.0,
+          "cost": 743.6
+        }
+      ]
+    },
+    {
+      "ticker": "S",
+      "shares": 1.0,
+      "lots": [
+        {
+          "id": "S-1",
+          "date": "2026-12-28",
+          "shares": 1.0,
+          "cost": 34.79
+        }
+      ]
+    }
+  ]
 }

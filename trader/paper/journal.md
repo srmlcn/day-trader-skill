@@ -176,3 +176,6 @@
 - 2026-12-24 10:20 AM  BUY 8 KMB @ 102.41  stop 101.77  target 102.95  max loss $4.72  (time machine avg R 0.117)
 - 2026-12-24 1:00 PM  SELL 11 LNG @ 314.60  flat  P&L $+5.94  +0.21R
 - 2026-12-24 12:50 PM  SELL 8 KMB @ 102.95  target  P&L $+4.32  +0.92R
+- 2026-12-28 10:20 AM  BUY 7 APP @ 502.25  stop 497.44  target 506.56  max loss $31.92  (time machine avg R 0.007)
+- 2026-12-28 10:20 AM  BUY 4 CHTR @ 185.90  stop 184.22  target 187.40  max loss $6.36  (time machine avg R 0.110)
+- 2026-12-28 10:20 AM  BUY 1 S @ 34.79  stop 34.27  target 35.27  max loss $0.50  (time machine avg R 0.048)

@@ -1,5 +1,87 @@
 {
-  "positions": [],
+  "positions": [
+    {
+      "id": "2026-12-28-APP",
+      "symbol": "APP",
+      "date": "2026-12-28",
+      "qty": 7,
+      "fill": 502.25,
+      "ref": 502.0,
+      "fill_ts": 1798471200,
+      "fill_time": "10:20 AM",
+      "stop": 497.44,
+      "target": 506.56,
+      "risk_per_share": 4.56,
+      "max_loss": 31.92,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 501.91,
+        "low": 492.98,
+        "minutes": 15
+      },
+      "chase_pct": 0.018,
+      "timemachine": {
+        "avg_R": 0.007,
+        "p_target": 0.5032,
+        "p_stop": 0.4962,
+        "verdict": "Close to a coin flip: target first 50.3 % vs stop first 49.6 %."
+      }
+    },
+    {
+      "id": "2026-12-28-CHTR",
+      "symbol": "CHTR",
+      "date": "2026-12-28",
+      "qty": 4,
+      "fill": 185.9,
+      "ref": 185.81,
+      "fill_ts": 1798471200,
+      "fill_time": "10:20 AM",
+      "stop": 184.22,
+      "target": 187.4,
+      "risk_per_share": 1.59,
+      "max_loss": 6.36,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 185.38,
+        "low": 183.06,
+        "minutes": 15
+      },
+      "chase_pct": 0.232,
+      "timemachine": {
+        "avg_R": 0.11,
+        "p_target": 0.555,
+        "p_stop": 0.4449,
+        "verdict": "Leans toward the target: target first 55.5 % vs stop first 44.5 %."
+      }
+    },
+    {
+      "id": "2026-12-28-S",
+      "symbol": "S",
+      "date": "2026-12-28",
+      "qty": 1,
+      "fill": 34.79,
+      "ref": 34.77,
+      "fill_ts": 1798471200,
+      "fill_time": "10:20 AM",
+      "stop": 34.27,
+      "target": 35.27,
+      "risk_per_share": 0.5,
+      "max_loss": 0.5,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 34.68,
+        "low": 33.87,
+        "minutes": 15
+      },
+      "chase_pct": 0.26,
+      "timemachine": {
+        "avg_R": 0.048,
+        "p_target": 0.4982,
+        "p_stop": 0.4488,
+        "verdict": "Close to a coin flip: target first 49.8 % vs stop first 44.9 %."
+      }
+    }
+  ],
   "closed": [
     {
       "id": "2026-11-11-TLN",
@@ -2820,64 +2902,19 @@
   ],
   "skipped": [
     {
-      "symbol": "SPOT",
-      "why": "time machine avg R -0.070 <= 0.000",
-      "date": "2026-12-24"
+      "symbol": "NVO",
+      "why": "risk BLOCK: position: NVO would be $3,742.32, 78.0% of the $4,796.61 account, over your 75% cap",
+      "date": "2026-12-28"
     },
     {
-      "symbol": "AVGO",
-      "why": "back under the range high",
-      "date": "2026-12-24"
+      "symbol": "DASH",
+      "why": "time machine avg R -0.036 <= 0.000",
+      "date": "2026-12-28"
     },
     {
-      "symbol": "WFC",
-      "why": "back under the range high",
-      "date": "2026-12-24"
-    },
-    {
-      "symbol": "CLS",
-      "why": "time machine avg R -0.104 <= 0.000",
-      "date": "2026-12-24"
-    },
-    {
-      "symbol": "SBUX",
-      "why": "back under the range high",
-      "date": "2026-12-24"
-    },
-    {
-      "symbol": "MCO",
-      "why": "time machine avg R -0.034 <= 0.000",
-      "date": "2026-12-24"
-    },
-    {
-      "symbol": "MRK",
-      "why": "budget: one share of MRK costs $138.66, more than your cash limit (cash $512.41 in trader/portfolio.json minus the $500 buffer = $12.41 / 138.66). No order.",
-      "date": "2026-12-24"
-    },
-    {
-      "symbol": "DKS",
-      "why": "back under the range high",
-      "date": "2026-12-24"
-    },
-    {
-      "symbol": "PH",
-      "why": "back under the range high",
-      "date": "2026-12-24"
-    },
-    {
-      "symbol": "NOW",
-      "why": "time machine avg R -0.110 <= 0.000",
-      "date": "2026-12-24"
-    },
-    {
-      "symbol": "PPL",
-      "why": "budget: one share of PPL costs $33.38, more than your cash limit (cash $512.41 in trader/portfolio.json minus the $500 buffer = $12.41 / 33.38). No order.",
-      "date": "2026-12-24"
-    },
-    {
-      "symbol": "TT",
-      "why": "time machine avg R -0.004 <= 0.000",
-      "date": "2026-12-24"
+      "symbol": "TMO",
+      "why": "time machine avg R -0.048 <= 0.000",
+      "date": "2026-12-28"
     }
   ]
 }
