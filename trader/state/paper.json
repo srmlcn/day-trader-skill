@@ -1,33 +1,6 @@
 {
   "positions": [
     {
-      "id": "2026-12-28-APP",
-      "symbol": "APP",
-      "date": "2026-12-28",
-      "qty": 7,
-      "fill": 502.25,
-      "ref": 502.0,
-      "fill_ts": 1798471200,
-      "fill_time": "10:20 AM",
-      "stop": 497.44,
-      "target": 506.56,
-      "risk_per_share": 4.56,
-      "max_loss": 31.92,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 501.91,
-        "low": 492.98,
-        "minutes": 15
-      },
-      "chase_pct": 0.018,
-      "timemachine": {
-        "avg_R": 0.007,
-        "p_target": 0.5032,
-        "p_stop": 0.4962,
-        "verdict": "Close to a coin flip: target first 50.3 % vs stop first 49.6 %."
-      }
-    },
-    {
       "id": "2026-12-28-CHTR",
       "symbol": "CHTR",
       "date": "2026-12-28",
@@ -2898,6 +2871,38 @@
       "exit_time": "12:50 PM",
       "pnl": 4.32,
       "R": 0.915
+    },
+    {
+      "id": "2026-12-28-APP",
+      "symbol": "APP",
+      "date": "2026-12-28",
+      "qty": 7,
+      "fill": 502.25,
+      "ref": 502.0,
+      "fill_ts": 1798471200,
+      "fill_time": "10:20 AM",
+      "stop": 497.44,
+      "target": 506.56,
+      "risk_per_share": 4.56,
+      "max_loss": 31.92,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 501.91,
+        "low": 492.98,
+        "minutes": 15
+      },
+      "chase_pct": 0.018,
+      "timemachine": {
+        "avg_R": 0.007,
+        "p_target": 0.5032,
+        "p_stop": 0.4962,
+        "verdict": "Close to a coin flip: target first 50.3 % vs stop first 49.6 %."
+      },
+      "exit": 497.44,
+      "exit_reason": "stop",
+      "exit_time": "12:30 PM",
+      "pnl": -33.67,
+      "R": -1.055
     }
   ],
   "skipped": [

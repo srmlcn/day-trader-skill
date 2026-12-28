@@ -179,3 +179,4 @@
 - 2026-12-28 10:20 AM  BUY 7 APP @ 502.25  stop 497.44  target 506.56  max loss $31.92  (time machine avg R 0.007)
 - 2026-12-28 10:20 AM  BUY 4 CHTR @ 185.90  stop 184.22  target 187.40  max loss $6.36  (time machine avg R 0.110)
 - 2026-12-28 10:20 AM  BUY 1 S @ 34.79  stop 34.27  target 35.27  max loss $0.50  (time machine avg R 0.048)
+- 2026-12-28 12:30 PM  SELL 7 APP @ 497.44  stop  P&L $-33.67  -1.05R

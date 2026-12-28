@@ -3245,6 +3245,16 @@
       "qty": "1",
       "price": 34.79,
       "plain": "BUY 1 S at 34.79"
+    },
+    {
+      "at": "2026-12-28T12:30:00-05:00",
+      "date": "2026-12-28",
+      "status": "filled",
+      "symbol": "APP",
+      "side": "sell",
+      "qty": "7",
+      "price": 497.44,
+      "plain": "SELL 7 APP at 497.44"
     }
   ]
 }

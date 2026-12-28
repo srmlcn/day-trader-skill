@@ -1,18 +1,6 @@
 {
-  "cash": 502.47,
+  "cash": 3984.55,
   "positions": [
-    {
-      "ticker": "APP",
-      "shares": 7.0,
-      "lots": [
-        {
-          "id": "APP-1",
-          "date": "2026-12-28",
-          "shares": 7.0,
-          "cost": 3515.75
-        }
-      ]
-    },
     {
       "ticker": "CHTR",
       "shares": 4.0,
