@@ -1,29 +1,4 @@
 {
-  "cash": 1469.65,
-  "positions": [
-    {
-      "ticker": "COST",
-      "shares": 3.0,
-      "lots": [
-        {
-          "id": "COST-1",
-          "date": "2026-12-29",
-          "shares": 3.0,
-          "cost": 3165.36
-        }
-      ]
-    },
-    {
-      "ticker": "MDLZ",
-      "shares": 2.0,
-      "lots": [
-        {
-          "id": "MDLZ-1",
-          "date": "2026-12-29",
-          "shares": 2.0,
-          "cost": 128.78
-        }
-      ]
-    }
-  ]
+  "cash": 4769.54,
+  "positions": []
 }

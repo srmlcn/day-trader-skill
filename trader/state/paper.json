@@ -1,60 +1,5 @@
 {
-  "positions": [
-    {
-      "id": "2026-12-29-COST",
-      "symbol": "COST",
-      "date": "2026-12-29",
-      "qty": 3,
-      "fill": 1055.12,
-      "ref": 1054.59,
-      "fill_ts": 1798561200,
-      "fill_time": "11:20 AM",
-      "stop": 1052.13,
-      "target": 1057.05,
-      "risk_per_share": 2.46,
-      "max_loss": 7.38,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 1054.24,
-        "low": 1050.03,
-        "minutes": 15
-      },
-      "chase_pct": 0.033,
-      "timemachine": {
-        "avg_R": 0.051,
-        "p_target": 0.5251,
-        "p_stop": 0.4743,
-        "verdict": "Close to a coin flip: target first 52.5 % vs stop first 47.4 %."
-      }
-    },
-    {
-      "id": "2026-12-29-MDLZ",
-      "symbol": "MDLZ",
-      "date": "2026-12-29",
-      "qty": 2,
-      "fill": 64.39,
-      "ref": 64.36,
-      "fill_ts": 1798564800,
-      "fill_time": "12:20 PM",
-      "stop": 64.12,
-      "target": 64.6,
-      "risk_per_share": 0.24,
-      "max_loss": 0.48,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 64.32,
-        "low": 63.92,
-        "minutes": 15
-      },
-      "chase_pct": 0.062,
-      "timemachine": {
-        "avg_R": 0.006,
-        "p_target": 0.4676,
-        "p_stop": 0.4625,
-        "verdict": "Close to a coin flip: target first 46.8 % vs stop first 46.2 %."
-      }
-    }
-  ],
+  "positions": [],
   "closed": [
     {
       "id": "2026-11-11-TLN",
@@ -2999,6 +2944,70 @@
       "exit_time": "12:35 PM",
       "pnl": 7.54,
       "R": 0.942
+    },
+    {
+      "id": "2026-12-29-COST",
+      "symbol": "COST",
+      "date": "2026-12-29",
+      "qty": 3,
+      "fill": 1055.12,
+      "ref": 1054.59,
+      "fill_ts": 1798561200,
+      "fill_time": "11:20 AM",
+      "stop": 1052.13,
+      "target": 1057.05,
+      "risk_per_share": 2.46,
+      "max_loss": 7.38,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 1054.24,
+        "low": 1050.03,
+        "minutes": 15
+      },
+      "chase_pct": 0.033,
+      "timemachine": {
+        "avg_R": 0.051,
+        "p_target": 0.5251,
+        "p_stop": 0.4743,
+        "verdict": "Close to a coin flip: target first 52.5 % vs stop first 47.4 %."
+      },
+      "exit": 1057.05,
+      "exit_reason": "target",
+      "exit_time": "2:30 PM",
+      "pnl": 5.79,
+      "R": 0.785
+    },
+    {
+      "id": "2026-12-29-MDLZ",
+      "symbol": "MDLZ",
+      "date": "2026-12-29",
+      "qty": 2,
+      "fill": 64.39,
+      "ref": 64.36,
+      "fill_ts": 1798564800,
+      "fill_time": "12:20 PM",
+      "stop": 64.12,
+      "target": 64.6,
+      "risk_per_share": 0.24,
+      "max_loss": 0.48,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 64.32,
+        "low": 63.92,
+        "minutes": 15
+      },
+      "chase_pct": 0.062,
+      "timemachine": {
+        "avg_R": 0.006,
+        "p_target": 0.4676,
+        "p_stop": 0.4625,
+        "verdict": "Close to a coin flip: target first 46.8 % vs stop first 46.2 %."
+      },
+      "exit": 64.37,
+      "exit_reason": "flat",
+      "exit_time": "3:55 PM",
+      "pnl": -0.04,
+      "R": -0.083
     }
   ],
   "skipped": []

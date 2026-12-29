@@ -186,3 +186,5 @@
 - 2026-12-29 11:20 AM  BUY 2 FFIV @ 456.60  stop 452.37  target 460.37  max loss $8.00  (time machine avg R 0.025)
 - 2026-12-29 12:20 PM  BUY 2 MDLZ @ 64.39  stop 64.12  target 64.60  max loss $0.48  (time machine avg R 0.006)
 - 2026-12-29 12:35 PM  SELL 2 FFIV @ 460.37  target  P&L $+7.54  +0.94R
+- 2026-12-29 2:30 PM  SELL 3 COST @ 1057.05  target  P&L $+5.79  +0.79R
+- 2026-12-29 3:55 PM  SELL 2 MDLZ @ 64.37  flat  P&L $-0.04  -0.08R
