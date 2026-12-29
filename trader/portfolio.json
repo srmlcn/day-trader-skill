@@ -1,4 +1,29 @@
 {
-  "cash": 4756.25,
-  "positions": []
+  "cash": 677.69,
+  "positions": [
+    {
+      "ticker": "COST",
+      "shares": 3.0,
+      "lots": [
+        {
+          "id": "COST-1",
+          "date": "2026-12-29",
+          "shares": 3.0,
+          "cost": 3165.36
+        }
+      ]
+    },
+    {
+      "ticker": "FFIV",
+      "shares": 2.0,
+      "lots": [
+        {
+          "id": "FFIV-1",
+          "date": "2026-12-29",
+          "shares": 2.0,
+          "cost": 913.2
+        }
+      ]
+    }
+  ]
 }

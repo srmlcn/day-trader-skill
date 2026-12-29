@@ -182,3 +182,5 @@
 - 2026-12-28 12:30 PM  SELL 7 APP @ 497.44  stop  P&L $-33.67  -1.05R
 - 2026-12-28 3:00 PM  SELL 4 CHTR @ 184.22  stop  P&L $-6.72  -1.06R
 - 2026-12-28 3:55 PM  SELL 1 S @ 34.82  flat  P&L $+0.03  +0.06R
+- 2026-12-29 11:20 AM  BUY 3 COST @ 1055.12  stop 1052.13  target 1057.05  max loss $7.38  (time machine avg R 0.051)
+- 2026-12-29 11:20 AM  BUY 2 FFIV @ 456.60  stop 452.37  target 460.37  max loss $8.00  (time machine avg R 0.025)

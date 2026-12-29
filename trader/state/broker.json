@@ -3275,6 +3275,58 @@
       "qty": "1",
       "price": 34.82,
       "plain": "SELL 1 S at 34.82"
+    },
+    {
+      "at": "2026-12-29T11:22:38-05:00",
+      "date": "2026-12-29",
+      "index": 1,
+      "fingerprint": "b512cbf504bfb599",
+      "symbol": "COST",
+      "side": "buy",
+      "plain": "BUY 3 COST, market, good for today / stop-loss 1052.13 / take-profit 1057.05 / max loss about $7.38 if the stop fills at 1052.13 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "3",
+      "kind": "entry",
+      "max_loss": 7.38,
+      "stop": 1052.13,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-29T11:22:38-05:00",
+      "date": "2026-12-29",
+      "status": "filled",
+      "symbol": "COST",
+      "side": "buy",
+      "qty": "3",
+      "price": 1055.12,
+      "plain": "BUY 3 COST at 1055.12"
+    },
+    {
+      "at": "2026-12-29T11:22:38-05:00",
+      "date": "2026-12-29",
+      "index": 1,
+      "fingerprint": "e7084d4cf4261e2b",
+      "symbol": "FFIV",
+      "side": "buy",
+      "plain": "BUY 2 FFIV, market, good for today / stop-loss 452.37 / take-profit 460.37 / max loss about $8 if the stop fills at 452.37 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "2",
+      "kind": "entry",
+      "max_loss": 8.0,
+      "stop": 452.37,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-29T11:22:38-05:00",
+      "date": "2026-12-29",
+      "status": "filled",
+      "symbol": "FFIV",
+      "side": "buy",
+      "qty": "2",
+      "price": 456.6,
+      "plain": "BUY 2 FFIV at 456.60"
     }
   ]
 }

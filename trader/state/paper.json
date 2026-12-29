@@ -1,5 +1,60 @@
 {
-  "positions": [],
+  "positions": [
+    {
+      "id": "2026-12-29-COST",
+      "symbol": "COST",
+      "date": "2026-12-29",
+      "qty": 3,
+      "fill": 1055.12,
+      "ref": 1054.59,
+      "fill_ts": 1798561200,
+      "fill_time": "11:20 AM",
+      "stop": 1052.13,
+      "target": 1057.05,
+      "risk_per_share": 2.46,
+      "max_loss": 7.38,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 1054.24,
+        "low": 1050.03,
+        "minutes": 15
+      },
+      "chase_pct": 0.033,
+      "timemachine": {
+        "avg_R": 0.051,
+        "p_target": 0.5251,
+        "p_stop": 0.4743,
+        "verdict": "Close to a coin flip: target first 52.5 % vs stop first 47.4 %."
+      }
+    },
+    {
+      "id": "2026-12-29-FFIV",
+      "symbol": "FFIV",
+      "date": "2026-12-29",
+      "qty": 2,
+      "fill": 456.6,
+      "ref": 456.37,
+      "fill_ts": 1798561200,
+      "fill_time": "11:20 AM",
+      "stop": 452.37,
+      "target": 460.37,
+      "risk_per_share": 4.0,
+      "max_loss": 8.0,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 455.68,
+        "low": 449.07,
+        "minutes": 15
+      },
+      "chase_pct": 0.151,
+      "timemachine": {
+        "avg_R": 0.025,
+        "p_target": 0.5035,
+        "p_stop": 0.4789,
+        "verdict": "Close to a coin flip: target first 50.3 % vs stop first 47.9 %."
+      }
+    }
+  ],
   "closed": [
     {
       "id": "2026-11-11-TLN",
@@ -2917,18 +2972,53 @@
   "skipped": [
     {
       "symbol": "NVO",
-      "why": "risk BLOCK: position: NVO would be $3,742.32, 78.0% of the $4,796.61 account, over your 75% cap",
-      "date": "2026-12-28"
+      "why": "time machine avg R -0.066 <= 0.000",
+      "date": "2026-12-29"
     },
     {
-      "symbol": "DASH",
-      "why": "time machine avg R -0.036 <= 0.000",
-      "date": "2026-12-28"
+      "symbol": "TRV",
+      "why": "time machine avg R -0.169 <= 0.000",
+      "date": "2026-12-29"
     },
     {
-      "symbol": "TMO",
-      "why": "time machine avg R -0.048 <= 0.000",
-      "date": "2026-12-28"
+      "symbol": "CRWD",
+      "why": "back under the range high",
+      "date": "2026-12-29"
+    },
+    {
+      "symbol": "LSCC",
+      "why": "back under the range high",
+      "date": "2026-12-29"
+    },
+    {
+      "symbol": "ZS",
+      "why": "back under the range high",
+      "date": "2026-12-29"
+    },
+    {
+      "symbol": "NET",
+      "why": "time machine avg R -0.058 <= 0.000",
+      "date": "2026-12-29"
+    },
+    {
+      "symbol": "VLO",
+      "why": "chase 1.21% over the range high (max 1.00%)",
+      "date": "2026-12-29"
+    },
+    {
+      "symbol": "TENB",
+      "why": "time machine avg R -0.014 <= 0.000",
+      "date": "2026-12-29"
+    },
+    {
+      "symbol": "U",
+      "why": "back under the range high",
+      "date": "2026-12-29"
+    },
+    {
+      "symbol": "PWR",
+      "why": "back under the range high",
+      "date": "2026-12-29"
     }
   ]
 }
