@@ -28,33 +28,6 @@
       }
     },
     {
-      "id": "2026-12-29-FFIV",
-      "symbol": "FFIV",
-      "date": "2026-12-29",
-      "qty": 2,
-      "fill": 456.6,
-      "ref": 456.37,
-      "fill_ts": 1798561200,
-      "fill_time": "11:20 AM",
-      "stop": 452.37,
-      "target": 460.37,
-      "risk_per_share": 4.0,
-      "max_loss": 8.0,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 455.68,
-        "low": 449.07,
-        "minutes": 15
-      },
-      "chase_pct": 0.151,
-      "timemachine": {
-        "avg_R": 0.025,
-        "p_target": 0.5035,
-        "p_stop": 0.4789,
-        "verdict": "Close to a coin flip: target first 50.3 % vs stop first 47.9 %."
-      }
-    },
-    {
       "id": "2026-12-29-MDLZ",
       "symbol": "MDLZ",
       "date": "2026-12-29",
@@ -2994,6 +2967,38 @@
       "exit_time": "3:55 PM",
       "pnl": 0.03,
       "R": 0.06
+    },
+    {
+      "id": "2026-12-29-FFIV",
+      "symbol": "FFIV",
+      "date": "2026-12-29",
+      "qty": 2,
+      "fill": 456.6,
+      "ref": 456.37,
+      "fill_ts": 1798561200,
+      "fill_time": "11:20 AM",
+      "stop": 452.37,
+      "target": 460.37,
+      "risk_per_share": 4.0,
+      "max_loss": 8.0,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 455.68,
+        "low": 449.07,
+        "minutes": 15
+      },
+      "chase_pct": 0.151,
+      "timemachine": {
+        "avg_R": 0.025,
+        "p_target": 0.5035,
+        "p_stop": 0.4789,
+        "verdict": "Close to a coin flip: target first 50.3 % vs stop first 47.9 %."
+      },
+      "exit": 460.37,
+      "exit_reason": "target",
+      "exit_time": "12:35 PM",
+      "pnl": 7.54,
+      "R": 0.942
     }
   ],
   "skipped": []

@@ -3353,6 +3353,16 @@
       "qty": "2",
       "price": 64.39,
       "plain": "BUY 2 MDLZ at 64.39"
+    },
+    {
+      "at": "2026-12-29T12:35:00-05:00",
+      "date": "2026-12-29",
+      "status": "filled",
+      "symbol": "FFIV",
+      "side": "sell",
+      "qty": "2",
+      "price": 460.37,
+      "plain": "SELL 2 FFIV at 460.37"
     }
   ]
 }
