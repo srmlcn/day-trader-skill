@@ -53,6 +53,33 @@
         "p_stop": 0.4789,
         "verdict": "Close to a coin flip: target first 50.3 % vs stop first 47.9 %."
       }
+    },
+    {
+      "id": "2026-12-29-MDLZ",
+      "symbol": "MDLZ",
+      "date": "2026-12-29",
+      "qty": 2,
+      "fill": 64.39,
+      "ref": 64.36,
+      "fill_ts": 1798564800,
+      "fill_time": "12:20 PM",
+      "stop": 64.12,
+      "target": 64.6,
+      "risk_per_share": 0.24,
+      "max_loss": 0.48,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 64.32,
+        "low": 63.92,
+        "minutes": 15
+      },
+      "chase_pct": 0.062,
+      "timemachine": {
+        "avg_R": 0.006,
+        "p_target": 0.4676,
+        "p_stop": 0.4625,
+        "verdict": "Close to a coin flip: target first 46.8 % vs stop first 46.2 %."
+      }
     }
   ],
   "closed": [
@@ -2969,56 +2996,5 @@
       "R": 0.06
     }
   ],
-  "skipped": [
-    {
-      "symbol": "NVO",
-      "why": "time machine avg R -0.066 <= 0.000",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "TRV",
-      "why": "time machine avg R -0.169 <= 0.000",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "CRWD",
-      "why": "back under the range high",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "LSCC",
-      "why": "back under the range high",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "ZS",
-      "why": "back under the range high",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "NET",
-      "why": "time machine avg R -0.058 <= 0.000",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "VLO",
-      "why": "chase 1.21% over the range high (max 1.00%)",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "TENB",
-      "why": "time machine avg R -0.014 <= 0.000",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "U",
-      "why": "back under the range high",
-      "date": "2026-12-29"
-    },
-    {
-      "symbol": "PWR",
-      "why": "back under the range high",
-      "date": "2026-12-29"
-    }
-  ]
+  "skipped": []
 }

@@ -3327,6 +3327,32 @@
       "qty": "2",
       "price": 456.6,
       "plain": "BUY 2 FFIV at 456.60"
+    },
+    {
+      "at": "2026-12-29T12:22:37-05:00",
+      "date": "2026-12-29",
+      "index": 1,
+      "fingerprint": "49e9c6770d6963e9",
+      "symbol": "MDLZ",
+      "side": "buy",
+      "plain": "BUY 2 MDLZ, market, good for today / stop-loss 64.12 / take-profit 64.60 / max loss about $0.48 if the stop fills at 64.12 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "2",
+      "kind": "entry",
+      "max_loss": 0.48,
+      "stop": 64.12,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-29T12:22:37-05:00",
+      "date": "2026-12-29",
+      "status": "filled",
+      "symbol": "MDLZ",
+      "side": "buy",
+      "qty": "2",
+      "price": 64.39,
+      "plain": "BUY 2 MDLZ at 64.39"
     }
   ]
 }
