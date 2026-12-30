@@ -1,60 +1,5 @@
 {
-  "positions": [
-    {
-      "id": "2026-12-30-YOU",
-      "symbol": "YOU",
-      "date": "2026-12-30",
-      "qty": 40,
-      "fill": 61.79,
-      "ref": 61.76,
-      "fill_ts": 1798644000,
-      "fill_time": "10:20 AM",
-      "stop": 60.54,
-      "target": 62.98,
-      "risk_per_share": 1.22,
-      "max_loss": 48.8,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 61.7,
-        "low": 59.39,
-        "minutes": 15
-      },
-      "chase_pct": 0.097,
-      "timemachine": {
-        "avg_R": 0.013,
-        "p_target": 0.4038,
-        "p_stop": 0.3917,
-        "verdict": "Close to a coin flip: target first 40.4 % vs stop first 39.2 %."
-      }
-    },
-    {
-      "id": "2026-12-30-SBUX",
-      "symbol": "SBUX",
-      "date": "2026-12-30",
-      "qty": 16,
-      "fill": 108.52,
-      "ref": 108.47,
-      "fill_ts": 1798644000,
-      "fill_time": "10:20 AM",
-      "stop": 107.79,
-      "target": 109.15,
-      "risk_per_share": 0.68,
-      "max_loss": 10.88,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 108.28,
-        "low": 107.3,
-        "minutes": 15
-      },
-      "chase_pct": 0.175,
-      "timemachine": {
-        "avg_R": 0.02,
-        "p_target": 0.4991,
-        "p_stop": 0.4801,
-        "verdict": "Close to a coin flip: target first 49.9 % vs stop first 48.0 %."
-      }
-    }
-  ],
+  "positions": [],
   "closed": [
     {
       "id": "2026-11-11-TLN",
@@ -3063,57 +3008,131 @@
       "exit_time": "3:55 PM",
       "pnl": -0.04,
       "R": -0.083
+    },
+    {
+      "id": "2026-12-30-YOU",
+      "symbol": "YOU",
+      "date": "2026-12-30",
+      "qty": 40,
+      "fill": 61.79,
+      "ref": 61.76,
+      "fill_ts": 1798644000,
+      "fill_time": "10:20 AM",
+      "stop": 60.54,
+      "target": 62.98,
+      "risk_per_share": 1.22,
+      "max_loss": 48.8,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 61.7,
+        "low": 59.39,
+        "minutes": 15
+      },
+      "chase_pct": 0.097,
+      "timemachine": {
+        "avg_R": 0.013,
+        "p_target": 0.4038,
+        "p_stop": 0.3917,
+        "verdict": "Close to a coin flip: target first 40.4 % vs stop first 39.2 %."
+      },
+      "exit": 60.54,
+      "exit_reason": "stop",
+      "exit_time": "11:25 AM",
+      "pnl": -50.0,
+      "R": -1.025
+    },
+    {
+      "id": "2026-12-30-SBUX",
+      "symbol": "SBUX",
+      "date": "2026-12-30",
+      "qty": 16,
+      "fill": 108.52,
+      "ref": 108.47,
+      "fill_ts": 1798644000,
+      "fill_time": "10:20 AM",
+      "stop": 107.79,
+      "target": 109.15,
+      "risk_per_share": 0.68,
+      "max_loss": 10.88,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 108.28,
+        "low": 107.3,
+        "minutes": 15
+      },
+      "chase_pct": 0.175,
+      "timemachine": {
+        "avg_R": 0.02,
+        "p_target": 0.4991,
+        "p_stop": 0.4801,
+        "verdict": "Close to a coin flip: target first 49.9 % vs stop first 48.0 %."
+      },
+      "exit": 107.79,
+      "exit_reason": "stop",
+      "exit_time": "12:15 PM",
+      "pnl": -11.68,
+      "R": -1.074
     }
   ],
   "skipped": [
     {
-      "symbol": "MPC",
-      "why": "time machine avg R -0.072 <= 0.000",
-      "date": "2026-12-30"
-    },
-    {
-      "symbol": "ACN",
-      "why": "risk BLOCK: position: ACN would be $3,708.16, 77.7% of the $4,769.54 account, over your 75% cap",
-      "date": "2026-12-30"
-    },
-    {
-      "symbol": "BP",
-      "why": "time machine avg R -0.148 <= 0.000",
-      "date": "2026-12-30"
-    },
-    {
-      "symbol": "MAR",
-      "why": "risk BLOCK: position: MAR would be $3,689.28, 77.4% of the $4,769.54 account, over your 75% cap",
-      "date": "2026-12-30"
-    },
-    {
-      "symbol": "SHEL",
-      "why": "time machine avg R -0.179 <= 0.000",
-      "date": "2026-12-30"
-    },
-    {
-      "symbol": "NTRA",
-      "why": "time machine avg R -0.013 <= 0.000",
-      "date": "2026-12-30"
-    },
-    {
-      "symbol": "XOM",
-      "why": "time machine avg R -0.167 <= 0.000",
-      "date": "2026-12-30"
-    },
-    {
-      "symbol": "NCLH",
-      "why": "risk BLOCK: position: NCLH would be $3,746.04, 78.5% of the $4,769.54 account, over your 75% cap",
-      "date": "2026-12-30"
-    },
-    {
-      "symbol": "TXRH",
+      "symbol": "OKTA",
       "why": "back under the range high",
       "date": "2026-12-30"
     },
     {
-      "symbol": "ENB",
-      "why": "time machine avg R -0.010 <= 0.000",
+      "symbol": "BTI",
+      "why": "back under the range midpoint",
+      "date": "2026-12-30"
+    },
+    {
+      "symbol": "FRO",
+      "why": "back under the range high",
+      "date": "2026-12-30"
+    },
+    {
+      "symbol": "NTSK",
+      "why": "chase 1.10% over the range high (max 1.00%)",
+      "date": "2026-12-30"
+    },
+    {
+      "symbol": "CHKP",
+      "why": "risk BLOCK: position: CHKP would be $3,740.15, 79.4% of the $4,707.86 account, over your 75% cap",
+      "date": "2026-12-30"
+    },
+    {
+      "symbol": "MPC",
+      "why": "back under the range high",
+      "date": "2026-12-30"
+    },
+    {
+      "symbol": "APP",
+      "why": "back under the range midpoint",
+      "date": "2026-12-30"
+    },
+    {
+      "symbol": "XYZ",
+      "why": "back under the range midpoint",
+      "date": "2026-12-30"
+    },
+    {
+      "symbol": "TOST",
+      "why": "time machine avg R -0.153 <= 0.000",
+      "date": "2026-12-30"
+    },
+    {
+      "symbol": "AMZN",
+      "why": "back under the range midpoint",
+      "date": "2026-12-30"
+    },
+    {
+      "symbol": "ACN",
+      "why": "back under the range high",
+      "date": "2026-12-30"
+    },
+    {
+      "symbol": "BP",
+      "why": "back under the range high",
       "date": "2026-12-30"
     }
   ]

@@ -1,29 +1,4 @@
 {
-  "cash": 561.62,
-  "positions": [
-    {
-      "ticker": "YOU",
-      "shares": 40.0,
-      "lots": [
-        {
-          "id": "YOU-1",
-          "date": "2026-12-30",
-          "shares": 40.0,
-          "cost": 2471.6
-        }
-      ]
-    },
-    {
-      "ticker": "SBUX",
-      "shares": 16.0,
-      "lots": [
-        {
-          "id": "SBUX-1",
-          "date": "2026-12-30",
-          "shares": 16.0,
-          "cost": 1736.32
-        }
-      ]
-    }
-  ]
+  "cash": 4707.86,
+  "positions": []
 }

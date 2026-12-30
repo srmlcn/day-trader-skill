@@ -190,3 +190,5 @@
 - 2026-12-29 3:55 PM  SELL 2 MDLZ @ 64.37  flat  P&L $-0.04  -0.08R
 - 2026-12-30 10:20 AM  BUY 40 YOU @ 61.79  stop 60.54  target 62.98  max loss $48.80  (time machine avg R 0.013)
 - 2026-12-30 10:20 AM  BUY 16 SBUX @ 108.52  stop 107.79  target 109.15  max loss $10.88  (time machine avg R 0.020)
+- 2026-12-30 11:25 AM  SELL 40 YOU @ 60.54  stop  P&L $-50.00  -1.02R
+- 2026-12-30 12:15 PM  SELL 16 SBUX @ 107.79  stop  P&L $-11.68  -1.07R
