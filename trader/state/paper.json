@@ -1,33 +1,5 @@
 {
-  "positions": [
-    {
-      "id": "2026-12-30-NTSK",
-      "symbol": "NTSK",
-      "date": "2026-12-30",
-      "qty": 33,
-      "fill": 44.73,
-      "ref": 44.71,
-      "fill_ts": 1798658400,
-      "fill_time": "2:20 PM",
-      "stop": 43.21,
-      "target": 46.21,
-      "risk_per_share": 1.5,
-      "max_loss": 49.5,
-      "flat_by": "15:55",
-      "opening_range": {
-        "high": 44.37,
-        "low": 42.05,
-        "minutes": 15
-      },
-      "chase_pct": 0.766,
-      "timemachine": {
-        "avg_R": 0.098,
-        "p_target": 0.0442,
-        "p_stop": 0.0147,
-        "verdict": "Strongly toward the target: target first 4.4 % vs stop first 1.5 %."
-      }
-    }
-  ],
+  "positions": [],
   "closed": [
     {
       "id": "2026-11-11-TLN",
@@ -3100,6 +3072,38 @@
       "exit_time": "12:15 PM",
       "pnl": -11.68,
       "R": -1.074
+    },
+    {
+      "id": "2026-12-30-NTSK",
+      "symbol": "NTSK",
+      "date": "2026-12-30",
+      "qty": 33,
+      "fill": 44.73,
+      "ref": 44.71,
+      "fill_ts": 1798658400,
+      "fill_time": "2:20 PM",
+      "stop": 43.21,
+      "target": 46.21,
+      "risk_per_share": 1.5,
+      "max_loss": 49.5,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 44.37,
+        "low": 42.05,
+        "minutes": 15
+      },
+      "chase_pct": 0.766,
+      "timemachine": {
+        "avg_R": 0.098,
+        "p_target": 0.0442,
+        "p_stop": 0.0147,
+        "verdict": "Strongly toward the target: target first 4.4 % vs stop first 1.5 %."
+      },
+      "exit": 44.91,
+      "exit_reason": "flat",
+      "exit_time": "3:55 PM",
+      "pnl": 5.94,
+      "R": 0.12
     }
   ],
   "skipped": [

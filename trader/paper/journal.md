@@ -193,3 +193,4 @@
 - 2026-12-30 11:25 AM  SELL 40 YOU @ 60.54  stop  P&L $-50.00  -1.02R
 - 2026-12-30 12:15 PM  SELL 16 SBUX @ 107.79  stop  P&L $-11.68  -1.07R
 - 2026-12-30 2:20 PM  BUY 33 NTSK @ 44.73  stop 43.21  target 46.21  max loss $49.50  (time machine avg R 0.098)
+- 2026-12-30 3:55 PM  SELL 33 NTSK @ 44.91  flat  P&L $+5.94  +0.12R
