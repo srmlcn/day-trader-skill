@@ -3455,6 +3455,32 @@
       "qty": "16",
       "price": 107.79,
       "plain": "SELL 16 SBUX at 107.79"
+    },
+    {
+      "at": "2026-12-30T14:22:37-05:00",
+      "date": "2026-12-30",
+      "index": 1,
+      "fingerprint": "c052ef0660280d33",
+      "symbol": "NTSK",
+      "side": "buy",
+      "plain": "BUY 33 NTSK, market, good for today / stop-loss 43.21 / take-profit 46.21 / max loss about $49.50 if the stop fills at 43.21 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "33",
+      "kind": "entry",
+      "max_loss": 49.5,
+      "stop": 43.21,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-30T14:22:37-05:00",
+      "date": "2026-12-30",
+      "status": "filled",
+      "symbol": "NTSK",
+      "side": "buy",
+      "qty": "33",
+      "price": 44.73,
+      "plain": "BUY 33 NTSK at 44.73"
     }
   ]
 }

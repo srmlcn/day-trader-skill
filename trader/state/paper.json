@@ -1,5 +1,33 @@
 {
-  "positions": [],
+  "positions": [
+    {
+      "id": "2026-12-30-NTSK",
+      "symbol": "NTSK",
+      "date": "2026-12-30",
+      "qty": 33,
+      "fill": 44.73,
+      "ref": 44.71,
+      "fill_ts": 1798658400,
+      "fill_time": "2:20 PM",
+      "stop": 43.21,
+      "target": 46.21,
+      "risk_per_share": 1.5,
+      "max_loss": 49.5,
+      "flat_by": "15:55",
+      "opening_range": {
+        "high": 44.37,
+        "low": 42.05,
+        "minutes": 15
+      },
+      "chase_pct": 0.766,
+      "timemachine": {
+        "avg_R": 0.098,
+        "p_target": 0.0442,
+        "p_stop": 0.0147,
+        "verdict": "Strongly toward the target: target first 4.4 % vs stop first 1.5 %."
+      }
+    }
+  ],
   "closed": [
     {
       "id": "2026-11-11-TLN",
@@ -3076,6 +3104,11 @@
   ],
   "skipped": [
     {
+      "symbol": "DRI",
+      "why": "back under the range high",
+      "date": "2026-12-30"
+    },
+    {
       "symbol": "OKTA",
       "why": "back under the range high",
       "date": "2026-12-30"
@@ -3091,47 +3124,7 @@
       "date": "2026-12-30"
     },
     {
-      "symbol": "NTSK",
-      "why": "chase 1.10% over the range high (max 1.00%)",
-      "date": "2026-12-30"
-    },
-    {
-      "symbol": "CHKP",
-      "why": "risk BLOCK: position: CHKP would be $3,740.15, 79.4% of the $4,707.86 account, over your 75% cap",
-      "date": "2026-12-30"
-    },
-    {
-      "symbol": "MPC",
-      "why": "back under the range high",
-      "date": "2026-12-30"
-    },
-    {
-      "symbol": "APP",
-      "why": "back under the range midpoint",
-      "date": "2026-12-30"
-    },
-    {
-      "symbol": "XYZ",
-      "why": "back under the range midpoint",
-      "date": "2026-12-30"
-    },
-    {
-      "symbol": "TOST",
-      "why": "time machine avg R -0.153 <= 0.000",
-      "date": "2026-12-30"
-    },
-    {
-      "symbol": "AMZN",
-      "why": "back under the range midpoint",
-      "date": "2026-12-30"
-    },
-    {
-      "symbol": "ACN",
-      "why": "back under the range high",
-      "date": "2026-12-30"
-    },
-    {
-      "symbol": "BP",
+      "symbol": "TKO",
       "why": "back under the range high",
       "date": "2026-12-30"
     }
