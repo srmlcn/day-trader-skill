@@ -188,3 +188,5 @@
 - 2026-12-29 12:35 PM  SELL 2 FFIV @ 460.37  target  P&L $+7.54  +0.94R
 - 2026-12-29 2:30 PM  SELL 3 COST @ 1057.05  target  P&L $+5.79  +0.79R
 - 2026-12-29 3:55 PM  SELL 2 MDLZ @ 64.37  flat  P&L $-0.04  -0.08R
+- 2026-12-30 10:20 AM  BUY 40 YOU @ 61.79  stop 60.54  target 62.98  max loss $48.80  (time machine avg R 0.013)
+- 2026-12-30 10:20 AM  BUY 16 SBUX @ 108.52  stop 107.79  target 109.15  max loss $10.88  (time machine avg R 0.020)

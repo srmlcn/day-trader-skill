@@ -3383,6 +3383,58 @@
       "qty": "2",
       "price": 64.37,
       "plain": "SELL 2 MDLZ at 64.37"
+    },
+    {
+      "at": "2026-12-30T10:22:44-05:00",
+      "date": "2026-12-30",
+      "index": 1,
+      "fingerprint": "575534974ec11c00",
+      "symbol": "YOU",
+      "side": "buy",
+      "plain": "BUY 40 YOU, market, good for today / stop-loss 60.54 / take-profit 62.98 / max loss about $48.80 if the stop fills at 60.54 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "40",
+      "kind": "entry",
+      "max_loss": 48.8,
+      "stop": 60.54,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-30T10:22:44-05:00",
+      "date": "2026-12-30",
+      "status": "filled",
+      "symbol": "YOU",
+      "side": "buy",
+      "qty": "40",
+      "price": 61.79,
+      "plain": "BUY 40 YOU at 61.79"
+    },
+    {
+      "at": "2026-12-30T10:22:44-05:00",
+      "date": "2026-12-30",
+      "index": 1,
+      "fingerprint": "40db51074bab5cfb",
+      "symbol": "SBUX",
+      "side": "buy",
+      "plain": "BUY 16 SBUX, market, good for today / stop-loss 107.79 / take-profit 109.15 / max loss about $10.88 if the stop fills at 107.79 (it can fill worse in a fast market)",
+      "status": "placed",
+      "qty": "16",
+      "kind": "entry",
+      "max_loss": 10.88,
+      "stop": 107.79,
+      "broker_order_id": "paper-sim",
+      "note": "simulated fill by trader-paper, no broker"
+    },
+    {
+      "at": "2026-12-30T10:22:44-05:00",
+      "date": "2026-12-30",
+      "status": "filled",
+      "symbol": "SBUX",
+      "side": "buy",
+      "qty": "16",
+      "price": 108.52,
+      "plain": "BUY 16 SBUX at 108.52"
     }
   ]
 }
