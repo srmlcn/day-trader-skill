@@ -3109,17 +3109,12 @@
   "skipped": [
     {
       "symbol": "EQH",
-      "why": "time machine avg R -0.074 <= 0.000",
+      "why": "time machine avg R -0.138 <= 0.000",
       "date": "2026-12-31"
     },
     {
       "symbol": "JLHL",
-      "why": "chase 17.66% over the range high (max 1.00%)",
-      "date": "2026-12-31"
-    },
-    {
-      "symbol": "CRBG",
-      "why": "time machine avg R -0.079 <= 0.000",
+      "why": "chase 9.87% over the range high (max 1.00%)",
       "date": "2026-12-31"
     },
     {
@@ -3134,6 +3129,11 @@
     },
     {
       "symbol": "CDE",
+      "why": "back under the range midpoint",
+      "date": "2026-12-31"
+    },
+    {
+      "symbol": "SAIA",
       "why": "back under the range high",
       "date": "2026-12-31"
     },
@@ -3144,11 +3144,6 @@
     },
     {
       "symbol": "MPC",
-      "why": "back under the range midpoint",
-      "date": "2026-12-31"
-    },
-    {
-      "symbol": "UPS",
       "why": "back under the range midpoint",
       "date": "2026-12-31"
     },
@@ -3164,6 +3159,11 @@
     },
     {
       "symbol": "MS",
+      "why": "back under the range midpoint",
+      "date": "2026-12-31"
+    },
+    {
+      "symbol": "VLO",
       "why": "back under the range midpoint",
       "date": "2026-12-31"
     }
