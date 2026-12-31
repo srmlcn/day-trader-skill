@@ -3108,63 +3108,63 @@
   ],
   "skipped": [
     {
+      "symbol": "EQH",
+      "why": "time machine avg R -0.074 <= 0.000",
+      "date": "2026-12-31"
+    },
+    {
+      "symbol": "JLHL",
+      "why": "chase 17.66% over the range high (max 1.00%)",
+      "date": "2026-12-31"
+    },
+    {
+      "symbol": "CRBG",
+      "why": "time machine avg R -0.079 <= 0.000",
+      "date": "2026-12-31"
+    },
+    {
       "symbol": "TSEM",
-      "why": "time machine avg R -0.109 <= 0.000",
+      "why": "back under the range midpoint",
       "date": "2026-12-31"
     },
     {
       "symbol": "PAAS",
-      "why": "risk BLOCK: position: PAAS would be $3,748.64, 79.5% of the $4,713.80 account, over your 75% cap",
+      "why": "back under the range midpoint",
       "date": "2026-12-31"
     },
     {
       "symbol": "CDE",
-      "why": "time machine avg R -0.065 <= 0.000",
+      "why": "back under the range high",
       "date": "2026-12-31"
     },
     {
       "symbol": "F",
-      "why": "back under the range high",
+      "why": "back under the range midpoint",
       "date": "2026-12-31"
     },
     {
       "symbol": "MPC",
-      "why": "back under the range high",
+      "why": "back under the range midpoint",
       "date": "2026-12-31"
     },
     {
       "symbol": "UPS",
-      "why": "risk BLOCK: position: UPS would be $3,665.92, 77.8% of the $4,713.80 account, over your 75% cap",
-      "date": "2026-12-31"
-    },
-    {
-      "symbol": "ISRG",
-      "why": "back under the range high",
+      "why": "back under the range midpoint",
       "date": "2026-12-31"
     },
     {
       "symbol": "NKE",
-      "why": "time machine avg R -0.084 <= 0.000",
+      "why": "back under the range midpoint",
       "date": "2026-12-31"
     },
     {
       "symbol": "SPOT",
-      "why": "back under the range high",
+      "why": "back under the range midpoint",
       "date": "2026-12-31"
     },
     {
       "symbol": "MS",
-      "why": "time machine avg R -0.025 <= 0.000",
-      "date": "2026-12-31"
-    },
-    {
-      "symbol": "VLO",
-      "why": "back under the range high",
-      "date": "2026-12-31"
-    },
-    {
-      "symbol": "ETSY",
-      "why": "chase 1.06% over the range high (max 1.00%)",
+      "why": "back under the range midpoint",
       "date": "2026-12-31"
     }
   ]
