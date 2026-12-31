@@ -3108,18 +3108,23 @@
   ],
   "skipped": [
     {
-      "symbol": "EQH",
+      "symbol": "FLEX",
       "why": "back under the range high",
       "date": "2026-12-31"
     },
     {
-      "symbol": "JLHL",
-      "why": "chase 3.15% over the range high (max 1.00%)",
+      "symbol": "APP",
+      "why": "time machine avg R -0.006 <= 0.000",
+      "date": "2026-12-31"
+    },
+    {
+      "symbol": "VKTX",
+      "why": "back under the range midpoint",
       "date": "2026-12-31"
     },
     {
       "symbol": "CRBG",
-      "why": "time machine avg R -0.083 <= 0.000",
+      "why": "back under the range high",
       "date": "2026-12-31"
     },
     {
@@ -3139,11 +3144,6 @@
     },
     {
       "symbol": "SAIA",
-      "why": "back under the range midpoint",
-      "date": "2026-12-31"
-    },
-    {
-      "symbol": "F",
       "why": "back under the range midpoint",
       "date": "2026-12-31"
     },
